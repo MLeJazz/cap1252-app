@@ -1,0 +1,98 @@
+{
+  "schema_version": "astra_bridge_v1",
+  "generated_at": "2026-12-11T18:05:00+01:00",
+  "generated_label": "11/12/2026 à 18:05",
+  "btc": {
+    "price_eur": 43178.0,
+    "price_usd": 46796.32,
+    "eur_usd_rate": 1.0838,
+    "ath_usd": 109000.0,
+    "dist_ath_pct": -57.07,
+    "mm200w_usd": 48200.0,
+    "ema200_1d_usd": 64500.0,
+    "macro_bullish_1d": false,
+    "sentinel_4h": {
+      "donchian_high": 48900.0,
+      "donchian_low": 45200.0,
+      "adx": 24.5,
+      "adx_rising": false,
+      "breakout": false,
+      "volume_ok": false,
+      "wakeup_signal": false,
+      "label": "🟠 Purge / Sous EMA200 1D (Zone DCA)"
+    }
+  },
+  "metals": {
+    "silver_usd": 30.8,
+    "gold_usd": 2665.0,
+    "btc_silver_ratio": 1519.4,
+    "btc_silver_min_1y": 1340.0,
+    "btc_silver_max_1y": 2350.0,
+    "btc_silver_pct_1y": 17.8,
+    "btc_gold_ratio": 17.56,
+    "gold_silver_ratio": 86.53,
+    "corr_btc_silver_90d": 0.482,
+    "corr_btc_gold_90d": 0.214,
+    "corr_btc_soxx_90d": 0.438,
+    "silver_beats_gold_corr": true
+  },
+  "pea": {
+    "asml": {
+      "ticker": "ASML.AS",
+      "name": "ASML Holding",
+      "role": "Cœur Offensif (Monopole EUV)",
+      "price": 1166.2,
+      "daily_pct": -1.59,
+      "rsi": 36.2,
+      "rsi_oversold": 29.5,
+      "sigma_pct": 2.42,
+      "fibo_382": 1300.0,
+      "fibo_500": 1210.0,
+      "fibo_618": 1120.0,
+      "sweep": false,
+      "alert_level": 1,
+      "status": "🟡 ZONE D'ACCUMULATION FIBO"
+    },
+    "airl": {
+      "ticker": "AI.PA",
+      "name": "Air Liquide",
+      "role": "Socle Défensif (Nominatif +10%)",
+      "price": 191.0,
+      "daily_pct": 0.25,
+      "rsi": 48.0,
+      "rsi_oversold": 33.5,
+      "sigma_pct": 1.15,
+      "fibo_382": 190.0,
+      "fibo_500": 183.0,
+      "fibo_618": 176.0,
+      "sweep": false,
+      "alert_level": 0,
+      "status": "⚪ Croisière / Observation"
+    }
+  },
+  "mstr": {
+    "ticker": "MSTR",
+    "price_usd": 98.0,
+    "chg_30d_pct": 12.0,
+    "chg_60d_pct": 18.0,
+    "anti_fomo_triggered": false,
+    "status": "🟢 Fenêtre saine (hors FOMO)"
+  },
+  "macro": {
+    "VIX": {
+      "label": "VIX (Stress Marché)",
+      "price": 16.5,
+      "daily_pct": 2.1
+    },
+    "SOXX": {
+      "label": "ETF Semi-Conducteurs US",
+      "price": 218.4,
+      "daily_pct": -0.8
+    },
+    "TSM": {
+      "label": "TSMC (Fondeur Taïwan)",
+      "price": 189.2,
+      "daily_pct": -0.4
+    }
+  }
+}
