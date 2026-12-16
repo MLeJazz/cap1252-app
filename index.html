@@ -474,6 +474,76 @@
             cursor: pointer;
             transition: all 0.15s;
         }
+        .fee-pill-btn:hover { border-color: var(--accent); color: #e2e8f0; }
+        .fee-pill-btn.active {
+            background: rgba(16, 185, 129, 0.2);
+            border-color: var(--success);
+            color: #34d399;
+        }
+        .fee-pill-btn.active-warn {
+            background: rgba(245, 158, 11, 0.2);
+            border-color: var(--warning);
+            color: #fde68a;
+        }
+        .cap-modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(2, 6, 23, 0.82);
+            backdrop-filter: blur(4px);
+            z-index: 9999;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 14px;
+        }
+        .cap-modal-backdrop.open { display: flex; }
+        .cap-modal-card {
+            width: 100%;
+            max-width: 500px;
+            background: var(--bg-card);
+            border: 1px solid rgba(96, 165, 250, 0.45);
+            border-radius: 16px;
+            padding: 20px 22px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+            max-height: 92vh;
+            overflow-y: auto;
+        }
+        .cap-modal-hdr {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 1px solid var(--border-card);
+            padding-bottom: 10px;
+            margin-bottom: 14px;
+        }
+        .cap-modal-hdr h3 { margin: 0; font-size: 16px; color: #60a5fa; }
+        .cap-modal-preview {
+            background: var(--bg-inner);
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            border-radius: 10px;
+            padding: 11px 13px;
+            margin-top: 12px;
+            font-size: 12.5px;
+            line-height: 1.55;
+        }
+        .cap-modal-warn {
+            background: rgba(239, 68, 68, 0.14);
+            border: 1px solid rgba(239, 68, 68, 0.45);
+            color: #fca5a5;
+            border-radius: 9px;
+            padding: 9px 12px;
+            margin-top: 10px;
+            font-size: 12px;
+            line-height: 1.45;
+        }
+        .cap-modal-footer {
+            display: flex;
+            justify-content: flex-end;
+            gap: 8px;
+            margin-top: 16px;
+            flex-wrap: wrap;
+        }
 
         /* IMPRESSION PROPRE DE LA NOTICE */
         @media print {
@@ -2977,12 +3047,7 @@
             if (appConfig.cloudSyncEnabled) {
                 let off = false;
                 try {
-                    off = confirm("🔒 Confidentialité (v8.3)
-
-Tes données financières sont actuellement copiées sur Firebase (Google) sous un compte anonyme lié à ce navigateur. Cette copie ne synchronise pas ton PC et ton téléphone.
-
-OK = désactiver la copie cloud (données locales + « Export chiffré » pour tes sauvegardes)
-Annuler = laisser le cloud actif");
+                    off = confirm("🔒 Confidentialité (v8.3)\n\nTes données financières sont actuellement copiées sur Firebase (Google) sous un compte anonyme lié à ce navigateur. Cette copie ne synchronise pas ton PC et ton téléphone.\n\nOK = désactiver la copie cloud (données locales + « Export chiffré » pour tes sauvegardes)\nAnnuler = laisser le cloud actif");
                 } catch (e) {}
                 if (off) appConfig.cloudSyncEnabled = false;
             }
