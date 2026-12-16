@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cap 1252 v8.2 VIVANT × Astra-Bot (Radar Opportunités • BTC Cœur • Argent/Or Cowen • PEA • Notice)</title>
+    <title>Cap 1252 v8.3 VIVANT × Astra-Bot (Radar Opportunités • BTC Cœur • Argent/Or Cowen • PEA • Notice)</title>
     <meta name="theme-color" content="#0f172a">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -461,7 +461,6 @@
             margin-top: 6px;
         }
 
-
         /* V8.2 SÉLECTEUR DE FRAIS & MODALE D'ORDRE UNIVERSELLE */
         .fee-pills-row { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 6px; align-items: center; }
         .fee-pill-btn {
@@ -474,76 +473,6 @@
             font-weight: 700;
             cursor: pointer;
             transition: all 0.15s;
-        }
-        .fee-pill-btn:hover { border-color: var(--accent); color: #e2e8f0; }
-        .fee-pill-btn.active {
-            background: rgba(16, 185, 129, 0.2);
-            border-color: var(--success);
-            color: #34d399;
-        }
-        .fee-pill-btn.active-warn {
-            background: rgba(245, 158, 11, 0.2);
-            border-color: var(--warning);
-            color: #fde68a;
-        }
-        .cap-modal-backdrop {
-            position: fixed;
-            inset: 0;
-            background: rgba(2, 6, 23, 0.82);
-            backdrop-filter: blur(4px);
-            z-index: 9999;
-            display: none;
-            align-items: center;
-            justify-content: center;
-            padding: 14px;
-        }
-        .cap-modal-backdrop.open { display: flex; }
-        .cap-modal-card {
-            width: 100%;
-            max-width: 500px;
-            background: var(--bg-card);
-            border: 1px solid rgba(96, 165, 250, 0.45);
-            border-radius: 16px;
-            padding: 20px 22px;
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
-            max-height: 92vh;
-            overflow-y: auto;
-        }
-        .cap-modal-hdr {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 10px;
-            border-bottom: 1px solid var(--border-card);
-            padding-bottom: 10px;
-            margin-bottom: 14px;
-        }
-        .cap-modal-hdr h3 { margin: 0; font-size: 16px; color: #60a5fa; }
-        .cap-modal-preview {
-            background: var(--bg-inner);
-            border: 1px solid rgba(16, 185, 129, 0.35);
-            border-radius: 10px;
-            padding: 11px 13px;
-            margin-top: 12px;
-            font-size: 12.5px;
-            line-height: 1.55;
-        }
-        .cap-modal-warn {
-            background: rgba(239, 68, 68, 0.14);
-            border: 1px solid rgba(239, 68, 68, 0.45);
-            color: #fca5a5;
-            border-radius: 9px;
-            padding: 9px 12px;
-            margin-top: 10px;
-            font-size: 12px;
-            line-height: 1.45;
-        }
-        .cap-modal-footer {
-            display: flex;
-            justify-content: flex-end;
-            gap: 8px;
-            margin-top: 16px;
-            flex-wrap: wrap;
         }
 
         /* IMPRESSION PROPRE DE LA NOTICE */
@@ -563,7 +492,7 @@
             td, li, p, small { color: #1f2937 !important; }
         }
     </style>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
 </head>
 <body>
 
@@ -573,13 +502,15 @@
         <h1>
             <img src="data:image/jpeg;base64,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" alt="Icône Cap 1252" class="app-header-icon">
             <span>Cap 1252 : Bitcoin • PEA ASML • PEA Air Liquide</span>
-            <span class="version-pill" style="background:rgba(245,158,11,0.18); color:#fde68a; border-color:rgba(245,158,11,0.45);">V8.2 Public Anonyme (Mobile)</span>
+            <span class="version-pill" style="background:rgba(245,158,11,0.18); color:#fde68a; border-color:rgba(245,158,11,0.45);">V8.3 Public Anonyme (Mobile)</span>
             <div class="header-actions">
                 <span id="localStatus" class="cloud-status">💾 Local actif</span>
                 <span id="cloudStatus" class="cloud-status">☁️ Initialisation...</span>
-                <button id="btnCloudToggle" class="btn-action btn-cloud-toggle" onclick="window.toggleCloudSync()" title="Activer ou désactiver la synchronisation Firebase (cloisonnée par UID)">☁️ Cloud : ON</button>
+                <button id="btnCloudToggle" class="btn-action btn-cloud-toggle" onclick="window.toggleCloudSync()" title="Copie Firebase liée à ce navigateur (compte anonyme) : elle NE synchronise PAS le PC et le téléphone. Pour transférer ou sauvegarder en privé, utilise « Export chiffré ».">☁️ Cloud : ON</button>
                 <button id="btnManualSave" class="btn-action btn-manual-save" onclick="window.manualSave()">💾 Sauvegarder</button>
-                <button class="btn-action btn-export" onclick="window.exporterDonnees()">📥 Exporter</button>
+                <button class="btn-action btn-export" onclick="window.exporterDonnees()" title="Export JSON EN CLAIR (lisible par quiconque ouvre le fichier). Pour une sauvegarde privée, utilise « Export chiffré ».">📥 Exporter</button>
+                <button class="btn-action btn-export" onclick="window.exporterChiffre()" title="Sauvegarde chiffrée par mot de passe (AES-256) : idéale pour le téléphone ou le cloud personnel">🔐 Export chiffré</button>
+                <button class="btn-action" style="background:#475569; color:#f8fafc;" onclick="window.restaurerSnapshot()" title="Revenir à l'un des 5 derniers points de restauration automatiques">↩️ Restaurer</button>
                 <button class="btn-action btn-import" onclick="document.getElementById('importFile').click()">📂 Importer</button>
                 <input type="file" id="importFile" style="display: none;" accept=".json" onchange="window.importerDonnees(event)">
             </div>
@@ -806,7 +737,7 @@
             <div class="input-group">
                 <label>Salaire de Base Mensuel (Modèle global)</label>
                 <div class="input-row">
-                    <input type="range" id="salRange" min="1500" max="10000" step="50" value="2500" oninput="window.syncInput('sal', this.value)">
+                    <input type="range" id="salRange" min="0" max="10000" step="50" value="2500" oninput="window.syncInput('sal', this.value)">
                     <input type="text" inputmode="decimal" id="salNum" class="input-config-large" value="2 500" oninput="window.syncInputFromText('sal', this.value)" onblur="this.value = window.formatInputDisplay(this.value)">
                     <span style="font-weight: bold;">€</span>
                 </div>
@@ -824,7 +755,7 @@
             <div class="input-group">
                 <label>Effort d'Épargne Cible (DCA Mensuel) <small style="color:var(--text-muted); font-weight:normal;">(Idéal : BTC 9% • ASML 15% • AL 12%)</small></label>
                 <div class="input-row">
-                    <input type="range" id="dcaInputRange" min="100" max="5000" step="10" value="1000" oninput="window.syncInput('dca', this.value)">
+                    <input type="range" id="dcaInputRange" min="0" max="5000" step="10" value="1000" oninput="window.syncInput('dca', this.value)">
                     <input type="text" inputmode="decimal" id="dcaInputNum" class="input-config-large" value="1 000" oninput="window.syncInputFromText('dca', this.value)" onblur="this.value = window.formatInputDisplay(this.value)">
                     <span style="font-weight: bold;">€</span>
                 </div>
@@ -849,6 +780,10 @@
                     <label style="color:var(--airl);" for="initAirlInput">🧪 Départ Air Liquide (€)</label>
                     <input type="text" inputmode="decimal" id="initAirlInput" value="0" oninput="window.updateInitCapital('airl', this.value)" onblur="this.value = window.formatInputDisplay(this.value)">
                 </div>
+            </div>
+            <div class="input-group" style="margin-top:10px;">
+                <label for="initStockMonthInput">Stock de départ valorisé à la fin de <small style="color:var(--text-muted); font-weight:normal;">(les mois verrouillés jusqu'à cette date ne sont pas recomptés ; la projection démarre le mois suivant)</small></label>
+                <input type="month" id="initStockMonthInput" value="2026-12" onchange="window.updateInitStockMonth(this.value)" style="background:var(--bg-inner); color:var(--text-main, #e2e8f0); border:1px solid var(--border-card); border-radius:7px; padding:7px 10px;">
             </div>
 
             <hr class="config-separator">
@@ -932,9 +867,10 @@
                 <span>📊 Reste à Vivre, Projections & Rente Nette</span>
                 <div class="horizon-selector" id="horizonSelector">
                     <button class="horizon-btn" data-year="2035" onclick="window.setHorizon(2035)">2035</button>
+                    <button class="horizon-btn" data-year="2036" onclick="window.setHorizon(2036)" title="Fin juin 2036 (départ en retraite visé)">Mi-2036</button>
                     <button class="horizon-btn" data-year="2037" onclick="window.setHorizon(2037)">2037</button>
                     <button class="horizon-btn" data-year="2040" onclick="window.setHorizon(2040)">2040</button>
-                    <button class="horizon-btn active" data-year="2050" onclick="window.setHorizon(2050)">2050</button>
+                    <button class="horizon-btn" data-year="2050" onclick="window.setHorizon(2050)">2050</button>
                 </div>
             </h2>
 
@@ -1061,8 +997,8 @@
                     <tbody>
                         <tr>
                             <td><strong style="color:var(--btc);">₿ BTC Étage 1</strong> <small style="color:var(--text-muted); display:block; font-size:10px;">BitBox02 (Cold)</small></td>
-                            <td><input type="text" inputmode="decimal" id="inv_btc_qty" class="compact-input" placeholder="0,0000" onchange="window.updateInventory('btc','qty',this.value)"></td>
-                            <td><input type="text" inputmode="decimal" id="inv_btc_pru" class="compact-input" placeholder="67 000" onchange="window.updateInventory('btc','pru',this.value)"></td>
+                            <td><input type="text" inputmode="decimal" id="inv_btc_qty" class="compact-input" readonly title="Calculé automatiquement à partir des lots BitBox02 (Forteresse). Modifie les lots, pas ce champ." placeholder="0,0000" onchange="window.updateInventory('btc','qty',this.value)"></td>
+                            <td><input type="text" inputmode="decimal" id="inv_btc_pru" class="compact-input" readonly title="PRU pondéré calculé à partir des lots BitBox02 (Forteresse). Modifie les lots, pas ce champ." placeholder="67 000" onchange="window.updateInventory('btc','pru',this.value)"></td>
                             <td><input type="text" inputmode="decimal" id="inv_btc_price" class="compact-input" placeholder="54 660" onchange="window.updateInventory('btc','price',this.value)"></td>
                             <td id="inv_btc_res">—</td>
                         </tr>
@@ -1106,12 +1042,12 @@
                     </label>
                 </div>
                 <div id="inv_bitvavo_reconcil" style="font-size:11.5px; color:#cbd5e1; background:rgba(15,23,42,0.72); padding:6px 9px; border-radius:6px; border:1px dashed rgba(245,158,11,0.35);">
-                    🔍 Contrôle écran Bitvavo : importez votre sauvegarde JSON privée
+                    🔍 Contrôle écran Bitvavo : importez votre sauvegarde chiffrée ou JSON
                 </div>
                 <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; font-size:11.5px; color:var(--text-muted);">
                     <span>⚖️ Équilibre Haltère Crypto : <strong id="haltere_ratio_label" style="color:#fde68a;">74,0 % É1 / 26,0 % É2</strong></span>
                     <div style="display:flex; gap:5px; flex-wrap:wrap;">
-                        <button class="btn-mini" onclick="window.appliquerCalibrageReel()" title="Importer votre sauvegarde JSON privée depuis votre PC">🔒 Importer JSON Privé</button>
+                        <button class="btn-mini" onclick="window.appliquerCalibrageReel()" title="Importer votre sauvegarde chiffrée (AES-256) ou JSON privé depuis votre PC">🔒 Importer JSON Privé</button>
                         <button class="btn-mini btn-mini-green" onclick="window.integrerFilet49()" title="Enregistrer et ventiler un achat BTC (90 % Sas UTXO / 10 % Étage 2 en Zone 1)">⚡ +Achat / Filet</button>
                     </div>
                 </div>
@@ -1661,7 +1597,7 @@
                 <div class="kpi-sub" id="e3_gainmax_sub"></div>
             </div>
             <div class="mstr-kpi">
-                <small>Gain Net Après PFU 30 %</small>
+                <small>Gain Net Après PFU (taux paramétrable)</small>
                 <strong id="e3_gainmax_net" style="color:var(--success);">—</strong>
                 <div class="kpi-sub" id="e3_sats_recyclables"></div>
             </div>
@@ -1710,12 +1646,24 @@
                         <label for="fisc_prixAcqNet">Prix Total Acquisition Net (D — Auto/Éditable)</label>
                         <input type="text" inputmode="decimal" id="fisc_prixAcqNet" onchange="window.updateFiscalite('prixAcqNetOverride', this.value)" onblur="this.value=window.formatInputDisplay(this.value)">
                     </div>
+                    <div class="tactique-field">
+                        <label for="fisc_cessionsAnnee">Cessions déjà réalisées cette année contre EUR (€)</label>
+                        <input type="text" inputmode="decimal" id="fisc_cessionsAnnee" value="0" onchange="window.updateFiscalite('cessionsAnnee', this.value)" onblur="this.value=window.formatInputDisplay(this.value)">
+                    </div>
+                    <div class="tactique-field">
+                        <label for="tax_pfu">Taux PFU (%) — crypto, CTO, PEA</label>
+                        <input type="text" inputmode="decimal" id="tax_pfu" value="31,4" onchange="window.updateTaxRate('pfu', this.value)">
+                    </div>
+                    <div class="tactique-field">
+                        <label for="tax_psPea">Prélèvements sociaux PEA (%)</label>
+                        <input type="text" inputmode="decimal" id="tax_psPea" value="18,6" onchange="window.updateTaxRate('psPea', this.value)">
+                    </div>
                 </div>
 
                 <div class="fisc-result-box" style="margin-top:12px;">
                     <div class="latence-row"><span>Fraction de capital déduite <code>[D × (A/C)]</code> :</span><strong id="fisc_fraction_cap">0 €</strong></div>
                     <div class="latence-row"><span>Plus-Value Imposable <code>[(A - B) - Fraction]</code> :</span><strong id="fisc_pv_imposable">0 €</strong></div>
-                    <div class="latence-row"><span>PFU 30 % estimé (12,8 % IR + 17,2 % PS) :</span><strong id="fisc_pfu_30" style="color:var(--btc);">0 €</strong></div>
+                    <div class="latence-row"><span id="fisc_pfu_label">PFU 31,4 % estimé :</span><strong id="fisc_pfu_30" style="color:var(--btc);">0 €</strong></div>
                     <div class="latence-row"><span>Nouveau Prix Total d'Acquisition Net restant :</span><strong id="fisc_nouveau_d" style="color:#60a5fa;">0 €</strong></div>
                     <div class="latence-row"><span>Statut déclaratif :</span><span id="fisc_exoneration_badge" class="alloc-pill alloc-ok">—</span></div>
                 </div>
@@ -1836,42 +1784,42 @@
     <!-- ==================== VUE 2 : COURS, NOTICE & INTERACTIONS ==================== -->
     <div id="view-notice" style="display:none;">
         <div class="notice-hero">
-            <h2>📖 Cours Complet &amp; Notice Officielle — Cap 1252 v8.2 VIVANT × Astra-Bot</h2>
+            <h2>📖 Cours Complet &amp; Notice Officielle — Cap 1252 v8.3 VIVANT × Astra-Bot</h2>
             <p style="margin:0; color:var(--text-main); font-size:13.5px; line-height:1.55;">
-                Ce manuel interactif détaille <strong>chaque fenêtre</strong>, <strong>chaque formule mathématique</strong> et <strong>toutes les interactions en cascade</strong> entre vos réglages patrimoniaux (Cap 1252, PEA ASML / Air Liquide, LDDS) et votre architecture Haltère Bitcoin sur 10–15 ans (Étage 1 BitBox02 • Étage 2 Moteur Boule de Neige &amp; Kill-Switch • Étage 3 Options MSTR • Fiscalité France Art. 150 VH bis).
+                Ce manuel unifié couvre l'intégralité de la <strong>v8.3</strong> (fusion complète <strong>v8.1.4 + v8.2.1</strong>) : sauvegarde chiffrée <strong>AES-256-GCM</strong>, <strong>5 points de restauration automatiques</strong> (<code>↩️ Restaurer</code>), <strong>modale universelle des frais &amp; sats exacts</strong>, <strong>fiscalité France paramétrable</strong> (PFU 31,4 % / PS PEA 18,6 % + cumul annuel 305 €), prorata strict du coût lors de l'écrémage BitBox02, projections datées (horizon <strong>Mi-2036</strong> inclus) et Radar d'Opportunités Vivant.
             </p>
             <div class="notice-search-row">
-                <input type="text" id="noticeSearchInput" class="notice-search-input" placeholder="🔎 Filtrer la notice par mot-clé (ex: Kill-Switch, UTXO, PRU, 150 VH bis, MSTR, Rattraper cible, 90/10)..." oninput="window.filtrerNotice(this.value)">
+                <input type="text" id="noticeSearchInput" class="notice-search-input" placeholder="🔎 Filtrer la notice par mot-clé (ex: Export chiffré, Restaurer, Frais 0,25%, Sats exacts, 31,4%, Prorata, Kill-Switch, UTXO, MSTR)..." oninput="window.filtrerNotice(this.value)">
                 <button id="btnToggleAllNotice" class="btn-action btn-cloud-toggle" onclick="window.toggleAllNoticeSections()">📂 Replier tout</button>
                 <button class="btn-action btn-export" onclick="window.switchMainTab('cockpit')">⬅️ Retour au Cockpit</button>
                 <button class="btn-action btn-manual-save" onclick="window.print()">🖨️ Imprimer / PDF rapide</button>
             </div>
         </div>
 
-        <!-- CARTOGRAPHIE DES FLUX & ARCHITECTURE GLOBALE -->
+        <!-- 1. CARTOGRAPHIE DES FLUX & LES 4 LOIS D'AIRAIN -->
         <div class="full-panel notice-searchable">
             <h2>🧭 1. Cartographie des Flux &amp; Les 4 Lois d'Airain</h2>
-            <p style="color:var(--text-muted); font-size:13px; margin-top:-6px;">Le programme relie deux mondes complémentaires sans jamais mélanger les risques : le <strong>flux budgétaire mensuel Cap 1252</strong> (en euros) et la <strong>machine à fabriquer des satoshis</strong> (en sats).</p>
+            <p style="color:var(--text-muted); font-size:13px; margin-top:-6px;">Le cockpit relie le <strong>flux budgétaire mensuel Cap 1252</strong> (en euros) et la <strong>machine à fabriquer des satoshis</strong> (en sats), avec suivi au satoshi près, chiffrement local AES-256 et fiscalité France exacte.</p>
             <div class="flow-diagram">
                 <div class="flow-step">
-                    <h4>① Revenus &amp; Cap 1252</h4>
-                    <p>Salaire réel − Crédit (1 252 €) − Charges = Effort d'épargne cible <strong>50 % BTC / 25 % ASML / 25 % Air Liquide</strong>. Le bouton <em>Rattraper cible</em> rééquilibre sans jamais vendre.</p>
+                    <h4>① Revenus, Cap 1252 &amp; Horizon</h4>
+                    <p>Salaire réel − Crédit − Charges = Effort mensuel cible <strong>50 % BTC / 25 % ASML / 25 % Air Liquide</strong>. Le stock de départ est daté (<code>initStockMonth</code>) et les projections incluent le jalon <strong>Mi-2036</strong>.</p>
                 </div>
                 <div class="flow-step step-btc">
-                    <h4>② Zone On-Chain &amp; Filets</h4>
-                    <p>Les 7 voyants on-chain fixent la <strong>Zone (1 à 4)</strong>. En Zone 1 (Capitulation), le DCA BTC passe à 150–200 % et les achats sont ventilés <strong>90 % Sas UTXO (É1) / 10 % Bitvavo (É2)</strong>.</p>
+                    <h4>② Zone On-Chain, Frais &amp; Sas UTXO</h4>
+                    <p>Les 7 voyants on-chain (avec alerte données manquantes / &gt; 14j / ATH) + <strong>BTC/Argent</strong> fixent la Zone. Chaque achat passe par la <strong>modale frais &amp; sats exacts</strong> puis se ventile <strong>90 % Sas UTXO (É1) / 10 % É2</strong> en Zone 1.</p>
                 </div>
                 <div class="flow-step step-green">
                     <h4>③ Étage 2 &amp; Kill-Switch</h4>
-                    <p>Votre poche <strong>0,05 BTC</strong> (PRU de cycle) s'allège en <strong>USDC</strong> (sursis fiscal 0 €) sur 3 tranches (+60/+110/+180 %) et recharge uniquement sous le verrou <strong>Kill-Switch</strong> (≥ 14j et ≤ -20 %).</p>
+                    <p>Votre poche active (PRU de cycle) s'allège en <strong>USDC</strong> (sursis fiscal 0 €) sur 3 tranches (+60/+110/+180 %) et recharge uniquement sous le verrou <strong>Kill-Switch</strong> (≥ 14j et ≤ -20 % sur PRV net réel).</p>
                 </div>
                 <div class="flow-step step-purple">
-                    <h4>④ Écrémage &amp; Étage 3 → É1</h4>
-                    <p>Les profits circulent en <strong>sens unique</strong> : 30–50 % des sats fabriqués par l'Étage 2 et les gains nets (après PFU 30 %) du spread <strong>MSTR</strong> viennent grossir la Forteresse <strong>BitBox02</strong>.</p>
+                    <h4>④ Écrémage Prorata &amp; Étage 3 → É1</h4>
+                    <p>Flux à sens unique : <strong>30–50 % des satoshis gagnés</strong> (transférés au <strong>prorata strict du coût restant É2</strong>, sans gonfler le PTA fiscal) et les gains nets du spread <strong>MSTR</strong> (après PFU et frais courtage/change) renforcent la <strong>BitBox02</strong>.</p>
                 </div>
                 <div class="flow-step step-cyan">
-                    <h4>⑤ Audit Excel &amp; Fiscalité</h4>
-                    <p>Chaque lot BitBox02 + chaque ordre Bitvavo alimente automatiquement la formule légale <strong>Art. 150 VH bis</strong> et s'exporte en 1 clic (CSV / Presse-papier) vers <code>Suivi_Etage_2_v2.xlsx</code>.</p>
+                    <h4>⑤ Audit Excel, Fiscalité &amp; Coffre AES-256</h4>
+                    <p>Taux <strong>PFU (31,4 %)</strong> et <strong>PS PEA (18,6 %)</strong> paramétrables, seuil <strong>305 € cumulé sur l'année</strong>, export Excel en 1 clic, <strong>5 snapshots auto</strong> et <strong>🔐 Export chiffré AES-256</strong> pour transférer PC ↔ iPhone.</p>
                 </div>
             </div>
             <div class="warn-callout">
@@ -1883,10 +1831,39 @@
             </div>
         </div>
 
-        <!-- MATRICE MAÎTRESSE DES INTERACTIONS (EFFETS DOMINO) -->
+        <!-- 2. NOUVEAUTÉS FUSION V8.3 -->
+        <div class="notice-module notice-searchable">
+            <div class="notice-module-hdr" onclick="window.toggleNoticeSection(this)">
+                <h3>🛠️ Synthèse v8.3 — Fusion Sécurité / Fiabilité (v8.1.4) + Frais &amp; Sats Exacts (v8.2) + Correctifs Comptables</h3>
+            </div>
+            <div class="notice-module-body">
+                <div class="notice-cols">
+                    <div class="notice-subbox">
+                        <h4>Sécurité, Confidentialité &amp; Anti-Erreur</h4>
+                        <ul>
+                            <li><strong>🔐 Export chiffré AES-256-GCM (PBKDF2 250 000 itérations) :</strong> idéal pour transférer tes données entre PC et iPhone via iCloud/Drive/AirDrop sans jamais exposer tes chiffres en clair. Le mot de passe n'est stocké nulle part.</li>
+                            <li><strong>↩️ 5 points de restauration automatiques :</strong> créés localement avant tout import, calibrage, suppression, écrémage, transfert UTXO ou rotation.</li>
+                            <li><strong>Cloud Firebase clarifié (OFF par défaut) :</strong> le compte anonyme Firebase est lié à un seul navigateur (pas de synchro PC ↔ iPhone) et toute lecture d'ancien chemin public a été supprimée.</li>
+                            <li><strong>Inventaire BTC en lecture seule :</strong> quantité et PRU sont toujours dérivés des lots BitBox02 (source unique de vérité).</li>
+                        </ul>
+                    </div>
+                    <div class="notice-subbox">
+                        <h4>Précision Fiscale, Frais &amp; Projections</h4>
+                        <ul>
+                            <li><strong>Modale universelle des frais &amp; sats exacts :</strong> boutons <code>0,15 % Maker / 0,25 % Taker / 0 % / 0,50 %</code> + champ prioritaire <em>Sats/USDC nets reçus</em>, mémorisation de <code>feePct</code> par ligne du journal, et champ <code>Frais courtage + change (€)</code> sur l'Étage 3 MSTR.</li>
+                            <li><strong>Fiscalité paramétrable (PFU 31,4 % / PS PEA 18,6 %) :</strong> appliquée partout (simulateur 150 VH bis, rente 4 %, options MSTR), avec test d'exonération 305 € sur le <strong>cumul annuel des cessions</strong>.</li>
+                            <li><strong>Écrémage au prorata strict du coût (correctif v8.3) :</strong> l'écrémage n'est autorisé que sur du BTC disponible et transfère exactement la fraction proportionnelle du coût restant de l'Étage 2 vers le nouveau lot BitBox02 (le Prix Total d'Acquisition global <code>D</code> reste rigoureusement invariant).</li>
+                            <li><strong>Stock de départ daté &amp; Mi-2036 :</strong> <code>initStockMonth</code> évite tout double comptage avec les mois verrouillés et se met à jour automatiquement quand vous cliquez <code>🔄 Copier l'Inventaire Réel</code>.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. MATRICE MAÎTRESSE DES INTERACTIONS -->
         <div class="full-panel notice-searchable">
             <h2>🔗 2. Matrice Complète des Interactions (Effets Domino entre Fenêtres)</h2>
-            <p style="color:var(--text-muted); font-size:13px; margin-top:-6px; margin-bottom:14px;">Voici exactement ce que déclenche en chaîne chaque réglage clé du programme :</p>
+            <p style="color:var(--text-muted); font-size:13px; margin-top:-6px; margin-bottom:14px;">Voici exactement ce que déclenche en chaîne chaque réglage ou action clé du cockpit v8.3 :</p>
             <div style="overflow-x:auto; border:1px solid var(--border-card); border-radius:10px;">
                 <table class="compact-table">
                     <thead>
@@ -1898,10 +1875,10 @@
                     </thead>
                     <tbody>
                         <tr>
-                            <td><strong style="color:var(--btc);">Cours BTC (€)</strong><br><small style="color:var(--text-muted);">Inventaire → <code>inv_btc_price</code></small></td>
+                            <td><strong style="color:var(--btc);">Cours BTC (€) / ⚡ Bitvavo Direct</strong><br><small style="color:var(--text-muted);">Radar ou Inventaire → <code>inv_btc_price</code></small></td>
                             <td>
                                 <span class="impact-badge">Valo &amp; P&amp;L BitBox02</span>
-                                <span class="impact-badge">Valo Étage 2</span>
+                                <span class="impact-badge">Valo Étage 2 &amp; Taux USD/EUR</span>
                                 <span class="impact-badge">Ratio Haltère É1/É2</span>
                                 <span class="impact-badge">Seuil 500 € Sas UTXO</span>
                                 <span class="impact-badge">Zone On-Chain (ATH &amp; RP)</span>
@@ -1909,135 +1886,109 @@
                                 <span class="impact-badge">Sats recyclables MSTR</span>
                                 <span class="impact-badge">Valeur Globale (C) Art. 150 VH bis</span>
                             </td>
-                            <td>C'est le <strong>chef d'orchestre unique</strong> du cockpit : une seule mise à jour du cours actualise simultanément toute votre valorisation crypto, vos signaux de cycle et votre fiscalité.</td>
+                            <td>Chef d'orchestre unique : <code>⚡ Cours BTC Direct</code> récupère BTC-EUR + BTC-USDC et actualise valorisation, cycle et fiscalité.</td>
                         </tr>
                         <tr>
-                            <td><strong style="color:#60a5fa;">Taux USD / EUR</strong><br><small style="color:var(--text-muted);">Étage 2 → <code>tac_eurUsdRate</code></small></td>
+                            <td><strong style="color:var(--warning);">📈 Cours Bourse Direct</strong><br><small style="color:var(--text-muted);">CNBC / Stooq / Yahoo / Astra</small></td>
                             <td>
-                                <span class="impact-badge">Conversion BTC ↔ USDC</span>
-                                <span class="impact-badge">Prix USD (ATH / RP / Balance)</span>
-                                <span class="impact-badge">Plafond Kill-Switch ($)</span>
-                                <span class="impact-badge">Breakeven &amp; Gains EUR MSTR</span>
-                                <span class="impact-badge">Export CSV / Excel</span>
+                                <span class="impact-badge">Cours &amp; Valo ASML / Air Liquide</span>
+                                <span class="impact-badge">Spot MSTR ($) Étage 3</span>
+                                <span class="impact-badge">Cartes KPI &amp; Équilibrage</span>
+                                <span class="impact-badge">Distance Breakeven MSTR</span>
                             </td>
-                            <td>Assure la cohérence exacte entre vos euros (Bitvavo/Impôts France), vos USDC (rotations) et vos indicateurs US (MSTR &amp; on-chain).</td>
+                            <td>Requête groupée multi-sources avec secours automatique et repli sur <code>market_feed.json</code>.</td>
                         </tr>
                         <tr>
-                            <td><strong style="color:var(--btc);">Lots BitBox02</strong><br><small style="color:var(--text-muted);">Forteresse → Ajouter / Modifier / Virer Sas</small></td>
+                            <td><strong style="color:var(--success);">🎛️ Modale Frais &amp; Sats Exacts</strong><br><small style="color:var(--text-muted);">DCA / Filets ⚡ / Rotations É2</small></td>
                             <td>
-                                <span class="impact-badge">Qté &amp; PRU Inventaire BTC</span>
-                                <span class="impact-badge">Ratio Haltère É1/É2</span>
-                                <span class="impact-badge">Plafond 5 % Étage 3</span>
-                                <span class="impact-badge">Prix Acquisition Net (D) Fiscal</span>
+                                <span class="impact-badge">Snapshot auto</span>
+                                <span class="impact-badge">Frais 0,15 % / 0,25 % / 0 % / Perso</span>
+                                <span class="impact-badge">Priorité Sats/USDC Exacts</span>
+                                <span class="impact-badge">Ventilation 90/10 ou 100/0</span>
+                                <span class="impact-badge"><code>feePct</code> Journal → KS R2 &amp; Bilan C1–C6</span>
                             </td>
-                            <td>Chaque lot ajouté met à jour le PRU pondéré global et augmente votre base fiscale déductible (sauf les lots d'écrémage à coût 0 € qui abaissent le PRU).</td>
+                            <td>Élimine tout écart de satoshis entre le cockpit et l'écran Bitvavo et conserve le vrai taux de frais de chaque transaction.</td>
                         </tr>
                         <tr>
-                            <td><strong style="color:var(--success);">⚡ Ventil. Achat DCA / Filet ⚡</strong><br><small style="color:var(--text-muted);">Sas UTXO ou Filets Limit</small></td>
+                            <td><strong style="color:var(--purple);">🔒 Écrémer vers BitBox02 (Étape D)</strong><br><small style="color:var(--text-muted);">30–50 % des gains en sats</small></td>
                             <td>
-                                <span class="impact-badge">Lecture Zone active (1 vs 2–4)</span>
-                                <span class="impact-badge">Jauge Sas UTXO (90 % ou 100 %)</span>
-                                <span class="impact-badge">Stock &amp; PRU Étage 2 (+10 % Z1)</span>
-                                <span class="impact-badge">Journal &amp; Base Fiscale D</span>
+                                <span class="impact-badge">Vérif. stock BTC É2 + Snapshot</span>
+                                <span class="impact-badge">Transfert coût prorata strict</span>
+                                <span class="impact-badge">Lot BitBox02 + PRU réel</span>
+                                <span class="impact-badge">Invariance PTA global (D)</span>
                             </td>
-                            <td>Applique sans effort la règle <strong>90 / 10 en Zone 1</strong> (abaisse le PRU É2) et bascule automatiquement en <strong>100 / 0 hors Zone 1</strong> pour ne pas polluer le PRU du cycle.</td>
+                            <td>Garantit une comptabilité fiscale Art. 150 VH bis rigoureusement exacte : un transfert interne ne crée ni ne détruit de prix de revient.</td>
                         </tr>
                         <tr>
-                            <td><strong style="color:var(--btc);">Vente BTC → USDC</strong><br><small style="color:var(--text-muted);">Boutons Tranches T1 / T2 / T3</small></td>
+                            <td><strong style="color:#38bdf8;">Taux PFU / PS PEA &amp; Cumul 305 €</strong><br><small style="color:var(--text-muted);">Fiscalité → <code>tax_pfu</code> / <code>tax_psPea</code></small></td>
                             <td>
-                                <span class="impact-badge">Armement Kill-Switch R1 (14j)</span>
-                                <span class="impact-badge">Calcul Plafond R2 (-20 % PRV net)</span>
-                                <span class="impact-badge">Blocage/Validité Paliers Étape C</span>
-                                <span class="impact-badge">Compteur Sursis &amp; Éco. Maker</span>
-                                <span class="impact-badge">Bilan Multi-Cycles C1–C6</span>
+                                <span class="impact-badge">Simulateur 150 VH bis (Form. 2086)</span>
+                                <span class="impact-badge">Rente Nette 4 % (base coût réel)</span>
+                                <span class="impact-badge">Gain Net &amp; Sats recyclables MSTR</span>
                             </td>
-                            <td>Dès qu'une tranche est vendue, le coupe-circuit anti-panique s'enclenche et verrouille visuellement tout palier de rachat trop cher.</td>
+                            <td>Une seule modification adapte instantanément tout le cockpit aux évolutions de la fiscalité française (31,4 % / 18,6 % par défaut).</td>
                         </tr>
                         <tr>
-                            <td><strong style="color:var(--purple);">🔒 Écrémer vers BitBox02</strong><br><small style="color:var(--text-muted);">Étage 2 → Étape D</small></td>
+                            <td><strong style="color:var(--airl);">Stock de Départ Daté &amp; Mois Verrouillés</strong><br><small style="color:var(--text-muted);"><code>initStockMonth</code> &amp; Tableau Mensuel</small></td>
                             <td>
-                                <span class="impact-badge">Débit Poche É2</span>
-                                <span class="impact-badge">Création Lot BitBox02 (coût 0 €)</span>
-                                <span class="impact-badge">Baisse PRU BitBox02</span>
-                                <span class="impact-badge">Statut Hygiène UTXO Cycle</span>
-                            </td>
-                            <td>Matérialise le flux à sens unique Étage 2 → Étage 1 : les satoshis gratuits fabriqués s'inscrivent définitivement dans votre coffre froid.</td>
-                        </tr>
-                        <tr>
-                            <td><strong style="color:#38bdf8;">Verrouiller un Mois (🔒)</strong><br><small style="color:var(--text-muted);">Suivi Mensuel PEA/BTC</small></td>
-                            <td>
-                                <span class="impact-badge">KPI Patrimoine Valorisé</span>
-                                <span class="impact-badge">Jauge Objectif 375 600 €</span>
+                                <span class="impact-badge">Filtrage mois &gt; <code>initStockMonth</code></span>
                                 <span class="impact-badge">Bouton 🎯 Rattraper cible</span>
-                                <span class="impact-badge">Courbe 2050 &amp; Rente Nette 4 %</span>
-                                <span class="impact-badge">Bilan Annuel</span>
+                                <span class="impact-badge">Projections Mi-2036 → 2050</span>
+                                <span class="impact-badge">Rente Nette 4 % &amp; Bilan Annuel</span>
                             </td>
-                            <td>Tant qu'un mois est « En cours », il sert de brouillon ; dès qu'il est <strong>Verrouillé</strong>, ses montants et performances réelles remplacent la trajectoire théorique.</td>
-                        </tr>
-                        <tr>
-                            <td><strong style="color:var(--airl);">Curseurs Salaire / Crédit / DCA / Rendement</strong><br><small style="color:var(--text-muted);">Configuration Cap 1252</small></td>
-                            <td>
-                                <span class="impact-badge">Reste à Vivre (RAV)</span>
-                                <span class="impact-badge">Cible Liberté (Crédit×12÷4%)</span>
-                                <span class="impact-badge">DCA BTC Zone On-Chain</span>
-                                <span class="impact-badge">Projections &amp; Rente Nette 4 %</span>
-                            </td>
-                            <td>Modifier le crédit ajuste automatiquement le capital cible nécessaire pour couvrir votre mensualité par la rente nette à 4 %.</td>
+                            <td>Évite tout double comptage entre votre patrimoine déjà existant et vos anciens mois verrouillés.</td>
                         </tr>
                     </tbody>
                 </table>
             </div>
         </div>
 
-        <!-- GUIDE DÉTAILLÉ FENÊTRE PAR FENÊTRE -->
+        <!-- 4. GUIDE DÉTAILLÉ FENÊTRE PAR FENÊTRE -->
         <div class="notice-module notice-searchable">
             <div class="notice-module-hdr" onclick="window.toggleNoticeSection(this)">
-                <h3>🧭 Fenêtre 0 (Nouveauté V8.1.3) — Radar d'Opportunités Vivant, Pont Astra-Bot &amp; Corrélation Argent/Or (Cowen)</h3>
+                <h3>🧭 Fenêtre 0 — Radar d'Opportunités Vivant, Cours Directs Multi-Sources &amp; Boussole Argent/Or</h3>
                 <button class="btn-mini" onclick="event.stopPropagation(); window.allerSectionCockpit('sec-radar')">Aller à cette fenêtre ↗</button>
             </div>
             <div class="notice-module-body">
                 <div class="notice-cols">
                     <div class="notice-subbox">
-                        <h4>Philosophie « Opportunité Pure (BTC Cœur) »</h4>
+                        <h4>Philosophie « Opportunité Pure (BTC Cœur) » &amp; Synchro Live</h4>
                         <ul>
-                            <li><strong>Sans frein 50/25/25 mensuel :</strong> tant que Bitcoin est en <strong>Zone 1 (Capitulation)</strong> et que vos valeurs PEA sont en <em>Croisière</em>, le radar privilégie Bitcoin (90 % BitBox02 / 10 % Bitvavo É2) au lieu de forcer un achat PEA cher.</li>
-                            <li><strong>Dérogation Opportuniste Astra PEA :</strong> dès qu'<code>ASML.AS</code> ou <code>AI.PA</code> déclenche un <strong>Niveau 2 (🎯 Sweep Haussier ou 🟢 Soldes Sigma)</strong> dans <code>astra_bridge.py</code>, le radar ouvre automatiquement une tranche dédiée sur le PEA (avec bonus cohorte nominative Air Liquide en fin d'année).</li>
-                            <li><strong>Synchronisation 1 clic :</strong> utilisez <code>⚡ Cours BTC Direct (Bitvavo)</code> à tout moment, ou <code>📂 Charger market_feed.json</code> / <code>🔄 Sync URL</code> pour injecter l'ensemble des prix et indicateurs calculés par votre dépôt privé <code>astra-bot</code>.</li>
+                            <li><strong>Arbitrage par la qualité du prix :</strong> en Zone 1 (Capitulation), Bitcoin reste prioritaire (90 % BitBox02 / 10 % É2) tant que le PEA est en croisière. Un signal <strong>Niveau 2 Astra</strong> (Sweep Haussier / Soldes Sigma) sur ASML ou Air Liquide ouvre automatiquement une tranche PEA dédiée.</li>
+                            <li><strong>Cours Directs en 1 clic :</strong> <code>⚡ Cours BTC Direct (Bitvavo)</code> actualise BTC-EUR + taux USD/EUR ; <code>📈 Cours Bourse Direct</code> actualise ASML, Air Liquide et MSTR (CNBC + Stooq + Yahoo + repli Astra). Pensez à utiliser <code>🔄 Sync URL</code> pour rafraîchir aussi les RSI/Fibo Astra.</li>
                         </ul>
                     </div>
                     <div class="notice-subbox">
-                        <h4>Pourquoi l'Argent (SI=F) complète l'Or (GC=F) ?</h4>
+                        <h4>Corrélation BTC ↔ Argent (SI=F) vs Or (GC=F)</h4>
                         <span class="formula-pill">Ratio BTC / Argent = Cours_BTC_USD ÷ Cours_Argent_USD  (oz Ag / BTC)</span>
                         <span class="formula-pill">Corrélation 90j = Pearson( ln(BTC_t/BTC_{t-1}), ln(Argent_t/Argent_{t-1}) )</span>
-                        <ul>
-                            <li><strong>Thèse Cowen :</strong> Bitcoin partage davantage le profil cyclique et la sensibilité à la liquidité de l'<strong>Argent</strong> (métal haut bêta monétaire + industriel) que de l'<strong>Or</strong> (réserve défensive lente).</li>
-                            <li><strong>Incidence directe sur le score BTC :</strong> lorsque <code>BTC / Argent</code> se trouve dans les <strong>25 % les plus bas de son canal 1 an</strong> (décote relative profonde) et/ou que le ratio <code>Or / Argent ≥ 82</code>, le score d'opportunité Bitcoin reçoit un bonus de liquidité (+8 à +10 pts).</li>
-                        </ul>
+                        <p style="font-size:12px; color:var(--text-muted); margin:6px 0 0 0;">Lorsque <code>BTC / Argent</code> évolue dans les 25 % les plus bas de son canal 1 an et/ou que <code>Or / Argent ≥ 82</code>, le score Bitcoin reçoit un bonus de liquidité (+8 à +10 pts).</p>
                     </div>
                 </div>
             </div>
         </div>
+
         <div class="notice-module notice-searchable">
             <div class="notice-module-hdr" onclick="window.toggleNoticeSection(this)">
-                <h3>⚙️ Fenêtre 1 &amp; 2 — En-tête, Sauvegarde, KPI Globaux &amp; Configuration Cap 1252</h3>
+                <h3>⚙️ Fenêtre 1 &amp; 2 — Sauvegardes Chiffrées, KPI Globaux, Stock Daté &amp; Rente Nette</h3>
                 <button class="btn-mini" onclick="event.stopPropagation(); window.allerSectionCockpit('sec-config')">Aller à cette fenêtre ↗</button>
             </div>
             <div class="notice-module-body">
                 <div class="notice-cols">
                     <div class="notice-subbox">
-                        <h4>Ce que fait chaque bloc</h4>
+                        <h4>Pilotage &amp; Sécurité</h4>
                         <ul>
-                            <li><strong>Double Sauvegarde (Local + Cloud UID) :</strong> chaque modification s'enregistre en temps réel dans votre navigateur (<code>localStorage</code>) et, si <code>Cloud : ON</code>, dans votre espace Firebase isolé par identifiant anonyme (UID). Le bouton <strong>📥 Exporter</strong> crée une archive JSON complète hors ligne.</li>
-                            <li><strong>Cartes KPI Supérieures :</strong> affichent le patrimoine valorisé issu des <em>mois verrouillés</em>, l'équilibrage visuel (<strong>50 % BTC / 25 % ASML / 25 % Air Liquide</strong>), le Compte Courant + Cash en embuscade (somme automatique des filets <em>Limit</em> ouverts) et le LDDS scindé <em>Sécurité / Travaux</em>.</li>
-                            <li><strong>Configuration &amp; Projections (2035 / 2037 / 2040 / 2050) :</strong> pilote votre effort mensuel, votre stock initial et vos taux annuels. Le graphique compare la courbe <strong>Réelle</strong>, la courbe <strong>Idéale</strong> (BTC 9 %, ASML 15 %, AL 12 %) et le <strong>Capital Versé</strong>.</li>
+                            <li><strong>Transfert PC ↔ iPhone :</strong> cliquez <strong>🔐 Export chiffré</strong> (mot de passe ≥ 8 car.), envoyez le fichier à votre téléphone, puis ouvrez l'app et cliquez <strong>📂 Importer</strong>.</li>
+                            <li><strong>Stock de départ daté (<code>initStockMonth</code>) :</strong> les mois verrouillés jusqu'à cette date ne sont jamais recomptés. Le bouton <code>🔄 Copier l'Inventaire Réel</code> met automatiquement à jour la valorisation ET la date du mois en cours.</li>
+                            <li><strong>Horizons :</strong> 2035, <strong>Mi-2036 (fin juin 2036)</strong>, 2037, 2040, 2050.</li>
                         </ul>
                     </div>
                     <div class="notice-subbox">
-                        <h4>Formules exactes utilisées</h4>
+                        <h4>Formules exactes</h4>
                         <span class="formula-pill">Taux mensuel composé = (1 + r_annuel)^(1/12) − 1</span>
                         <span class="formula-pill">Objectif Liberté = (Crédit_mensuel × 12) ÷ 0,04  [ex: 1 252 € → 375 600 €]</span>
-                        <span class="formula-pill">Rente Nette 4% = Rente_Brute − (Part_PV_BTC × 30%) − (Part_PV_PEA × 17,2%)</span>
-                        <p style="font-size:12px; color:var(--text-muted); margin:6px 0 0 0;">La rente nette applique le PFU 30 % uniquement sur la <em>quote-part de plus-value</em> de la poche Bitcoin et les 17,2 % de prélèvements sociaux (PEA &gt; 5 ans) sur la plus-value PEA.</p>
+                        <span class="formula-pill">Rente Nette 4% = Rente_Brute − (Part_PV_BTC × PFU) − (Part_PV_PEA × PS_PEA)</span>
+                        <p style="font-size:12px; color:var(--text-muted); margin:6px 0 0 0;">La quote-part de plus-value s'appuie sur le <strong>vrai prix de revient</strong> (lots BitBox02 + Sas + É2 + versements PEA) et les taux paramétrés dans la section Fiscalité (31,4 % / 18,6 % par défaut).</p>
                     </div>
                 </div>
             </div>
@@ -2045,29 +1996,29 @@
 
         <div class="notice-module notice-searchable">
             <div class="notice-module-hdr" onclick="window.toggleNoticeSection(this)">
-                <h3>🏰 Fenêtre 3 — Inventaire Réel, Forteresse BitBox02 (Lots UTXO), Sas UTXO, Nominatif &amp; Filets</h3>
+                <h3>🏰 Fenêtre 3 — Inventaire, Forteresse BitBox02 (Lots UTXO), Sas UTXO, Modale Frais, Nominatif &amp; AV</h3>
                 <button class="btn-mini" onclick="event.stopPropagation(); window.allerSectionCockpit('sec-forteresse')">Aller à cette fenêtre ↗</button>
             </div>
             <div class="notice-module-body">
                 <div class="notice-cols">
                     <div class="notice-subbox">
-                        <h4>Forteresse BitBox02 &amp; Hygiène UTXO (Étage 1)</h4>
+                        <h4>Forteresse BitBox02 &amp; Modale Frais / Sats Exacts</h4>
                         <ul>
-                            <li><strong>Lots UTXO BitBox02 :</strong> conserve l'historique exact de vos entrées à froid (ex. Lot 1 + Lot 2). Toute modification met à jour automatiquement l'inventaire global et le PRU tout compris.</li>
-                            <li><strong>Sas Hygiène UTXO :</strong> chaque achat sur Bitvavo destiné à l'Étage 1 s'accumule dans ce sas jusqu'au seuil d'hygiène (<strong>≥ 1 000 000 sats</strong> ou <strong>≥ 500 €</strong>). Quand la jauge passe au vert (<code>PRÊT UTXO</code>), cliquez sur <strong>🔒 Virer vers BitBox02</strong> après votre transfert on-chain (frais déduits).</li>
-                            <li><strong>Raccourcis 1 clic :</strong> <code>🔒 Importer JSON Privé</code> charge votre sauvegarde JSON privée ; <code>⚡ +Achat / Filet</code> ouvre la modale de ventilation 90/10 avec choix des frais ; le bouton <strong>⚡</strong> sur un filet BTC ouvert le passe en « Servi » et ventile les satoshis automatiquement.</li>
+                            <li><strong>Lots UTXO BitBox02 :</strong> conserve l'historique exact de vos entrées à froid (ex. Lot 1 + Lot 2, frais réseau inclus). Les champs Qté/PRU de l'inventaire BTC sont en lecture seule et calculés automatiquement depuis ces lots.</li>
+                            <li><strong>Sas Hygiène UTXO :</strong> accumule les achats É1 jusqu'au seuil (<strong>≥ 1 000 000 sats</strong> ou <strong>≥ 500 €</strong>). Quand la jauge passe à <code>PRÊT UTXO</code>, transférez vers la BitBox02 puis cliquez <strong>🔒 Virer vers BitBox02</strong>.</li>
+                            <li><strong>Raccourcis 1 clic :</strong> <code>🔒 Importer JSON Privé</code> rappelle de charger votre sauvegarde chiffrée ou claire via <code>📂 Importer</code> ; <code>⚡ +Achat / Filet</code>, <code>⚡ Ventil. Achat DCA</code> et le bouton <strong>⚡</strong> d'un filet BTC ouvrent la <strong>modale v8.2/v8.3 de choix des frais et sats exacts</strong>.</li>
                         </ul>
                     </div>
                     <div class="notice-subbox">
-                        <h4>Nominatif Administré Air Liquide &amp; Filets Limit</h4>
+                        <h4>Nominatif Air Liquide, PEA, AV &amp; Filets</h4>
                         <ul>
-                            <li><strong>Compteur Nominatif (+10 %) :</strong> calcule par cohortes (2026, 2027, 2028+) les actions gratuites des années paires (1 pour 10 + rompu cash) et la prime de fidélité +10 % (après 2 années civiles pleines) sur dividendes et attributions gratuites.</li>
-                            <li><strong>PEA BoursoBank (Espèces &amp; Plafond) :</strong> suit vos titres ASML/Air Liquide, votre solde espèces et votre cumul de versements (plafond 150 000 €).</li>
-                            <li><strong>Assurance Vie BoursoBank (Prise de date 8 ans) :</strong> suit vos supports ETF en gestion libre et calcule automatiquement l'échéance fiscale des 8 ans (ouverture + 8 ans).</li>
-                            <li><strong>Filets Limit en Embuscade :</strong> regroupe vos ordres ouverts sur Bitvavo Pro (<em>Post-Only</em>) et PEA. Le total des filets ouverts remonte dans la carte KPI <em>Compte Courant &amp; Cash Embuscade</em> et calcule votre PRU moyen d'entrée BTC.</li>
+                            <li><strong>Compteur Nominatif (+10 %) :</strong> actions gratuites années paires (1 pour 10) + prime fidélité +10 % après 2 années civiles pleines.</li>
+                            <li><strong>PEA BoursoBank :</strong> suit vos titres ASML/Air Liquide, votre solde espèces et votre cumul de versements (plafond légal 150 000 €).</li>
+                            <li><strong>Assurance Vie BoursoBank :</strong> suit vos supports ETF en gestion libre et calcule automatiquement l'échéance fiscale des 8 ans (ouverture + 8 ans).</li>
+                            <li><strong>Filets Limit :</strong> les BTC attendus sur filets ouverts déduisent automatiquement les frais par défaut.</li>
                         </ul>
-                        <span class="formula-pill">Sats nets achat Maker = [Montant_EUR × (1 − 0,0015) ÷ Prix_Exec] × 100 000 000</span>
-                        <span class="formula-pill">Ventilation Zone 1 : Sas UTXO É1 = 90 % • Renfort Bitvavo É2 = 10 %</span>
+                        <span class="formula-pill">Sats nets = [Montant_EUR × (1 − Frais_Choisi) ÷ Prix_Exec] × 10^8  (ou Sats Exacts Bitvavo)</span>
+                        <span class="formula-pill">Ventilation Zone 1 : 90 % Sas UTXO É1 / 10 % Bitvavo É2  •  Zones 2–4 : 100 % É1</span>
                     </div>
                 </div>
             </div>
@@ -2075,30 +2026,25 @@
 
         <div class="notice-module notice-searchable">
             <div class="notice-module-hdr" onclick="window.toggleNoticeSection(this)">
-                <h3>⚡ Fenêtre 4 — Étage 2 : Cockpit On-Chain (7 Voyants), Kill-Switch 4 Règles, Tranches &amp; Export Excel</h3>
-                <button class="btn-mini" onclick="event.stopPropagation(); window.allerSectionCockpit('sec-etage2')">Aller à cette fenêtre ↗</button>
+                <h3>⚡ Fenêtre 4 &amp; 5 — Étage 2 (On-Chain, Kill-Switch 4 Règles, Cycles C1–C6 &amp; Boule de Neige 10–15 ans)</h3>
+                <button class="btn-mini" onclick="event.stopPropagation(); window.allerSectionCockpit('sec-etage2')">Aller à l'Étage 2 ↗</button>
             </div>
             <div class="notice-module-body">
                 <div class="notice-cols">
                     <div class="notice-subbox">
-                        <h4>1. Thermomètre On-Chain (Dynamic DCA)</h4>
+                        <h4>Thermomètre On-Chain &amp; Kill-Switch</h4>
                         <ul>
-                            <li><strong>Zone 1 — Capitulation (DCA 150–200 % | 90/10) :</strong> déclenchée dès que <code>MVRV-Z &lt; 0,5</code> (optimal &lt; 0), <code>Distance ATH ≤ -45 %</code>, <code>Prix / Realized Price &lt; 1</code> ou <code>Risque on-chain &lt; 0,10</code>.</li>
-                            <li><strong>Zone 2 — Neutre (DCA 100 % | 100 % É1) :</strong> <code>MVRV-Z</code> entre 0,5 et 2,5 et cours au-dessus du Realized Price.</li>
-                            <li><strong>Zone 3 — Surchauffe (DCA 50 % + 50 % cash EUR) :</strong> <code>MVRV-Z</code> entre 2,5 et 4,5 → activation des <strong>Tranches 1 &amp; 2</strong> sur l'Étage 2.</li>
-                            <li><strong>Zone 4 — Euphorie (DCA 0 % + 100 % cash EUR) :</strong> <code>MVRV-Z &gt; 5,0</code> → <strong>Tranche 3</strong> vendue, seul le <em>Moonbag</em> (15 %) reste exposé.</li>
+                            <li><strong>Sécurité anti-données périmées :</strong> une case on-chain vide n'est plus interprétée comme 0 ; des pastilles signalent toute donnée manquante, tout relevé &gt; 14 jours et toute incohérence ATH / sommet local.</li>
+                            <li><strong>Kill-Switch R1 à R4 :</strong> refroidissement 14 jours (sauf krach ≤ -25 %), plafond de rachat strict à <code>PRV_net × 0,80</code> (utilisant le <code>feePct</code> réel de chaque vente), vigilance Balance Price et plafond 6 000 USDC.</li>
+                            <li><strong>Passerelle Excel :</strong> <code>📊 Exporter CSV Excel</code> et <code>📋 Copier pour Excel</code> alignés sur <code>Suivi_Etage_2_v2.xlsx</code>.</li>
                         </ul>
                     </div>
                     <div class="notice-subbox">
-                        <h4>2. Kill-Switch 4 Règles &amp; Passerelle Excel</h4>
-                        <ul>
-                            <li><strong>Règle 1 (Refroidissement) :</strong> bloque tout rachat <code>USDC → BTC</code> durant <strong>14 jours</strong> après la dernière vente, sauf krach éclair <strong>≤ -25 %</strong>.</li>
-                            <li><strong>Règle 2 (Seuil -20 %) :</strong> interdit mécaniquement tout rachat au-dessus de <code>PRV_moyen_net × 0,80</code>. <strong>Impossible de détruire des satoshis par FOMO.</strong></li>
-                            <li><strong>Règle 3 (Balance Price) :</strong> surveille la borne basse de stress (~35 000 $) en rappelant l'interdiction absolue de piocher dans la BitBox02.</li>
-                            <li><strong>Règle 4 (Contrepartie USDC MiCA) :</strong> alerte si la réserve USDC dépasse 6 000 USDC sur l'exchange.</li>
-                            <li><strong>Sync Excel :</strong> <code>📊 Exporter CSV Excel</code> ou <code>📋 Copier pour Excel</code> formate vos lignes directement pour les colonnes B à L de <code>Journal_Ordres</code> dans <code>Suivi_Etage_2_v2.xlsx</code>.</li>
-                        </ul>
-                        <span class="formula-pill">Plafond Kill-Switch R2 = [Σ(Qté × Prix × (1 − Frais)) ÷ Σ(Qté)] × 0,80</span>
+                        <h4>Alpha (%) &amp; Écrémage Prorata Souverain</h4>
+                        <span class="formula-pill">Plafond KS R2 = [Σ(Qté × Prix × (1 − feePct_ordre)) ÷ Σ(Qté)] × 0,80</span>
+                        <span class="formula-pill">Coût lot BitBox02 écrémé = Coût_Restant_É2 × (Valo_BTC_Écrémé ÷ Valo_Totale_É2)</span>
+                        <span class="formula-pill">Écrémé_BitBox(n) = (Capital_Travail(n) × Alpha) × Taux_Écrémage (30–50 %)</span>
+                        <p style="font-size:12px; color:var(--text-muted); margin:6px 0 0 0;">L'écrémage s'applique uniquement sur les satoshis gagnés en fin de cycle (jamais en USDC) : la BitBox02 reçoit le coût proportionnel exact sans jamais fausser le prix de revient global.</p>
                     </div>
                 </div>
             </div>
@@ -2106,120 +2052,70 @@
 
         <div class="notice-module notice-searchable">
             <div class="notice-module-hdr" onclick="window.toggleNoticeSection(this)">
-                <h3>❄️ Fenêtre 5 — Bilan Multi-Cycles (C1–C6) &amp; Simulateur Boule de Neige (10–15 ans)</h3>
-                <button class="btn-mini" onclick="event.stopPropagation(); window.allerSectionCockpit('sec-snowball')">Aller à cette fenêtre ↗</button>
+                <h3>🚀 Fenêtre 6, 7 &amp; 8 — Étage 3 (Options MSTR), Fiscalité Art. 150 VH bis &amp; Suivi Mensuel</h3>
+                <button class="btn-mini" onclick="event.stopPropagation(); window.allerSectionCockpit('sec-etage3')">Aller à l'Étage 3 ↗</button>
             </div>
             <div class="notice-module-body">
                 <div class="notice-cols">
                     <div class="notice-subbox">
-                        <h4>Agrégation Réelle par Cycle</h4>
+                        <h4>Étage 3 — Vertical Bull Call Spread MSTR (CTO ≤ 5 %)</h4>
+                        <span class="formula-pill">Coût_Total (€) = Prime_EUR + Frais_Courtage_Change_EUR</span>
+                        <span class="formula-pill">Breakeven ($) = Strike_Plancher + [(Coût_Total × Taux_USD) ÷ (100 × Contrats)]</span>
+                        <span class="formula-pill">Sats_Recyclables = [Gain_Max_Brut × (1 − PFU)] ÷ Cours_BTC_EUR × 10^8</span>
                         <ul>
-                            <li>Consolide automatiquement chaque ligne du journal par identifiant de cycle (<code>C1</code> à <code>C6</code>) : capital départ en sats, BTC vendus, PRV net, BTC rachetés nets, PRR, solde USDC, <strong>Delta Net en satoshis fabriqués</strong> et performance en %.</li>
-                            <li>Calcule l'objectif d'<strong>Écrémage Souverain</strong> (30–50 % des sats gagnés) et affiche le voyant <strong>Hygiène UTXO</strong> (<code>PRÊT UTXO</code> dès ≥ 1 M sats ou ≥ 500 €, sinon <code>ACCUMULER</code>).</li>
+                            <li>100 % cash hors DCA (zéro crédit), clôture disciplinée à <strong>75–80 % du gain max</strong> et sortie avant <strong>DTE ≤ 60j (Zone Gamma)</strong>.</li>
                         </ul>
                     </div>
                     <div class="notice-subbox">
-                        <h4>Simulateur 4 Cycles de Halving (Graphique Empilé)</h4>
-                        <span class="formula-pill">Gain_sats(n) = Capital_Travail(n) × Alpha_cycle</span>
-                        <span class="formula-pill">Écrémé_BitBox(n) = Gain_sats(n) × Taux_Écrémage  (30–50 %)</span>
-                        <span class="formula-pill">Capital_Travail(n+1) = Capital_Travail(n) + [Gain_sats(n) − Écrémé(n)]</span>
-                        <p style="font-size:12px; color:var(--text-muted); margin:6px 0 0 0;">Exemple sur votre base réelle de <strong>5 000 000 sats</strong> (+35 %/cycle, 40 % écrémés) : après 4 cycles, l'Étage 2 atteint <strong>14 529 907 sats (×2,91)</strong> dont <strong>3 811 963 sats</strong> sécurisés à froid sur BitBox02.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="notice-module notice-searchable">
-            <div class="notice-module-hdr" onclick="window.toggleNoticeSection(this)">
-                <h3>🚀 Fenêtre 6 — Étage 3 : Calculateur Turbo Options MSTR (Vertical Bull Call Spread)</h3>
-                <button class="btn-mini" onclick="event.stopPropagation(); window.allerSectionCockpit('sec-etage3')">Aller à cette fenêtre ↗</button>
-            </div>
-            <div class="notice-module-body">
-                <div class="notice-cols">
-                    <div class="notice-subbox">
-                        <h4>Fonctionnement &amp; Garde-Fous</h4>
+                        <h4>Fiscalité Art. 150 VH bis &amp; Suivi Mensuel</h4>
+                        <span class="formula-pill">PV Imposable = (A − B) − [ D × (A ÷ C) ]   (Exonéré si Cessions_Année + A ≤ 305 €)</span>
                         <ul>
-                            <li><strong>Plafond 5 % automatique :</strong> compare la prime payée cash à 5 % de votre patrimoine total réel (Coffre-Fort + PEA + Étage 2 + LDDS) et passe au rouge en cas de dépassement.</li>
-                            <li><strong>Préréglages 1 clic :</strong> <em>Scénario A (75/120)</em> si MSTR ~83 $ ; <em>✨ Effet Glissière (90/120)</em> si rebond ~98 $ (ticket réduit, cible plafond conservée à 120 $).</li>
-                            <li><strong>Alerte Règle des 75–80 % &amp; Zone Gamma :</strong> signale automatiquement dès que le profit latent atteint ≥ 75 % du gain max théorique ou si l'échéance tombe sous <strong>60 jours (DTE ≤ 60)</strong>.</li>
-                        </ul>
-                    </div>
-                    <div class="notice-subbox">
-                        <h4>Formules Options MSTR (1 contrat = 100 actions)</h4>
-                        <span class="formula-pill">Breakeven ($) = Strike_Plancher + [Prime_USD ÷ (100 × Contrats)]</span>
-                        <span class="formula-pill">Gain_Max_Brut (€) = [(Strike_Plafond − Strike_Plancher) × 100 × Contrats ÷ Taux_USD] − Prime_EUR</span>
-                        <span class="formula-pill">Sats_Recyclables = [Gain_Max_Brut × (1 − 0,30)] ÷ Cours_BTC_EUR × 10^8</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="notice-module notice-searchable">
-            <div class="notice-module-hdr" onclick="window.toggleNoticeSection(this)">
-                <h3>🇫🇷 Fenêtre 7 &amp; 8 — Fiscalité Art. 150 VH bis, Checklists &amp; Suivi Mensuel PEA/BTC</h3>
-                <button class="btn-mini" onclick="event.stopPropagation(); window.allerSectionCockpit('sec-fiscalite')">Aller à la Fiscalité ↗</button>
-            </div>
-            <div class="notice-module-body">
-                <div class="notice-cols">
-                    <div class="notice-subbox">
-                        <h4>Fiscalité Crypto France (Art. 150 VH bis CGI)</h4>
-                        <span class="formula-pill">PV Imposable = (A − B) − [ D × (A ÷ C) ]</span>
-                        <ul>
-                            <li><strong>A :</strong> Prix de cession brut en EUR • <strong>B :</strong> Frais de cession EUR.</li>
-                            <li><strong>C (Auto) :</strong> Valeur globale de <em>tout</em> votre portefeuille crypto au jour J (BitBox02 + Sas UTXO + Bitvavo BTC + USDC).</li>
-                            <li><strong>D (Auto/Éditable) :</strong> Prix total d'acquisition net en euros (somme de vos achats EUR − fractions déjà déduites).</li>
-                            <li><strong>Sursis &amp; Seuils :</strong> 0 € d'impôt sur les rotations <code>BTC ↔ USDC</code> ; exonération si cessions annuelles ≤ <strong>305 €</strong> ; sinon PFU <strong>30 %</strong> (Form. 2086). Déclaration <strong>3916-bis</strong> obligatoire chaque année pour Bitvavo (Pays-Bas).</li>
-                        </ul>
-                    </div>
-                    <div class="notice-subbox">
-                        <h4>Suivi Mensuel Dynamique PEA / BTC</h4>
-                        <ul>
-                            <li><strong>En-têtes PEA dynamiques :</strong> saisissez librement le titre acheté (<em>ASML, Air Liquide, MSCI World, Nasdaq-100...</em>) au-dessus du montant ; les colonnes s'actualisent automatiquement.</li>
-                            <li><strong>🎯 Rattraper cible :</strong> calcule le partage exact de votre DCA mensuel (ex. 1 252 €) pour ramener votre portefeuille global verrouillé vers <strong>50 / 25 / 25 %</strong> uniquement par flux entrant, sans jamais vendre ni générer d'impôt.</li>
-                            <li><strong>🔒 Verrouiller :</strong> fige le mois clos pour alimenter les cartes KPI, le bilan annuel et la courbe de projection 2050.</li>
+                            <li><strong>Taux paramétrables :</strong> PFU <code>31,4 %</code> et PS PEA <code>18,6 %</code> modifiables à tout moment ; boutons rapides frais de cession <code>0,15 % / 0,25 % / 0 %</code>.</li>
+                            <li><strong>Base D :</strong> (somme de vos achats EUR cumulés − fractions déjà déduites lors de cessions antérieures).</li>
+                            <li><strong>Déclarations :</strong> <code>3916-bis</code> (Bitvavo Pays-Bas, BitBox02 hors champ), <code>2086</code> (si cessions EUR annuelles &gt; 305 €), <code>2074/IFU</code> (CTO MSTR).</li>
                         </ul>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- MODES OPÉRATOIRES PAS-À-PAS -->
+        <!-- 5. MODES OPÉRATOIRES PAS-À-PAS -->
         <div class="full-panel notice-searchable">
             <h2>🗓️ 3. Modes Opératoires Pas-à-Pas (Vos 4 Routines de Pilotage)</h2>
             <div class="routine-grid">
                 <div class="routine-card">
-                    <h4>🟢 Démarrage Initial (À faire 1 fois)</h4>
+                    <h4>🟢 Démarrage Initial</h4>
                     <ol>
                         <li>Ouvrir le cockpit et vérifier <code>💾 Local actif</code>.</li>
-                        <li>Dans l'en-tête, cliquer sur <code>📂 Importer</code> pour charger votre sauvegarde JSON privée (BitBox02, Sas UTXO, Bitvavo C1, PEA et AV).</li>
-                        <li>Vérifier le cours BTC actuel (43 253 €) et le taux USD/EUR (1,0838).</li>
-                        <li>Cliquer sur <code>💾 Sauvegarder</code> puis <code>📥 Exporter</code> une copie JSON.</li>
+                        <li>Dans l'en-tête, cliquer sur <code>📂 Importer</code> pour charger votre sauvegarde <strong>🔐 chiffrée AES-256</strong> (ou JSON clair) exportée depuis votre PC.</li>
+                        <li>Cliquer <code>⚡ Cours BTC Direct</code>, <code>📈 Cours Bourse Direct</code> et <code>🔄 Sync URL</code>.</li>
+                        <li>Faire un <code>🔐 Export chiffré</code> de référence.</li>
                     </ol>
                 </div>
                 <div class="routine-card">
                     <h4>🔵 Routine Hebdomadaire (Dimanche — 10 min)</h4>
                     <ol>
-                        <li>Actualiser le <strong>Cours BTC (€)</strong> dans l'Inventaire.</li>
-                        <li>Relever les voyants on-chain (<code>MVRV-Z</code>, <code>Realized Price</code>, <code>Risque On-Chain</code>, <code>Whale</code>, <code>BTC/Or</code>).</li>
-                        <li>Vérifier la <strong>Zone détectée</strong> et le bandeau <strong>Kill-Switch</strong>.</li>
-                        <li>Cocher la case hebdomadaire dans la checklist (zéro action hors plan).</li>
+                        <li>Actualiser les cours directs et les signaux Astra (<code>🔄 Sync URL</code>).</li>
+                        <li>Mettre à jour les voyants on-chain (la date du relevé se met à jour automatiquement).</li>
+                        <li>Vérifier la Zone, le Plan Radar, le bandeau Kill-Switch et les éventuelles pastilles d'alerte.</li>
+                        <li>Cocher la case hebdomadaire dans la checklist.</li>
                     </ol>
                 </div>
                 <div class="routine-card">
                     <h4>🟠 Routine Mensuelle (Revenus — 15 min)</h4>
                     <ol>
                         <li>Passer les ordres sur <strong>Bitvavo Pro</strong> (<em>Limit Post-Only</em> 0,15 %) et sur le PEA.</li>
-                        <li>Cliquer sur <code>⚡ Ventil. Achat DCA</code> (ou <code>⚡</code> sur un filet BTC servi).</li>
-                        <li>Si le <strong>Sas UTXO</strong> affiche <code>PRÊT UTXO</code> (≥ 1 M sats / 500 €), transférer vers la BitBox02 (adresse vérifiée sur OLED) puis cliquer <code>🔒 Virer vers BitBox02</code>.</li>
-                        <li>Cliquer <code>📋 Copier pour Excel</code>, coller dans <code>Suivi_Etage_2_v2.xlsx</code> et verrouiller le mois.</li>
+                        <li>Ventiler via la <strong>modale v8.3</strong> (choix <code>0,15 %</code> / <code>0,25 %</code> ou <strong>sats exacts</strong>) et contrôler la ligne <code>🔍 Contrôle écran Bitvavo</code>.</li>
+                        <li>Si le <strong>Sas UTXO</strong> indique <code>PRÊT UTXO</code>, transférer vers BitBox02 puis cliquer <code>🔒 Virer vers BitBox02</code>.</li>
+                        <li>Copier vers Excel, verrouiller le mois et créer un <code>🔐 Export chiffré</code> (puis importer sur iPhone).</li>
                     </ol>
                 </div>
                 <div class="routine-card">
                     <h4>🟣 Routine Cycle &amp; Annuelle (Avril–Mai)</h4>
                     <ol>
-                        <li><strong>En surchauffe (Zone 3–4) :</strong> exécuter T1 (25 %), T2 (35 %), T3 (25 %) via les boutons <code>🟠 Vendre T1/T2/T3</code>.</li>
-                        <li><strong>En purge (Kill-Switch VERT) :</strong> recharger P1/P2/P3 puis cliquer <code>🔒 Écrémer vers BitBox02</code> (30–50 % du gain en sats).</li>
-                        <li><strong>En avril–mai :</strong> exporter les CSV Bitvavo, remplir <code>3916-bis</code> (Bitvavo), <code>2086</code> (uniquement si cession EUR) et <code>2074/IFU</code> (CTO MSTR).</li>
+                        <li><strong>Surchauffe (Zone 3–4) :</strong> vendre T1 (25 %), T2 (35 %), T3 (25 %) via la modale v8.3 (0 € d'impôt).</li>
+                        <li><strong>Purge (Kill-Switch VERT) :</strong> recharger P1/P2/P3 puis <code>🔒 Écrémer vers BitBox02</code> (30–50 % des sats gagnés, transfert coût au prorata strict).</li>
+                        <li><strong>Avril–Mai :</strong> exporter les CSV Bitvavo, remplir <code>3916-bis</code>, <code>2086</code> (si cessions EUR cumulées &gt; 305 €) et <code>2074/IFU</code> (MSTR).</li>
                     </ol>
                 </div>
             </div>
@@ -2352,11 +2248,14 @@
         compteCourant: "",
         lddsSecu: "",
         lddsTravaux: "",
-        horizonYear: 2050,
+        horizonYear: 2036,
+        schemaVersion: "",
+        initStockMonth: "2026-12",
+        taxRates: { pfu: 31.4, psPea: 18.6 },
         chartScale: "linear",
-        cloudSyncEnabled: true,
+        cloudSyncEnabled: false,
         kpiSourceMode: "real",
-        calibratedVersion: "public-anon-v82",
+        calibratedVersion: "public-anon-v83",
         peaCash: 0,
         peaVersements: 0,
         assuranceVie: {
@@ -2399,7 +2298,7 @@
                 asml: { rsi: 36.2, rsiOversold: 29.5, fibo618: 1120, fibo500: 1210, fibo382: 1300, alertLevel: 1, sweep: false, status: "🟡 ZONE D'ACCUMULATION FIBO", dailyPct: -1.59 },
                 airl: { rsi: 48.0, rsiOversold: 33.5, fibo618: 176,  fibo500: 183,  fibo382: 190,  alertLevel: 0, sweep: false, status: "⚪ Croisière / Observation", dailyPct: 0.25 }
             },
-            cowenMemo: "Version publique anonymisée : cliquez sur 📂 Importer (en haut à droite) pour charger votre sauvegarde JSON privée sur cet appareil."
+            cowenMemo: "Version publique anonymisée : cliquez sur 📂 Importer (en haut à droite) pour charger votre sauvegarde chiffrée AES-256 ou JSON privé sur cet appareil."
         },
         onChain: {
             athUsd: 109000,
@@ -2408,7 +2307,8 @@
             onchainRisk: 0.095,
             whaleScore: 0.78,
             btcGoldRatio: 11.0,
-            balancePriceUsd: 35000
+            balancePriceUsd: 35000,
+            updatedAt: "2026-12-11"
         },
         snowball: {
             alphaPct: 35,
@@ -2428,13 +2328,14 @@
         fiscalite: {
             cessionBrute: 1000,
             fiscFrais: 1.50,
+            cessionsAnnee: 0,
             prixAcqNetOverride: ""
         },
         checklists: [
             { id: "h1", freq: "Hebdo (Dim. 10m)", text: "Relevé température on-chain (ATH, MVRV-Z, Realized Price, BTC/Argent, BTC/Or) + contrôle discipline", done: false, date: "" },
             { id: "m1", freq: "Mensuel (5m)", text: "Exécution Dynamic DCA en ordre Limite Post-Only (Maker 0,15 %)", done: false, date: "" },
             { id: "m2", freq: "Mensuel (5m)", text: "Contrôle seuil hygiène UTXO (≥ 1 000 000 sats ou ≥ 500 €) avant retrait BitBox02", done: false, date: "" },
-            { id: "a1", freq: "Annuel (Avr–Mai)", text: "Export CSV + Formulaire 3916-bis + 2086 (si cession EUR) + 2074 (CTO)", done: false, date: "" }
+            { id: "a1", freq: "Annuel (Avr–Mai)", text: "Export CSV + Formulaire 3916-bis + 2086 (si cessions EUR > 305 €) + 2074 (CTO)", done: false, date: "" }
         ],
         tactique: {
             cycleId: "C1",
@@ -2453,12 +2354,14 @@
             feeRatePct: 0.15,
             skimmedEur: 0,
             skimmedBtc: 0,
+            skimmedCostEur: 0,
             includeInTotal: true,
             logs: []
         }
     };
 
     const STORAGE_KEY = "cap1252_data_master_v6_btc_asml_airl";
+    const SNAP_KEY = "cap1252_snapshots_v1";
     const ALL_KEYS = [
         "cap1252_data_master_v6_btc_asml_airl",
         "cap1252_data_master_v5_btc_asml_airl",
@@ -2483,7 +2386,7 @@
         updateSasUtxo, enregistrerAchatDcaZone1, integrerFilet49, transfererSasVersBitbox,
         appliquerCalibrageReel, exporterCsvEtage2, copierPressePapierExcel,
         setRadarMode, updateRadarField, updateRadarText, updateRadarPea, updateAstraFeedUrl, actualiserBitvavoDirect, actualiserBourseDirect, importerAstraFeedFile, chargerAstraFeedUrl, appliquerPlanRadarAuMois, updatePeaMeta, updateAvMeta, toggleIncludeAv, ajouterLigneAv, updateLigneAv, supprimerLigneAv, setKpiSourceMode, syncInitFromRealInventory, switchMainTab, allerSectionCockpit, toggleNoticeSection, toggleAllNoticeSections, filtrerNotice,
-        toggleCloudSync, manualSave, exporterDonnees, importerDonnees,
+        toggleCloudSync, manualSave, exporterDonnees, importerDonnees, exporterChiffre, restaurerSnapshot, updateInitStockMonth, updateTaxRate,
         openFeeOrderModal, closeFeeOrderModal, setFeeModalPct, onFeeModalManualPct,
         updateFeeModalPreview, confirmFeeOrderModal, setQuickTacFee, setQuickFiscFeePct,
         calculerTableauDeBord
@@ -2496,17 +2399,17 @@
             mois: m.mois || "Août 2026",
             sal: m.sal !== undefined ? m.sal : "",
             locked: Boolean(m.locked),
-            log: m.log !== undefined ? m.log : (appConfig.credit || 1252),
+            log: m.log !== undefined ? m.log : numOr(appConfig.credit, 1252),
             chg: m.chg !== undefined ? m.chg : 289,
             note: m.note || "",
             montantBtc: m.montantBtc !== undefined ? m.montantBtc : (ancienMontantWpea > 0 ? Math.round(ancienMontantWpea * 0.50) : ""),
             latBtc: m.latBtc !== undefined ? m.latBtc : "",
             montantAsml: m.montantAsml !== undefined ? m.montantAsml : (ancienPea > 0 ? Math.round(ancienPea / 2) : (ancienMontantWpea > 0 ? Math.round(ancienMontantWpea * 0.25) : "")),
             latAsml: m.latAsml !== undefined ? m.latAsml : (m.latPea !== undefined ? m.latPea : ""),
-            labelAsml: m.labelAsml !== undefined ? String(m.labelAsml) : "",
+            labelAsml: (m.labelAsml !== undefined && m.labelAsml !== null) ? String(m.labelAsml) : "",
             montantAirl: m.montantAirl !== undefined ? m.montantAirl : (ancienPea > 0 ? Math.round(ancienPea / 2) : (ancienMontantWpea > 0 ? Math.round(ancienMontantWpea * 0.25) : "")),
             latAirl: m.latAirl !== undefined ? m.latAirl : "",
-            labelAirl: m.labelAirl !== undefined ? String(m.labelAirl) : ""
+            labelAirl: (m.labelAirl !== undefined && m.labelAirl !== null) ? String(m.labelAirl) : ""
         };
     }
 
@@ -2515,6 +2418,8 @@
         const merged = { ...appConfig, ...incoming };
         // Ne jamais laisser la valeur par défaut de calibratedVersion masquer une sauvegarde plus ancienne
         merged.calibratedVersion = (incoming.calibratedVersion !== undefined) ? incoming.calibratedVersion : "";
+        merged.schemaVersion = (incoming.schemaVersion !== undefined) ? incoming.schemaVersion : "";
+        merged.taxRates = { ...appConfig.taxRates, ...(incoming.taxRates || {}) };
         // Migration transparente de l'ancien champ livretA vers lddsSecu
         if (incoming.livretA !== undefined && incoming.livretA !== "" && (incoming.lddsSecu === undefined || incoming.lddsSecu === "")) {
             merged.lddsSecu = incoming.livretA;
@@ -2589,6 +2494,7 @@
     }
 
     autoMigrateLegacyCryptoStateIfNeeded();
+    migrateTo83();
     isDataLoaded = true;
     applyConfigToDOM();
     calculerTableauDeBord();
@@ -2642,31 +2548,28 @@
                 // Chemin cloisonné par UID utilisateur (meilleure hygiène sécurité Firestore)
                 docRef = doc(db, 'artifacts', appId, 'users', user.uid, 'cap1252_v6', 'state');
                 let snap = await getDoc(docRef);
-                // Repli lecture seule sur l'ancien document v5 si le nouveau chemin UID est vide
-                if (!snap.exists() && !bestData) {
-                    const legacyRef = doc(db, 'artifacts', appId, 'public', 'data', 'cap1252_collection', 'progression_doc_btc_asml_airl');
-                    const legacySnap = await getDoc(legacyRef);
-                    if (legacySnap.exists()) snap = legacySnap;
-                }
+                // v8.1.4 : plus aucune lecture de l'ancien chemin « public » (donnée potentiellement lisible par d'autres).
                 if (snap.exists()) {
                     const data = snap.data();
                     const cloudUpdated = data.lastUpdated || 0;
                     const localUpdated = (bestData && bestData.lastUpdated) || 0;
                     if (cloudUpdated > localUpdated && Array.isArray(data.moisData)) {
+                        takeSnapshot('Avant restauration depuis le cloud');
                         moisData = data.moisData.map(normalizeMonthItem);
                         mergeConfig(data.appConfig);
                         autoMigrateLegacyCryptoStateIfNeeded();
-                        setStatus('cloudStatus', '☁️ Restauré & Migré (UID)', 'var(--success)');
+                        migrateTo83();
+                        setStatus('cloudStatus', '☁️ Restauré depuis le cloud de cet appareil', 'var(--success)');
                         localStorage.setItem(STORAGE_KEY, JSON.stringify({ moisData, appConfig, lastUpdated: Date.now() }));
                         applyConfigToDOM();
                         calculerTableauDeBord();
                         saveData(true);
                     } else {
-                        setStatus('cloudStatus', '☁️ Synchronisé (UID)', 'var(--success)');
+                        setStatus('cloudStatus', '☁️ Copie cloud à jour (cet appareil)', 'var(--success)');
                         saveData(true);
                     }
                 } else {
-                    setStatus('cloudStatus', '☁️ Prêt (UID)', 'var(--success)');
+                    setStatus('cloudStatus', '☁️ Cloud prêt (cet appareil)', 'var(--success)');
                     saveData(true);
                 }
             }
@@ -2686,6 +2589,7 @@
         document.getElementById('dcaInputRange').value = appConfig.dca;
 
         document.getElementById('initBtcInput').value = formatInputDisplay(appConfig.initBtc);
+        { const _ism = document.getElementById('initStockMonthInput'); if (_ism) _ism.value = appConfig.initStockMonth || ""; }
         document.getElementById('initAsmlInput').value = formatInputDisplay(appConfig.initAsml);
         document.getElementById('initAirlInput').value = formatInputDisplay(appConfig.initAirl);
 
@@ -2757,10 +2661,10 @@
 
     function saveData(immediate = false) {
         if (!isDataLoaded) return Promise.resolve();
-        appConfig.sal = parseVal(document.getElementById('salNum').value) || 2855;
+        appConfig.sal = numOr(document.getElementById('salNum').value, 2855);
         appConfig.credit = parseVal(document.getElementById('creditNum').value) !== "" ? parseVal(document.getElementById('creditNum').value) : 1252;
         appConfig.charg = parseVal(document.getElementById('chargNum').value) !== "" ? parseVal(document.getElementById('chargNum').value) : 289;
-        appConfig.dca = parseVal(document.getElementById('dcaInputNum').value) || 1252;
+        appConfig.dca = numOr(document.getElementById('dcaInputNum').value, 1252);
         appConfig.rendBtc = parseVal(document.getElementById('rendBtcNum').value) !== "" ? parseVal(document.getElementById('rendBtcNum').value) : 9;
         appConfig.rendAsml = parseVal(document.getElementById('rendAsmlNum').value) !== "" ? parseVal(document.getElementById('rendAsmlNum').value) : 15;
         appConfig.rendAirl = parseVal(document.getElementById('rendAirlNum').value) !== "" ? parseVal(document.getElementById('rendAirlNum').value) : 12;
@@ -2776,10 +2680,10 @@
         if (docRef && _fbSetDoc && appConfig.cloudSyncEnabled) {
             clearTimeout(debounceTimer);
             if (immediate) {
-                return _fbSetDoc(docRef, payload, { merge: true }).then(() => setStatus('cloudStatus', '☁️ Sauvegardé (UID)', 'var(--success)')).catch(() => {});
+                return _fbSetDoc(docRef, payload, { merge: true }).then(() => setStatus('cloudStatus', '☁️ Sauvegardé (cet appareil)', 'var(--success)')).catch(() => {});
             } else {
                 debounceTimer = setTimeout(() => {
-                    _fbSetDoc(docRef, payload, { merge: true }).then(() => setStatus('cloudStatus', '☁️ Sauvegardé (UID)', 'var(--success)')).catch(() => {});
+                    _fbSetDoc(docRef, payload, { merge: true }).then(() => setStatus('cloudStatus', '☁️ Sauvegardé (cet appareil)', 'var(--success)')).catch(() => {});
                 }, 800);
             }
         }
@@ -2796,12 +2700,12 @@
 
     function exporterDonnees() {
         saveData(true);
-        const data = { moisData, appConfig, version: "v8.2", exportedAt: new Date().toISOString() };
+        const data = { moisData, appConfig, version: "v8.3", exportedAt: new Date().toISOString() };
         const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
-        a.download = `cap1252_v8_2_vivant_${new Date().toISOString().slice(0,10)}.json`;
+        a.download = `cap1252_v8_3_vivant_${todayLocalISO()}.json`;
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);
@@ -2812,16 +2716,30 @@
         const file = event.target.files[0];
         if (!file) return;
         const reader = new FileReader();
-        reader.onload = function(e) {
+        reader.onload = async function(e) {
             try {
-                const imported = JSON.parse(e.target.result);
-                if (Array.isArray(imported.moisData)) {
-                    moisData = imported.moisData.map(normalizeMonthItem);
-                    mergeConfig(imported.appConfig);
-                    applyConfigToDOM();
-                    calculerTableauDeBord();
-                    saveData(true);
+                let imported = JSON.parse(e.target.result);
+                if (imported && imported.cap1252Encrypted) {
+                    if (!(window.crypto && crypto.subtle)) {
+                        alert("❌ Le déchiffrement exige un contexte sécurisé (https:// ou fichier local). Ouvre l'application depuis son adresse https ou depuis le fichier.");
+                        return;
+                    }
+                    const pass = await demanderMotDePasse("🔐 Mot de passe de la sauvegarde chiffrée", false);
+                    if (!pass) return;
+                    try {
+                        imported = await dechiffrerPayload(imported, pass);
+                    } catch (errDec) {
+                        alert("❌ Mot de passe incorrect ou fichier corrompu.");
+                        return;
+                    }
+                }
+                if (imported && Array.isArray(imported.moisData)) {
+                    if (!confirm("Importer ces données ? L'état actuel sera conservé dans un point de restauration (bouton ↩️ Restaurer).")) return;
+                    takeSnapshot('Avant import de fichier');
+                    appliquerImport(imported);
                     alert("✅ Données Cap 1252 importées avec succès !");
+                } else {
+                    alert("❌ Fichier non reconnu (structure « moisData » absente).");
                 }
             } catch(err) {
                 alert("❌ Erreur lors de la lecture du fichier JSON.");
@@ -2831,9 +2749,271 @@
         event.target.value = "";
     }
 
+    function appliquerImport(imported) {
+        moisData = imported.moisData.map(normalizeMonthItem);
+        mergeConfig(imported.appConfig);
+        appConfig.schemaVersion = "8.3";
+        applyConfigToDOM();
+        calculerTableauDeBord();
+        saveData(true);
+    }
+
     function formatEuro(val, decimals = 0) {
-        if (isNaN(val) || val === "" || val === null) return "0 €";
-        return new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: decimals }).format(val);
+        if (val === "" || val === null || val === undefined) return "0 €";
+        const n = Number(val);
+        if (!isFinite(n)) return "—";
+        return new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: decimals }).format(n);
+    }
+
+    // =========================================================================
+    // V8.1.4 : UTILITAIRES (valeurs par défaut sûres, dates locales, fiscalité paramétrable)
+    // =========================================================================
+    function numOr(val, def) { const v = parseVal(val); return (v === "" ? def : v); }
+
+    function todayLocalISO() {
+        const d = new Date();
+        const p = n => String(n).padStart(2, '0');
+        return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+    }
+
+    function daysBetweenISO(fromIso, toIso) {
+        const a = Date.parse(String(fromIso) + "T00:00:00Z");
+        const b = Date.parse(String(toIso) + "T00:00:00Z");
+        if (isNaN(a) || isNaN(b)) return 999;
+        return Math.max(0, Math.floor((b - a) / 86400000));
+    }
+
+    function monthKeyOf(str) { const p = parseMonthString(str); return p.year * 12 + p.monthIdx; }
+
+    function getInitKey() {
+        const m = /^(\d{4})-(\d{2})$/.exec(String(appConfig.initStockMonth || ""));
+        return m ? (parseInt(m[1], 10) * 12 + parseInt(m[2], 10) - 1) : -Infinity;
+    }
+
+    function getTaxRates() {
+        const tr = appConfig.taxRates || {};
+        const pfu = numOr(tr.pfu, 31.4);
+        const psPea = numOr(tr.psPea, 18.6);
+        return { pfu, psPea, pfuF: pfu / 100, psPeaF: psPea / 100 };
+    }
+
+    function fmtPct(x) { return String(Number(Number(x).toFixed(2))).replace('.', ','); }
+
+    // Base de coût BTC : lots BitBox02 + Sas UTXO + (Étage 2 : mise initiale − coût des sats déjà écrémés vers la BitBox02)
+    function getBtcCostBasisEur(includeE2 = true) {
+        const lotsCost = (appConfig.vaultLots || []).reduce((sum, l) => sum + (parseFloat(l.costEur) || 0), 0);
+        const sas = parseFloat(appConfig.sasUtxoCostEur) || 0;
+        let e2 = 0;
+        if (includeE2) {
+            const t = appConfig.tactique || {};
+            e2 = Math.max(0, (parseFloat(t.initialEur) || 0) - (parseFloat(t.skimmedCostEur) || 0));
+        }
+        return lotsCost + sas + e2;
+    }
+
+    function ocWarnChips(zInfo) {
+        const oc = appConfig.onChain || {};
+        let h = '';
+        const missing = [];
+        if (isNaN(zInfo.mvrv)) missing.push('MVRV-Z');
+        if (isNaN(zInfo.risk)) missing.push('Risque on-chain');
+        if (missing.length) h += `<span class="signal-chip danger" title="Une case vide n'est plus lue comme 0. La zone ne peut pas être déduite de cette donnée.">⚠️ Donnée manquante : ${missing.join(', ')} — zone à compléter</span>`;
+        if (oc.updatedAt) {
+            const age = daysBetweenISO(oc.updatedAt, todayLocalISO());
+            if (age > 14) h += `<span class="signal-chip warn">⏱ Relevé on-chain vieux de ${age} j (&gt; 14 j) — à rafraîchir</span>`;
+        } else {
+            h += `<span class="signal-chip warn">⏱ Date du relevé on-chain inconnue</span>`;
+        }
+        const t = appConfig.tactique || {};
+        const topUsd = (parseFloat(t.localTopEur) || 0) * getEurUsdRate();
+        const ath = parseFloat(oc.athUsd) || 0;
+        if (ath > 0 && topUsd > ath * 1.02) {
+            h += `<span class="signal-chip danger" title="Le sommet local saisi dépasse l'ATH saisi : l'un des deux est à corriger.">⚠️ Incohérence : sommet local ${Math.round(parseFloat(t.localTopEur)).toLocaleString('fr-FR')} € ≈ ${Math.round(topUsd).toLocaleString('fr-FR')} $ &gt; ATH saisi ${Math.round(ath).toLocaleString('fr-FR')} $</span>`;
+        }
+        return h;
+    }
+
+    // =========================================================================
+    // V8.1.4 : POINTS DE RESTAURATION (5 derniers, locaux à cet appareil)
+    // =========================================================================
+    function takeSnapshot(reason) {
+        try {
+            let arr = [];
+            try { arr = JSON.parse(localStorage.getItem(SNAP_KEY) || "[]"); } catch (e) { arr = []; }
+            if (!Array.isArray(arr)) arr = [];
+            arr.unshift({
+                ts: Date.now(),
+                reason: String(reason || ''),
+                moisData: JSON.parse(JSON.stringify(moisData)),
+                appConfig: JSON.parse(JSON.stringify(appConfig))
+            });
+            arr = arr.slice(0, 5);
+            while (arr.length > 0) {
+                try { localStorage.setItem(SNAP_KEY, JSON.stringify(arr)); return true; }
+                catch (e) { arr.pop(); }
+            }
+        } catch (e) {}
+        return false;
+    }
+
+    function restaurerSnapshot() {
+        let arr = [];
+        try { arr = JSON.parse(localStorage.getItem(SNAP_KEY) || "[]"); } catch (e) { arr = []; }
+        if (!Array.isArray(arr) || arr.length === 0) {
+            alert("Aucun point de restauration disponible sur cet appareil.");
+            return;
+        }
+        const lines = arr.map((sn, i) => `${i + 1}) ${new Date(sn.ts).toLocaleString('fr-FR')} — ${sn.reason}`).join('\n');
+        const raw = prompt(`Points de restauration (5 derniers, sur cet appareil) :\n\n${lines}\n\nNuméro à restaurer (1 = le plus récent) :`, "1");
+        if (raw === null) return;
+        const sn = arr[parseInt(raw, 10) - 1];
+        if (!sn || !Array.isArray(sn.moisData)) { alert("Numéro invalide."); return; }
+        if (!confirm(`Restaurer l'état du ${new Date(sn.ts).toLocaleString('fr-FR')} (${sn.reason}) ?\nL'état actuel sera lui-même conservé comme point de restauration.`)) return;
+        takeSnapshot('Avant restauration');
+        moisData = sn.moisData.map(normalizeMonthItem);
+        mergeConfig(sn.appConfig);
+        applyConfigToDOM();
+        calculerTableauDeBord();
+        saveData(true);
+        alert("✅ État restauré.");
+    }
+
+    // =========================================================================
+    // V8.1.4 : EXPORT / IMPORT CHIFFRÉ (AES-GCM 256 + PBKDF2-SHA256 250 000 itérations)
+    // =========================================================================
+    function _b64(bytes) {
+        let bin = '';
+        const CH = 0x8000;
+        for (let i = 0; i < bytes.length; i += CH) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + CH));
+        return btoa(bin);
+    }
+    function _unb64(str) {
+        const bin = atob(str);
+        const out = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+        return out;
+    }
+    async function _deriveKey(pass, salt, iter) {
+        const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pass), 'PBKDF2', false, ['deriveKey']);
+        return crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: iter, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+    }
+    async function chiffrerPayload(obj, pass) {
+        const iter = 250000;
+        const salt = crypto.getRandomValues(new Uint8Array(16));
+        const iv = crypto.getRandomValues(new Uint8Array(12));
+        const key = await _deriveKey(pass, salt, iter);
+        const ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, new TextEncoder().encode(JSON.stringify(obj)));
+        return { cap1252Encrypted: true, v: 1, kdf: 'PBKDF2-SHA256', iter, salt: _b64(salt), iv: _b64(iv), data: _b64(new Uint8Array(ct)) };
+    }
+    async function dechiffrerPayload(env, pass) {
+        const key = await _deriveKey(pass, _unb64(env.salt), env.iter || 250000);
+        const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: _unb64(env.iv) }, key, _unb64(env.data));
+        return JSON.parse(new TextDecoder().decode(pt));
+    }
+
+    function demanderMotDePasse(titre, confirmer) {
+        return new Promise(resolve => {
+            const ov = document.createElement('div');
+            ov.style.cssText = 'position:fixed;inset:0;background:rgba(2,6,23,.85);z-index:99999;display:flex;align-items:center;justify-content:center;padding:16px;';
+            const inpStyle = 'width:100%;margin-bottom:8px;padding:10px;border-radius:7px;border:1px solid #475569;background:#0f172a;color:#fff;box-sizing:border-box;font-size:14px;';
+            ov.innerHTML = `<div style="background:#1e293b;border:1px solid #475569;border-radius:12px;padding:18px;max-width:400px;width:100%;color:#e2e8f0;">
+                <div style="font-weight:700;margin-bottom:10px;line-height:1.4;">${escapeHtml(titre)}</div>
+                <input type="password" id="_pw1" autocomplete="off" placeholder="Mot de passe${confirmer ? ' (8 caractères minimum)' : ''}" style="${inpStyle}">
+                ${confirmer ? `<input type="password" id="_pw2" autocomplete="off" placeholder="Confirmer le mot de passe" style="${inpStyle}">` : ''}
+                <div id="_pwErr" style="color:#f87171;font-size:12px;min-height:16px;"></div>
+                <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:8px;">
+                    <button id="_pwCancel" style="padding:8px 14px;border-radius:7px;border:1px solid #475569;background:transparent;color:#e2e8f0;cursor:pointer;">Annuler</button>
+                    <button id="_pwOk" style="padding:8px 14px;border-radius:7px;border:none;background:#3b82f6;color:#fff;font-weight:700;cursor:pointer;">Valider</button>
+                </div></div>`;
+            document.body.appendChild(ov);
+            const p1 = ov.querySelector('#_pw1'), p2 = ov.querySelector('#_pw2'), err = ov.querySelector('#_pwErr');
+            const close = v => { ov.remove(); resolve(v); };
+            ov.querySelector('#_pwCancel').onclick = () => close(null);
+            const ok = () => {
+                if (confirmer) {
+                    if (p1.value.length < 8) { err.textContent = "8 caractères minimum."; return; }
+                    if (p1.value !== p2.value) { err.textContent = "Les deux mots de passe diffèrent."; return; }
+                } else if (!p1.value) { err.textContent = "Saisis le mot de passe."; return; }
+                close(p1.value);
+            };
+            ov.querySelector('#_pwOk').onclick = ok;
+            ov.addEventListener('keydown', ev => { if (ev.key === 'Enter') ok(); if (ev.key === 'Escape') close(null); });
+            p1.focus();
+        });
+    }
+
+    function _telechargerTexte(nom, texte) {
+        const blob = new Blob([texte], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url; a.download = nom;
+        document.body.appendChild(a); a.click(); document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+    }
+
+    async function exporterChiffre() {
+        if (!(window.crypto && crypto.subtle)) {
+            alert("❌ Le chiffrement exige un contexte sécurisé (https:// ou fichier local).");
+            return;
+        }
+        saveData(true);
+        const pass = await demanderMotDePasse("🔐 Sauvegarde chiffrée — choisis un mot de passe. Il n'est enregistré nulle part : en cas d'oubli, la sauvegarde est irrécupérable.", true);
+        if (!pass) return;
+        try {
+            const env = await chiffrerPayload({ moisData, appConfig, version: "v8.3", exportedAt: new Date().toISOString() }, pass);
+            _telechargerTexte(`cap1252_v8_3_chiffre_${todayLocalISO()}.json`, JSON.stringify(env));
+            alert("✅ Sauvegarde chiffrée téléchargée. Sans le mot de passe, son contenu est illisible. Pour la lire sur ton téléphone : ouvre l'application puis « 📂 Importer ».");
+        } catch (e) {
+            alert("❌ Échec du chiffrement : " + (e && e.message ? e.message : e));
+        }
+    }
+
+    function migrateTo83() {
+        if (appConfig.schemaVersion === "8.3") return;
+        const wasPre814 = !appConfig.schemaVersion;
+        if (wasPre814) {
+            takeSnapshot('Avant mise à jour v8.3');
+            if (!appConfig.horizonYear) appConfig.horizonYear = 2036;
+            if (appConfig.cloudSyncEnabled) {
+                let off = false;
+                try {
+                    off = confirm("🔒 Confidentialité (v8.3)
+
+Tes données financières sont actuellement copiées sur Firebase (Google) sous un compte anonyme lié à ce navigateur. Cette copie ne synchronise pas ton PC et ton téléphone.
+
+OK = désactiver la copie cloud (données locales + « Export chiffré » pour tes sauvegardes)
+Annuler = laisser le cloud actif");
+                } catch (e) {}
+                if (off) appConfig.cloudSyncEnabled = false;
+            }
+        }
+        if (appConfig.etage3 && appConfig.etage3.feesEur === undefined) appConfig.etage3.feesEur = 0;
+        if (appConfig.tactique && appConfig.tactique.skimmedCostEur === undefined) appConfig.tactique.skimmedCostEur = 0;
+        appConfig.schemaVersion = "8.3";
+        try {
+            const nowTs = Date.now();
+            localStorage.setItem(STORAGE_KEY, JSON.stringify({ moisData, appConfig, lastUpdated: nowTs }));
+            if (bestData) bestData.lastUpdated = nowTs;
+        } catch (e) {}
+    }
+
+    function updateInitStockMonth(val) {
+        appConfig.initStockMonth = String(val || "");
+        calculerTableauDeBord();
+        saveData();
+    }
+
+    function updateTaxRate(key, val) {
+        if (!appConfig.taxRates) appConfig.taxRates = { pfu: 31.4, psPea: 18.6 };
+        const v = parseVal(val);
+        if (v === "" || v < 0 || v > 100) {
+            alert("Taux invalide : saisis un pourcentage entre 0 et 100.");
+            applyConfigToDOM();
+            return;
+        }
+        appConfig.taxRates[key] = v;
+        calculerTableauDeBord();
+        saveData();
     }
 
     function parseMonthString(str) {
@@ -2940,7 +3120,7 @@
         for (let i = moisData.length - 1; i >= 0; i--) {
             const m = moisData[i];
             const amt = parseFloat(poche === 'asml' ? m.montantAsml : m.montantAirl) || 0;
-            const lbl = (poche === 'asml' ? m.labelAsml : m.labelAirl || "").trim();
+            const lbl = String((poche === 'asml' ? m.labelAsml : m.labelAirl) || "").trim();
             if (amt > 0 && lbl !== "") {
                 return { label: lbl, sourceMonth: m.mois, fromPurchase: true };
             }
@@ -2948,7 +3128,7 @@
         // 2. Repli : dernier nom renseigné même si le montant n'est pas encore saisi
         for (let i = moisData.length - 1; i >= 0; i--) {
             const m = moisData[i];
-            const lbl = (poche === 'asml' ? m.labelAsml : m.labelAirl || "").trim();
+            const lbl = String((poche === 'asml' ? m.labelAsml : m.labelAirl) || "").trim();
             if (lbl !== "") {
                 return { label: lbl, sourceMonth: m.mois, fromPurchase: false };
             }
@@ -2958,7 +3138,7 @@
 
     function getLatestLabelForInheritance(poche) {
         for (let i = moisData.length - 1; i >= 0; i--) {
-            const lbl = (poche === 'asml' ? moisData[i].labelAsml : moisData[i].labelAirl || "").trim();
+            const lbl = String((poche === 'asml' ? moisData[i].labelAsml : moisData[i].labelAirl) || "").trim();
             if (lbl !== "") return lbl;
         }
         return "";
@@ -3016,14 +3196,14 @@
         const nextM = (last.monthIdx + 1) % 12;
         const nextY = last.monthIdx === 11 ? last.year + 1 : last.year;
 
-        const dcaActuel = parseVal(document.getElementById('dcaInputNum').value) || 1252;
+        const dcaActuel = numOr(document.getElementById('dcaInputNum').value, 1252);
         const mBtc = Math.round(dcaActuel * 0.50);
         const mAsml = Math.round(dcaActuel * 0.25);
         const mAirl = dcaActuel - mBtc - mAsml;
 
         moisData.push({
             mois: `${moisNoms[nextM]} ${nextY}`,
-            sal: appConfig.sal || 2855,
+            sal: numOr(appConfig.sal, 2855),
             locked: false,
             montantBtc: mBtc,
             latBtc: "",
@@ -3033,7 +3213,7 @@
             montantAirl: mAirl,
             latAirl: "",
             labelAirl: getLatestLabelForInheritance('airl'),
-            log: appConfig.credit || 1252,
+            log: numOr(appConfig.credit, 1252),
             chg: appConfig.charg !== "" ? appConfig.charg : 289,
             note: ""
         });
@@ -3048,13 +3228,14 @@
             alert("⚠️ Déverrouillez d'abord le dernier mois avant de pouvoir le supprimer.");
             return;
         }
+        takeSnapshot('Avant suppression du dernier mois');
         moisData.pop();
         calculerTableauDeBord();
         saveData();
     }
 
     function appliquerCibleMois(idx) {
-        const dcaActuel = parseVal(document.getElementById('dcaInputNum').value) || 1252;
+        const dcaActuel = numOr(document.getElementById('dcaInputNum').value, 1252);
         moisData[idx].montantBtc = Math.round(dcaActuel * 0.50);
         moisData[idx].montantAsml = Math.round(dcaActuel * 0.25);
         moisData[idx].montantAirl = dcaActuel - moisData[idx].montantBtc - moisData[idx].montantAsml;
@@ -3064,13 +3245,13 @@
 
     // ASSISTANT DE RÉÉQUILIBRAGE GLOBAL INTELLIGENT (par flux entrant, sans vente)
     function rattraperCibleMois(idx) {
-        const dcaActuel = parseVal(document.getElementById('dcaInputNum').value) || 1252;
+        const dcaActuel = numOr(document.getElementById('dcaInputNum').value, 1252);
         let vBtc = parseFloat(appConfig.initBtc) || 0;
         let vAsml = parseFloat(appConfig.initAsml) || 0;
         let vAirl = parseFloat(appConfig.initAirl) || 0;
 
         for (let i = 0; i < moisData.length; i++) {
-            if (i === idx || !moisData[i].locked) continue;
+            if (i === idx || !moisData[i].locked || monthKeyOf(moisData[i].mois) <= getInitKey()) continue;
             const m = moisData[i];
             const rB = (m.latBtc !== "" && !isNaN(m.latBtc)) ? parseFloat(m.latBtc)/100 : 0;
             const rS = (m.latAsml !== "" && !isNaN(m.latAsml)) ? parseFloat(m.latAsml)/100 : 0;
@@ -3103,6 +3284,10 @@
 
     // INVENTAIRE & NOMINATIF
     function updateInventory(asset, field, val) {
+        if (asset === 'btc' && (field === 'qty' || field === 'pru')) {
+            syncVaultLotsToInventory();
+            return;
+        }
         appConfig.inventory[asset][field] = parseVal(val);
         updateDynamicPeaHeaders();
         renderInventoryAndNominatif();
@@ -3195,9 +3380,8 @@
     // V7.0 QUANT ENGINE : BITBOX02 LOTS + ON-CHAIN + KILL-SWITCH + CYCLES +
     // BOULE DE NEIGE + OPTIONS MSTR + FISCALITÉ ART. 150 VH BIS + EXPORT EXCEL
     // =========================================================================
-
     // =========================================================================
-    // V8.2 MODALE UNIVERSELLE D'ORDRE & CHOIX RAPIDE DES FRAIS (0,15% / 0,25% / PERSO)
+    // V8.2/V8.3 MODALE UNIVERSELLE D'ORDRE & CHOIX RAPIDE DES FRAIS (0,15% / 0,25% / PERSO)
     // =========================================================================
     let _feeModalState = null;
 
@@ -3231,7 +3415,7 @@
 
     function openFeeOrderModal(cfg) {
         _feeModalState = {
-            mode: cfg.mode, // 'DCA_BUY', 'FILET_BTC', 'BTC_TO_USDC', 'USDC_TO_BTC'
+            mode: cfg.mode,
             filetIndex: cfg.filetIndex !== undefined ? cfg.filetIndex : -1,
             labelSource: cfg.labelSource || 'Achat DCA',
             presetNote: cfg.presetNote || null
@@ -3375,6 +3559,7 @@
         }
 
         if (st.mode === 'DCA_BUY' || st.mode === 'FILET_BTC') {
+            takeSnapshot(st.mode === 'FILET_BTC' ? 'Avant ventilation filet BTC' : 'Avant ventilation achat DCA');
             if (st.mode === 'FILET_BTC' && st.filetIndex >= 0 && appConfig.filets[st.filetIndex]) {
                 appConfig.filets[st.filetIndex].status = 'done';
                 appConfig.filets[st.filetIndex].prix = price;
@@ -3392,7 +3577,7 @@
         const t = appConfig.tactique;
         const rate = getEurUsdRate();
         const fee = feePct / 100;
-        const today = new Date().toISOString().slice(0, 10);
+        const today = todayLocalISO();
         const curCycle = t.cycleId || 'C1';
         const orderTypeLbl = getOrderTypeLabelFromFee(feePct);
 
@@ -3402,6 +3587,7 @@
                 alert(`❌ Quantité BTC supérieure au stock disponible (${availBtc.toFixed(8)} BTC).`);
                 return;
             }
+            takeSnapshot('Avant rotation BTC → USDC');
             const eurNet = amt * price * (1 - fee);
             const usdcGot = exactNet !== null ? Number(exactNet.toFixed(2)) : Number((eurNet * rate).toFixed(2));
             const nextId = (t.logs || []).reduce((m, l) => Math.max(m, l.id || 0), 0) + 1;
@@ -3431,6 +3617,7 @@
             if (!ks.r1Ok || (ks.ceilingEur > 0 && price > ks.ceilingEur)) {
                 if (!confirm("🚨 L'alerte Kill-Switch est active sur cet ordre. Voulez-vous vraiment le forcer ?")) return;
             }
+            takeSnapshot('Avant rotation USDC → BTC');
             const eurNet = (amt / rate) * (1 - fee);
             const btcGot = exactNet !== null ? Number((Math.round(exactNet) / 1e8).toFixed(8)) : Number((eurNet / price).toFixed(8));
             const nextId = (t.logs || []).reduce((m, l) => Math.max(m, l.id || 0), 0) + 1;
@@ -3527,7 +3714,7 @@
         appConfig.vaultLots.push({
             id: nextId,
             label: `Lot ${nextId} — Retrait Bitvavo`,
-            date: new Date().toISOString().slice(0, 10),
+            date: todayLocalISO(),
             btcQty: 0.01000000,
             costEur: Math.round(0.01 * getTactiqueLiveBtcPrice())
         });
@@ -3556,6 +3743,7 @@
             alert("⚠️ Conservez au moins un lot dans la Forteresse BitBox02.");
             return;
         }
+        takeSnapshot('Avant suppression d\'un lot BitBox02');
         appConfig.vaultLots.splice(idx, 1);
         syncVaultLotsToInventory();
         renderInventoryAndNominatif();
@@ -3622,11 +3810,7 @@
         }
 
         let daysSinceSale = 999;
-        if (lastSaleDate) {
-            const d1 = new Date(lastSaleDate + "T00:00:00Z");
-            const d2 = new Date();
-            daysSinceSale = Math.max(0, Math.floor((d2 - d1) / (1000 * 60 * 60 * 24)));
-        }
+        if (lastSaleDate) daysSinceSale = daysBetweenISO(lastSaleDate, todayLocalISO());
         const dropFromLastSale = lastSalePriceEur > 0 ? ((liveEur / (lastSalePriceEur * (1 - fee))) - 1) : 0;
         const r1Ok = !lastSaleDate || daysSinceSale >= 14 || dropFromLastSale <= -0.25;
 
@@ -3700,6 +3884,8 @@
         setV('e3_feesEur', e3.feesEur !== undefined ? e3.feesEur : 0, true);
 
         setV('fisc_cessionBrute', fi.cessionBrute !== undefined ? fi.cessionBrute : 1000, true);
+        setV('fisc_cessionsAnnee', fi.cessionsAnnee !== undefined ? fi.cessionsAnnee : 0, true);
+        { const _tx = getTaxRates(); setV('tax_pfu', _tx.pfu, false); setV('tax_psPea', _tx.psPea, false); }
         setV('fisc_fraisCession', fi.fiscFrais !== undefined ? fi.fiscFrais : 1.50, false);
         if (fi.prixAcqNetOverride !== "" && fi.prixAcqNetOverride !== undefined) {
             setV('fisc_prixAcqNet', fi.prixAcqNetOverride, true);
@@ -3733,7 +3919,10 @@
     function updateOnChain(field, val) {
         const v = parseVal(val);
         if (!appConfig.onChain) appConfig.onChain = {};
-        appConfig.onChain[field] = (v === "" ? 0 : v);
+        appConfig.onChain[field] = (v === "" ? null : v);
+        if (['mvrvZ', 'onchainRisk', 'whaleScore', 'realizedPriceUsd', 'balancePriceUsd', 'btcGoldRatio', 'athUsd'].includes(field)) {
+            appConfig.onChain.updatedAt = todayLocalISO();
+        }
         renderTactique();
         saveData();
     }
@@ -3764,10 +3953,11 @@
 
     function appliquerPresetMstr(code) {
         if (!appConfig.etage3) appConfig.etage3 = {};
+        const keepFees = parseFloat(appConfig.etage3.feesEur) || 0;
         if (code === 'A') {
-            appConfig.etage3 = { spreadLabel: "MSTR 75/120 LEAPS 15m (Scénario A)", spotUsd: 83, strikeLow: 75, strikeHigh: 120, contracts: 1, primeEur: 1120, valActuelleEur: 1120, dte: 450 };
+            appConfig.etage3 = { spreadLabel: "MSTR 75/120 LEAPS 15m (Scénario A)", spotUsd: 83, strikeLow: 75, strikeHigh: 120, contracts: 1, primeEur: 1120, valActuelleEur: 1120, dte: 450, feesEur: keepFees };
         } else {
-            appConfig.etage3 = { spreadLabel: "MSTR 90/120 Effet Glissière (Scénario B)", spotUsd: 98, strikeLow: 90, strikeHigh: 120, contracts: 1, primeEur: 850, valActuelleEur: 850, dte: 450 };
+            appConfig.etage3 = { spreadLabel: "MSTR 90/120 Effet Glissière (Scénario B)", spotUsd: 98, strikeLow: 90, strikeHigh: 120, contracts: 1, primeEur: 850, valActuelleEur: 850, dte: 450, feesEur: keepFees };
         }
         applyTactiqueToDOM();
         renderEtage3();
@@ -3789,12 +3979,13 @@
     function toggleChecklist(idx, checked) {
         if (!appConfig.checklists || !appConfig.checklists[idx]) return;
         appConfig.checklists[idx].done = Boolean(checked);
-        appConfig.checklists[idx].date = checked ? new Date().toISOString().slice(0, 10) : "";
+        appConfig.checklists[idx].date = checked ? todayLocalISO() : "";
         renderChecklists();
         saveData(true);
     }
 
     function resetChecklists() {
+        takeSnapshot('Avant réinitialisation des checklists');
         (appConfig.checklists || []).forEach(c => { c.done = false; c.date = ""; });
         renderChecklists();
         saveData(true);
@@ -3843,7 +4034,7 @@
             ? Math.max(0, (1 - ((netSats / 1e8) * execPrice) / eurAmt) * 100)
             : feePct;
 
-        const ratioE2 = zoneInfo.routeE2; // 0.10 in Zone 1, 0.00 in Zones 2-4
+        const ratioE2 = zoneInfo.routeE2;
         const satsE2 = Math.round(netSats * ratioE2);
         const satsE1 = netSats - satsE2;
 
@@ -3868,7 +4059,7 @@
             t.logs.unshift({
                 id: nextId,
                 cycle: t.cycleId || "C1",
-                date: new Date().toISOString().slice(0, 10),
+                date: todayLocalISO(),
                 type: 'DCA_RENFORT',
                 orderType: getOrderTypeLabelFromFee(usedFeePct),
                 feePct: Number(usedFeePct.toFixed(2)),
@@ -3920,11 +4111,12 @@
         const netBtc = Number((netSats / 1e8).toFixed(8));
         const sasCost = parseFloat(appConfig.sasUtxoCostEur) || Math.round(netBtc * getTactiqueLiveBtcPrice());
 
+        takeSnapshot('Avant transfert Sas UTXO → BitBox02');
         const nextId = (appConfig.vaultLots || []).reduce((m, l) => Math.max(m, l.id || 0), 0) + 1;
         appConfig.vaultLots.push({
             id: nextId,
             label: `Lot ${nextId} — Retrait Sas UTXO (-${feeSats} sats)`,
-            date: new Date().toISOString().slice(0, 10),
+            date: todayLocalISO(),
             btcQty: netBtc,
             costEur: Number(sasCost.toFixed(2))
         });
@@ -3941,7 +4133,7 @@
     }
 
     function appliquerCalibrageReel() {
-        alert("🔒 Version publique anonymisée : utilisez le bouton 📂 Importer (en haut à droite) avec votre fichier de sauvegarde JSON privé exporté depuis votre PC.");
+        alert("🔒 Version publique anonymisée : utilise le bouton 📂 Importer (en haut à droite) avec ta sauvegarde 🔐 chiffrée AES-256 (ou JSON clair) exportée depuis ton PC.");
     }
 
     function toggleIncludeTactique(checked) {
@@ -4045,22 +4237,29 @@
         const btcSkim = Number((livePrice > 0 ? (skimEur / livePrice) : 0).toFixed(8));
         const usdcSkim = Number((skimEur * rate).toFixed(2));
 
-        if ((parseFloat(t.btcQty) || 0) >= btcSkim) {
-            t.btcQty = Number(Math.max(0, (parseFloat(t.btcQty) || 0) - btcSkim).toFixed(8));
-        } else {
-            t.usdcQty = Number(Math.max(0, (parseFloat(t.usdcQty) || 0) - usdcSkim).toFixed(2));
+        const _availSkimBtc = parseFloat(t.btcQty) || 0;
+        if (_availSkimBtc + 1e-8 < btcSkim) {
+            alert(`❌ Stock BTC insuffisant sur l'Étage 2 (${_availSkimBtc.toFixed(8)} BTC disponibles pour ${btcSkim.toFixed(8)} BTC à écrémer).\nUn retrait on-chain ne peut partir que de BTC : convertis d'abord de l'USDC en BTC (rotation USDC → BTC), puis écrème.`);
+            return;
         }
+        takeSnapshot('Avant écrémage vers la BitBox02');
+        t.btcQty = Number(Math.max(0, _availSkimBtc - btcSkim).toFixed(8));
+        // Prorata strict du coût en euros restant de l'Étage 2 (Art. 150 VH bis : le PTA global D reste rigoureusement invariant)
+        const _e2RemCost = Math.max(0, (parseFloat(t.initialEur) || 0) - (parseFloat(t.skimmedCostEur) || 0));
+        const _shareE2 = curValEur > 0 ? Math.min(1, (btcSkim * livePrice) / curValEur) : (_availSkimBtc > 0 ? Math.min(1, btcSkim / _availSkimBtc) : 0);
+        const _skimCost = Number((_e2RemCost * _shareE2).toFixed(2));
+        t.skimmedCostEur = Number(((parseFloat(t.skimmedCostEur) || 0) + _skimCost).toFixed(2));
         t.skimmedEur = Number(((parseFloat(t.skimmedEur) || 0) + skimEur).toFixed(2));
         t.skimmedBtc = Number(((parseFloat(t.skimmedBtc) || 0) + btcSkim).toFixed(8));
 
-        // Add directly as a new lot inside Forteresse BitBox02 (cost 0 € because fabricated sats!)
+        // Nouveau lot BitBox02 : coût = PRU d'entrée de l'Étage 2 (le coût fiscal suit les sats, il n'est pas à 0 €)
         const nextLotId = (appConfig.vaultLots || []).reduce((m, l) => Math.max(m, l.id || 0), 0) + 1;
         appConfig.vaultLots.push({
             id: nextLotId,
             label: `Écrémage Souverain ${t.cycleId || 'C1'} (Alpha É2)`,
-            date: new Date().toISOString().slice(0, 10),
+            date: todayLocalISO(),
             btcQty: btcSkim,
-            costEur: 0
+            costEur: _skimCost
         });
         syncVaultLotsToInventory();
 
@@ -4068,7 +4267,7 @@
         t.logs.unshift({
             id: nextId,
             cycle: t.cycleId || "C1",
-            date: new Date().toISOString().slice(0, 10),
+            date: todayLocalISO(),
             type: 'SKIM',
             orderType: 'Transfert On-Chain',
             prixEur: livePrice,
@@ -4090,7 +4289,7 @@
         t.logs.unshift({
             id: nextId,
             cycle: t.cycleId || "C1",
-            date: new Date().toISOString().slice(0, 10),
+            date: todayLocalISO(),
             type: t.mode === 'BTC' ? 'BTC_TO_USDC' : 'USDC_TO_BTC',
             orderType: 'Limit Post-Only (Maker)',
             prixEur: getTactiqueLiveBtcPrice(),
@@ -4115,6 +4314,7 @@
     }
 
     function supprimerTactiqueLog(idx) {
+        takeSnapshot('Avant suppression d\'une ligne du journal É2');
         appConfig.tactique.logs.splice(idx, 1);
         renderTactique();
         saveData();
@@ -4174,7 +4374,7 @@
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
-        a.download = `Export_Journal_Etage_2_${new Date().toISOString().slice(0, 10)}.csv`;
+        a.download = `Export_Journal_Etage_2_${todayLocalISO()}.csv`;
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);
@@ -4378,7 +4578,8 @@
         const maxGrossEur = rate > 0 ? maxGrossUsd / rate : 0;
         const totalCostUsd = totalCostEur * rate;
         const maxProfitBrutEur = Math.max(0, maxGrossEur - totalCostEur);
-        const pfuEur = maxProfitBrutEur * 0.30;
+        const tx = getTaxRates();
+        const pfuEur = maxProfitBrutEur * tx.pfuF;
         const maxProfitNetEur = maxProfitBrutEur - pfuEur;
         const multipleBrut = totalCostEur > 0 ? (maxProfitBrutEur / totalCostEur) : 0;
         const breakevenUsd = kLow + (totalCostUsd / (100 * contracts));
@@ -4413,7 +4614,7 @@
         document.getElementById('e3_gainmax_sub').textContent = `Largeur : ${widthUsd} $ × 100 × ${contracts} = ${maxGrossUsd.toLocaleString('fr-FR')} $`;
 
         document.getElementById('e3_gainmax_net').textContent = formatEuro(maxProfitNetEur);
-        document.getElementById('e3_sats_recyclables').textContent = `PFU 30 % : ${formatEuro(pfuEur)} • ≈ ${satsRecyclables.toLocaleString('fr-FR')} sats recyclables É1`;
+        document.getElementById('e3_sats_recyclables').textContent = `PFU ${fmtPct(tx.pfu)} % : ${formatEuro(pfuEur)} • ≈ ${satsRecyclables.toLocaleString('fr-FR')} sats recyclables É1`;
 
         const curProfitEur = valActEur - totalCostEur;
         const pctMax = (primeEur > 0 && maxProfitBrutEur > 0) ? (curProfitEur / maxProfitBrutEur) * 100 : 0;
@@ -4429,11 +4630,11 @@
                 ? `<strong style="color:var(--danger);">⚠️ ZONE GAMMA (${dte}j ≤ 60j) : CLÔTURER !</strong>`
                 : `Échéance : ${dte} jours restants (sain > 60j)`;
             if (pctMax >= 75) {
-                stBox.innerHTML = `<strong style="color:var(--success);">🎯 RÈGLE DES 75–80 % ATTEINTE (${pctMax.toFixed(1)} %) :</strong> Clôturer le Vertical Bull Call Spread maintenant, provisionner le PFU 30 % (${formatEuro(Math.max(0, curProfitEur * 0.30))}) et recycler le net (${formatEuro(curProfitEur * 0.70)}) vers la BitBox02 !`;
+                stBox.innerHTML = `<strong style="color:var(--success);">🎯 RÈGLE DES 75–80 % ATTEINTE (${pctMax.toFixed(1)} %) :</strong> Clôturer le Vertical Bull Call Spread maintenant, provisionner le PFU ${fmtPct(tx.pfu)} % (${formatEuro(Math.max(0, curProfitEur * tx.pfuF))}) et recycler le net (${formatEuro(curProfitEur * (1 - tx.pfuF))}) vers la BitBox02 !`;
             } else if (gammaDanger) {
                 stBox.innerHTML = `<strong style="color:var(--danger);">🚨 ZONE DE DANGER GAMMA (${dte} jours) :</strong> Ne jamais conserver un spread dans les 45–60 derniers jours pour éviter toute assignation/exercice physique sur CTO.`;
             } else {
-                stBox.innerHTML = `Position active (<strong>${escapeHtml(e3.spreadLabel || 'MSTR Spread')}</strong>) — Perte max strictement bornée à <strong>${formatEuro(primeEur)}</strong> (zéro appel de marge). Cible clôture anticipée (75 %) : valeur spread ≈ <strong>${formatEuro(primeEur + maxProfitBrutEur * 0.75)}</strong>.`;
+                stBox.innerHTML = `Position active (<strong>${escapeHtml(e3.spreadLabel || 'MSTR Spread')}</strong>) — Coût total engagé (prime + frais) : <strong>${formatEuro(totalCostEur)}</strong> (perte max strictement bornée, zéro appel de marge). Cible clôture anticipée (75 %) : valeur spread ≈ <strong>${formatEuro(totalCostEur + maxProfitBrutEur * 0.75)}</strong>.`;
             }
         } else {
             progEl.textContent = "En attente";
@@ -4454,17 +4655,20 @@
         const valGlobaleC = e1Valo + sasValo + e2Valo;
 
         // Prix total d'acquisition net auto (D) = Somme coûts BitBox02 + Sas UTXO + Mise É2
-        const lotsCost = (appConfig.vaultLots || []).reduce((s, l) => s + (parseFloat(l.costEur) || 0), 0);
-        const autoD = lotsCost + (parseFloat(appConfig.sasUtxoCostEur) || 0) + (parseFloat(appConfig.tactique.initialEur) || 0);
+        const autoD = getBtcCostBasisEur(true);
         const D = (fi.prixAcqNetOverride !== "" && fi.prixAcqNetOverride !== undefined) ? (parseFloat(fi.prixAcqNetOverride) || 0) : autoD;
 
         const A = parseFloat(fi.cessionBrute) || 0;
         const B = parseFloat(fi.fiscFrais) || 0;
 
         const fractionCap = valGlobaleC > 0 ? D * (A / valGlobaleC) : 0;
-        const exonere = A <= 305;
+        const cessionsAnnee = parseFloat(fi.cessionsAnnee) || 0;
+        const exonere = (cessionsAnnee + A) <= 305;
         const pvImposable = exonere ? 0 : ((A - B) - fractionCap);
-        const pfu30 = Math.max(0, pvImposable * 0.30);
+        const txF = getTaxRates();
+        const pfu30 = Math.max(0, pvImposable * txF.pfuF);
+        const lblPfu = document.getElementById('fisc_pfu_label');
+        if (lblPfu) lblPfu.textContent = `PFU ${fmtPct(txF.pfu)} % estimé :`;
         const nouveauD = Math.max(0, D - fractionCap);
 
         const cEl = document.getElementById('fisc_valGlobaleDisplay');
@@ -4484,7 +4688,7 @@
         const exBadge = document.getElementById('fisc_exoneration_badge');
         if (exBadge) {
             exBadge.className = 'alloc-pill ' + (exonere ? 'alloc-ok' : 'alloc-warn');
-            exBadge.textContent = exonere ? 'EXONÉRÉ (Cessions ≤ 305 €/an)' : 'IMPOSABLE — Déclarer Form. 2086';
+            exBadge.textContent = exonere ? `EXONÉRÉ (cumul annuel ${formatEuro(cessionsAnnee + A)} ≤ 305 €)` : `IMPOSABLE — cumul annuel ${formatEuro(cessionsAnnee + A)} > 305 € — Form. 2086`;
         }
 
         const sursisCount = (appConfig.tactique.logs || []).filter(l => l.type === 'BTC_TO_USDC' || l.type === 'USDC_TO_BTC').length;
@@ -4594,7 +4798,7 @@
         }
         const sigRow = document.getElementById('onchain_signals_row');
         if (sigRow) {
-            const dcaBase = parseVal(document.getElementById('dcaInputNum').value) || 1252;
+            const dcaBase = numOr(document.getElementById('dcaInputNum').value, 1252);
             const dcaBtcBase = Math.round(dcaBase * 0.50);
             const dcaAdj = Math.round(dcaBtcBase * zInfo.mult);
             sigRow.innerHTML = `
@@ -4603,9 +4807,10 @@
                 <span class="signal-chip ${zInfo.mvrv < 0 ? 'ok' : (zInfo.mvrv >= 2.5 ? 'danger' : 'warn')}">MVRV-Z : ${isNaN(zInfo.mvrv) ? '—' : zInfo.mvrv.toFixed(2)}</span>
                 <span class="signal-chip ${zInfo.risk < 0.1 ? 'ok' : 'warn'}">Risque On-Chain : ${isNaN(zInfo.risk) ? '—' : zInfo.risk.toFixed(3)}</span>
                 <span class="signal-chip ${zInfo.whale >= 0.8 ? 'ok' : 'warn'}">Whale : ${isNaN(zInfo.whale) ? '—' : zInfo.whale.toFixed(2)}</span>
-                <span class="signal-chip ${(appConfig.radar && appConfig.radar.btcSilverPct1y <= 25) ? 'ok' : 'warn'}">🥈 BTC/Argent : ${appConfig.radar && appConfig.radar.btcSilverRatio ? Number(appConfig.radar.btcSilverRatio).toFixed(0) + ' oz (' + Number(appConfig.radar.btcSilverPct1y || 0).toFixed(0) + '%)' : '—'}</span>
+                <span class="signal-chip ${(appConfig.radar && Number.isFinite(parseFloat(appConfig.radar.btcSilverPct1y)) && parseFloat(appConfig.radar.btcSilverPct1y) <= 25) ? 'ok' : 'warn'}">🥈 BTC/Argent : ${appConfig.radar && appConfig.radar.btcSilverRatio ? Number(appConfig.radar.btcSilverRatio).toFixed(0) + ' oz (' + Number(appConfig.radar.btcSilverPct1y || 0).toFixed(0) + '%)' : '—'}</span>
                 <span class="signal-chip ${zInfo.btcGold <= 10.5 ? 'ok' : 'warn'}">🥇 BTC/Or : ${isNaN(zInfo.btcGold) ? '—' : zInfo.btcGold.toFixed(1)}</span>
                 <span class="signal-chip ok">DCA BTC Zone ${zInfo.zone} : ${formatEuro(dcaAdj)}/mois (${Math.round(zInfo.mult * 100)} %)</span>
+                ${ocWarnChips(zInfo)}
             `;
         }
 
@@ -4881,6 +5086,7 @@
     }
 
     function supprimerFilet(index) {
+        takeSnapshot('Avant suppression d\'un filet');
         appConfig.filets.splice(index, 1);
         renderFilets();
         saveData();
@@ -4954,10 +5160,10 @@
     function calculerTableauDeBord() {
         if (!isDataLoaded) return;
 
-        const salaireGlobal = parseVal(document.getElementById('salNum').value) || 2855;
+        const salaireGlobal = numOr(document.getElementById('salNum').value, 2855);
         const logementFixe = parseVal(document.getElementById('creditNum').value) !== "" ? parseVal(document.getElementById('creditNum').value) : 1252;
         const charges = parseVal(document.getElementById('chargNum').value) !== "" ? parseVal(document.getElementById('chargNum').value) : 289;
-        const dcaGlobal = parseVal(document.getElementById('dcaInputNum').value) || 1252;
+        const dcaGlobal = numOr(document.getElementById('dcaInputNum').value, 1252);
 
         const initBtc  = parseFloat(appConfig.initBtc)  || 0;
         const initAsml = parseFloat(appConfig.initAsml) || 0;
@@ -4993,6 +5199,7 @@
         }
 
         let countLockedBilan = 0;
+        const _initKey = getInitKey();
         let bilanBtc = 0, bilanAsml = 0, bilanAirl = 0;
 
         moisData.forEach(item => {
@@ -5001,6 +5208,8 @@
             const mAirl = parseFloat(item.montantAirl) || 0;
 
             if (item.locked) {
+                const _afterInit = monthKeyOf(item.mois) > _initKey;  // les mois déjà compris dans le stock de départ ne sont pas recomptés
+                if (_afterInit) {
                 verseBtc  += mBtc;
                 verseAsml += mAsml;
                 verseAirl += mAirl;
@@ -5016,6 +5225,7 @@
                 if (item.latBtc  !== "" && !isNaN(item.latBtc))  { sumLatBtc  += parseFloat(item.latBtc);  cntLatBtc++; }
                 if (item.latAsml !== "" && !isNaN(item.latAsml)) { sumLatAsml += parseFloat(item.latAsml); cntLatAsml++; }
                 if (item.latAirl !== "" && !isNaN(item.latAirl)) { sumLatAirl += parseFloat(item.latAirl); cntLatAirl++; }
+                }
 
                 const yr = parseMonthString(item.mois).year;
                 if (filtreSelection === "all" || filtreSelection === "year_" + yr) {
@@ -5180,14 +5390,22 @@
         document.getElementById('bilan_part_airl').innerText = `${formatEuro(bilanAirl)} (${totalEpargneBilan > 0 ? ((bilanAirl/totalEpargneBilan)*100).toFixed(1) : 0}%)`;
 
         // PROJECTION CALENDRIER EXACT (Correction Bug #2 : vrai mois de départ -> déc. horizonYear)
-        const startDate = parseMonthString(moisData[0] ? moisData[0].mois : "Août 2026");
-        const horizonYear = appConfig.horizonYear || 2050;
-        const totalMoisHorizon = Math.max(12, ((horizonYear - startDate.year) * 12) + (12 - startDate.monthIdx));
+        const _hasInit = _initKey > -Infinity;
+        const startDate = _hasInit
+            ? { year: Math.floor((_initKey + 1) / 12), monthIdx: (_initKey + 1) % 12 }
+            : parseMonthString(moisData[0] ? moisData[0].mois : "Août 2026");
+        const horizonYear = appConfig.horizonYear || 2036;
+        const endMonthIdx = (horizonYear === 2036) ? 5 : 11;   // 2036 = mi-année (fin juin) ; autres jalons = fin décembre
+        const totalMoisHorizon = Math.max(1, ((horizonYear - startDate.year) * 12) + (endMonthIdx - startDate.monthIdx) + 1);
+        const horizonLabel = (horizonYear === 2036) ? 'mi-2036' : String(horizonYear);
+        const startLabel = `${moisNoms[startDate.monthIdx]} ${startDate.year}`;
+        const lockedByKey = {};
+        moisData.forEach(it => { if (it.locked) lockedByKey[monthKeyOf(it.mois)] = it; });
 
-        document.getElementById('horizonTitleYear').innerText = horizonYear;
-        document.getElementById('renteHorizonYear').innerText = horizonYear;
-        document.getElementById('chartHorizonYear').innerText = horizonYear;
-        document.getElementById('horizonMonthsCount').innerText = `(${totalMoisHorizon} mois depuis ${moisData[0] ? moisData[0].mois : 'Août 2026'})`;
+        document.getElementById('horizonTitleYear').innerText = horizonLabel;
+        document.getElementById('renteHorizonYear').innerText = horizonLabel;
+        document.getElementById('chartHorizonYear').innerText = horizonLabel;
+        document.getElementById('horizonMonthsCount').innerText = `(${totalMoisHorizon} mois depuis ${startLabel}${_hasInit ? ' — stock de départ valorisé à fin ' + moisNoms[(_initKey % 12)] + ' ' + Math.floor(_initKey / 12) : ''})`;
 
         const tauxMensuelBtcIdealFixe  = Math.pow(1 + IDEAL_FIXED_BTC_ANNUAL,  1/12) - 1;
         const tauxMensuelAsmlIdealFixe = Math.pow(1 + IDEAL_FIXED_ASML_ANNUAL, 1/12) - 1;
@@ -5217,13 +5435,14 @@
             let rAsmlMois = tauxMensuelAsmlCurseur;
             let rAirlMois = tauxMensuelAirlCurseur;
 
-            if (m < moisData.length && moisData[m].locked) {
-                vBtc  = parseFloat(moisData[m].montantBtc)  || 0;
-                vAsml = parseFloat(moisData[m].montantAsml) || 0;
-                vAirl = parseFloat(moisData[m].montantAirl) || 0;
-                if (moisData[m].latBtc  !== "" && !isNaN(moisData[m].latBtc))  rBtcMois  = parseFloat(moisData[m].latBtc) / 100;
-                if (moisData[m].latAsml !== "" && !isNaN(moisData[m].latAsml)) rAsmlMois = parseFloat(moisData[m].latAsml) / 100;
-                if (moisData[m].latAirl !== "" && !isNaN(moisData[m].latAirl)) rAirlMois = parseFloat(moisData[m].latAirl) / 100;
+            const _lm = lockedByKey[curYear * 12 + curMonthIdx];
+            if (_lm) {
+                vBtc  = parseFloat(_lm.montantBtc)  || 0;
+                vAsml = parseFloat(_lm.montantAsml) || 0;
+                vAirl = parseFloat(_lm.montantAirl) || 0;
+                if (_lm.latBtc  !== "" && !isNaN(_lm.latBtc))  rBtcMois  = parseFloat(_lm.latBtc) / 100;
+                if (_lm.latAsml !== "" && !isNaN(_lm.latAsml)) rAsmlMois = parseFloat(_lm.latAsml) / 100;
+                if (_lm.latAirl !== "" && !isNaN(_lm.latAirl)) rAirlMois = parseFloat(_lm.latAirl) / 100;
             }
 
             verseBtcProj  += vBtc;
@@ -5269,19 +5488,25 @@
         const renteBrutePea = ((capAsmlR + capAirlR) * 0.04) / 12;
         const renteBruteTot = renteBruteBtc + renteBrutePea;
 
-        const gainRatioBtc = capBtcR > 0 ? Math.max(0, (capBtcR - verseBtcProj) / capBtcR) : 0;
+        // Base fiscale : le stock de départ est une VALORISATION ; le vrai prix de revient vient de l'inventaire (lots BitBox02, Sas, Étage 2, versements PEA)
+        const txR = getTaxRates();
+        const _realCostBtc = getBtcCostBasisEur(true);
+        const _verseBtcFisc = verseBtcProj - initBtc + (_realCostBtc > 0 ? _realCostBtc : initBtc);
+        const gainRatioBtc = capBtcR > 0 ? Math.max(0, (capBtcR - _verseBtcFisc) / capBtcR) : 0;
         const capPeaTot = capAsmlR + capAirlR;
-        const versePeaTot = verseAsmlProj + verseAirlProj;
+        const _peaVers = parseFloat(appConfig.peaVersements) || 0;
+        const versePeaTot = (verseAsmlProj + verseAirlProj) - (initAsml + initAirl) + (_peaVers > 0 ? _peaVers : (initAsml + initAirl));
         const gainRatioPea = capPeaTot > 0 ? Math.max(0, (capPeaTot - versePeaTot) / capPeaTot) : 0;
 
-        const taxBtc = renteBruteBtc * gainRatioBtc * 0.30;   // PFU 30 % sur plus-value BTC
-        const taxPea = renteBrutePea * gainRatioPea * 0.172;  // PS 17,2 % sur plus-value PEA > 5 ans
+        const taxBtc = renteBruteBtc * gainRatioBtc * txR.pfuF;     // PFU sur plus-value BTC (taux paramétrable)
+        const taxPea = renteBrutePea * gainRatioPea * txR.psPeaF;   // PS sur plus-value PEA > 5 ans (IR exonéré)
         const renteNetteTot = renteBruteTot - taxBtc - taxPea;
         const effTaxPct = renteBruteTot > 0 ? ((taxBtc + taxPea) / renteBruteTot) * 100 : 0;
 
         document.getElementById('rente_brute_val').innerText = `${formatEuro(renteBruteTot)} / mois`;
         document.getElementById('rente_nette_val').innerText = `${formatEuro(renteNetteTot)} / mois`;
         document.getElementById('renteTaxRateBadge').innerText = `Impôt effectif moyen : ${effTaxPct.toFixed(1)}% sur retrait`;
+        document.getElementById('rente_detail_sub').innerText = `Calcul sur la quote-part de plus-value de chaque poche, base de coût réelle (PEA > 5 ans : ${fmtPct(txR.psPea)} % de PS • Bitcoin : PFU ${fmtPct(txR.pfu)} %). Taux paramétrables dans « Simulateur fiscal ».`;
 
         renderInventoryAndNominatif();
         renderTactique();
@@ -5381,7 +5606,7 @@
     function updateRadarField(field, val) {
         const rad = getRadarSafe();
         const v = parseVal(val);
-        rad[field] = (v === "" ? 0 : v);
+        rad[field] = (v === "" ? null : v);
         renderTactique();
         saveData();
     }
@@ -5740,7 +5965,7 @@
         const rad = getRadarSafe();
         const zInfo = getDetectedCycleZone();
         const ks = evaluateKillSwitch();
-        const dcaMonthly = parseVal(document.getElementById('dcaInputNum')?.value) || appConfig.dca || 1252;
+        const dcaMonthly = numOr(document.getElementById('dcaInputNum') ? document.getElementById('dcaInputNum').value : "", numOr(appConfig.dca, 1252));
         const curMonth = new Date().getMonth(); // 0..11 (9..11 = Oct-Dec)
 
         // 1. Score BTC (0..100) — Cœur du portefeuille + Modulateur Argent/Or Cowen
@@ -6120,6 +6345,7 @@
 
     function supprimerLigneAv(idx) {
         if (!appConfig.assuranceVie || !appConfig.assuranceVie.holdings) return;
+        takeSnapshot('Avant suppression d\'un support AV');
         appConfig.assuranceVie.holdings.splice(idx, 1);
         updateInventoryGrandTotal();
         saveData();
@@ -6186,7 +6412,7 @@
         const lotsCost = (appConfig.vaultLots || []).reduce((s, l) => s + (parseFloat(l.costEur) || 0), 0);
         const costBtc = (lotsCost > 0 ? lotsCost : (e1Qty * (parseFloat(appConfig.inventory.btc.pru) || 0)))
                       + (parseFloat(appConfig.sasUtxoCostEur) || 0)
-                      + (appConfig.tactique.includeInTotal ? (parseFloat(appConfig.tactique.initialEur) || 0) : 0);
+                      + (appConfig.tactique.includeInTotal ? Math.max(0, (parseFloat(appConfig.tactique.initialEur) || 0) - (parseFloat(appConfig.tactique.skimmedCostEur) || 0)) : 0);
 
         const peaCash = parseFloat(appConfig.peaCash) || 0;
         const peaVers = parseFloat(appConfig.peaVersements) || 0;
@@ -6229,9 +6455,11 @@
         appConfig.initBtc  = Number(r.valBtc.toFixed(2));
         appConfig.initAsml = Number(r.valAsml.toFixed(2));
         appConfig.initAirl = Number(r.valAirl.toFixed(2));
+        appConfig.initStockMonth = todayLocalISO().slice(0, 7);
         document.getElementById('initBtcInput').value  = formatInputDisplay(appConfig.initBtc);
         document.getElementById('initAsmlInput').value = formatInputDisplay(appConfig.initAsml);
         document.getElementById('initAirlInput').value = formatInputDisplay(appConfig.initAirl);
+        { const _ism = document.getElementById('initStockMonthInput'); if (_ism) _ism.value = appConfig.initStockMonth; }
         calculerTableauDeBord();
         saveData(true);
         alert(`✅ Stock de départ du simulateur aligné sur votre inventaire réel :\n• Bitcoin : ${formatEuro(appConfig.initBtc)}\n• PEA ASML (+ espèces) : ${formatEuro(appConfig.initAsml)}\n• PEA Air Liquide : ${formatEuro(appConfig.initAirl)}`);
@@ -6248,7 +6476,7 @@
         const t2 = document.getElementById('kpi_card2_title');
         const pNote = document.getElementById('progressModeNote');
 
-        const sim = window._simKpiSnapshot || { valoBtc: 0, valoAsml: 0, valoAirl: 0, totalValo: 0, totalVerse: 0, logementFixe: appConfig.credit || 1252 };
+        const sim = window._simKpiSnapshot || { valoBtc: 0, valoAsml: 0, valoAirl: 0, totalValo: 0, totalVerse: 0, logementFixe: numOr(appConfig.credit, 1252) };
         let vBtc, vAsml, vAirl, vAv = 0, totValo, totVerse;
 
         if (mode === 'real') {
@@ -6287,7 +6515,7 @@
         const segAv = document.getElementById('bar_seg_av');
         if (segAv) segAv.style.width = pctAv + '%';
 
-        const capitalCible = ((sim.logementFixe || appConfig.credit || 1252) * 12) / 0.04;
+        const capitalCible = ((sim.logementFixe !== undefined ? sim.logementFixe : numOr(appConfig.credit, 1252)) * 12) / 0.04;
         document.getElementById('stat_capital').innerText = formatEuro(totValo);
         const pvColor = pv >= 0 ? 'var(--success)' : 'var(--danger)';
         document.getElementById('stat_plus_value').innerHTML = `Versé : <strong>${formatEuro(totVerse)}</strong> • Latente : <strong style="color:${pvColor};">${pv >= 0 ? '+' : ''}${formatEuro(pv)} (${pv >= 0 ? '+' : ''}${pvPct.toFixed(1)}%)</strong>`;
