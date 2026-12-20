@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cap 1252 v8.4.6 VIVANT × Astra-Bot (Radar Opportunités • BTC Cœur • Argent/Or Cowen • PEA • Notice)</title>
+    <title>Cap 1252 v8.4.7 VIVANT × Astra-Bot (Radar Opportunités • BTC Cœur • Argent/Or Cowen • PEA • Notice)</title>
     <meta name="theme-color" content="#0f172a">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -31,6 +31,26 @@
             --warning: #f59e0b;
             --danger: #ef4444;
         }
+
+        /* ===== V8.4.7 : thème clair optionnel, lisibilité, glossaire, écran de confidentialité ===== */
+        html[data-theme="light"] { filter: invert(1) hue-rotate(180deg); }
+        html[data-theme="light"] img, html[data-theme="light"] video { filter: invert(1) hue-rotate(180deg); }
+        @media print { html[data-theme="light"], html[data-theme="light"] img { filter: none; } }
+        html[data-contrast="high"] { --text-muted: #d5deeb; --border-card: #7b8ba3; --text-main: #f8fafc; }
+        html[data-touch="big"] button, html[data-touch="big"] select, html[data-touch="big"] input:not([type=checkbox]):not([type=radio]):not([type=range]) { min-height: 44px; }
+        html[data-touch="big"] .main-tab-btn { padding-top: 12px; padding-bottom: 12px; }
+        @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; } }
+        :focus-visible { outline: 2px solid #93c5fd; outline-offset: 2px; }
+        #privacyCover { position: fixed; inset: 0; z-index: 2147483000; background: #0f172a; color: #e2e8f0; display: none; align-items: center; justify-content: center; text-align: center; font-size: 22px; }
+        #privacyCover small { color: #94a3b8; font-size: 13px; }
+        .gl { border-bottom: 1px dotted var(--text-muted); cursor: help; }
+        .gl sup { font-size: .62em; opacity: .75; margin-left: 1px; }
+        #glPop { position: fixed; z-index: 2147482000; display: none; max-width: min(320px, 90vw); background: #0b1220; color: #e2e8f0; border: 1px solid #60a5fa; border-radius: 10px; padding: 10px 12px; font-size: 13px; line-height: 1.45; box-shadow: 0 8px 24px rgba(0,0,0,.45); text-transform: none; letter-spacing: 0; font-weight: 400; }
+        #glPop b { color: #93c5fd; }
+        .rg-seg { display: inline-flex; gap: 4px; flex-wrap: wrap; }
+        .rg-seg .ac-btn[aria-pressed="true"] { outline: 2px solid #93c5fd; }
+        .card-order-row { display:flex; align-items:center; gap:8px; padding:5px 0; border-bottom:1px solid var(--border-card); font-size:13.5px; }
+        .card-order-row span.nm { flex:1; }
         * { box-sizing: border-box; }
         body { background-color: var(--bg-main); color: var(--text-main); font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; margin: 0; padding: 20px; }
         .container { max-width: 1380px; margin: 0 auto; }
@@ -685,7 +705,7 @@
         <h1>
             <img src="data:image/jpeg;base64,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" alt="Icône Cap 1252" class="app-header-icon">
             <span>Cap 1252 : Bitcoin • PEA ASML • PEA Air Liquide</span>
-            <span class="version-pill" style="background:rgba(245,158,11,0.18); color:#fde68a; border-color:rgba(245,158,11,0.45);">V8.4.6 Tableau Vivant × Astra</span>
+            <span class="version-pill" style="background:rgba(245,158,11,0.18); color:#fde68a; border-color:rgba(245,158,11,0.45);">V8.4.7 Tableau Vivant × Astra</span>
             <div class="header-actions">
                 <span id="localStatus" class="cloud-status">💾 Local actif</span>
                 <span id="cloudStatus" class="cloud-status">☁️ Initialisation...</span>
@@ -704,7 +724,7 @@
     <!-- SÉLECTEUR D'ONGLET PRINCIPAL : COCKPIT vs COURS & NOTICE COMPLÈTE -->
     <div class="main-tabs-bar">
         <button id="btnMainTabAccueil" class="main-tab-btn active" onclick="window.switchMainTab('accueil')">🏠 Accueil</button>
-        <button id="btnMainTabCockpit" class="main-tab-btn" onclick="window.switchMainTab('cockpit')">🎛️ Mode Expert (V8.4.6)</button>
+        <button id="btnMainTabCockpit" class="main-tab-btn" onclick="window.switchMainTab('cockpit')">🎛️ Mode Expert (V8.4.7)</button>
         <button id="btnMainTabReglages" class="main-tab-btn" onclick="window.switchMainTab('reglages')">⚙️ Réglages</button>
         <button id="btnMainTabNotice" class="main-tab-btn tab-notice" onclick="window.switchMainTab('notice')">📖 Cours, Notice &amp; Matrice d'Interactions</button>
         <button id="btnDiscret" class="main-tab-btn btn-discret" onclick="window.toggleDiscret()" title="Masque les montants (flou en Mode Expert, ••••• sur l'Accueil). Les pourcentages restent visibles.">👁️ Discret : non</button>
@@ -1984,7 +2004,7 @@
 
     <div id="view-notice" style="display:none;">
         <div class="notice-hero">
-            <h2>📖 Cours Complet &amp; Notice Officielle — Cap 1252 v8.4.6 VIVANT × Astra-Bot</h2>
+            <h2>📖 Cours Complet &amp; Notice Officielle — Cap 1252 v8.4.7 VIVANT × Astra-Bot</h2>
             <p style="margin:0; color:var(--text-main); font-size:13.5px; line-height:1.55;">
                 Ce manuel interactif détaille <strong>chaque fenêtre</strong>, <strong>chaque formule mathématique</strong> et <strong>toutes les interactions en cascade</strong> entre vos réglages patrimoniaux (Cap 1252, PEA ASML / Air Liquide, LDDS) et votre architecture Haltère Bitcoin sur 10–15 ans (Étage 1 BitBox02 • Étage 2 Moteur Boule de Neige &amp; Kill-Switch • Étage 3 Options MSTR • Fiscalité France Art. 150 VH bis).
             </p>
@@ -2134,6 +2154,21 @@
                         </tr>
                     </tbody>
                 </table>
+            </div>
+        </div>
+
+        <!-- NOUVEAUTÉS V8.4.7 -->
+        <div class="notice-block" style="border-color: rgba(34,197,94,0.55);">
+            <div class="notice-body">
+                <h3>🧰 Nouveautés V8.4.7 — Confort, sécurité &amp; analyse</h3>
+                <ul>
+                    <li><strong>Réglages › Affichage</strong> : thème clair ou automatique (le sombre reste le défaut), taille du texte, contraste renforcé, grandes zones tactiles, bulles d'explication ⓘ.</li>
+                    <li><strong>Accueil personnalisable</strong> : masquer ou réordonner les cartes, mode minimal.</li>
+                    <li><strong>Confidentialité</strong> : écran masqué quand tu quittes l'appli, délais de verrouillage réglables.</li>
+                    <li><strong>Sauvegarde</strong> : envoi direct vers Fichiers / iCloud, et « Tester une sauvegarde » (déchiffrement et comparaison, sans rien importer).</li>
+                    <li><strong>Rappels calendrier</strong> : fichier .ics (DCA, validation du mois, bilan du dimanche, sauvegarde), sans aucun chiffre.</li>
+                    <li><strong>Outils d'analyse</strong> : valeur nette après impôt (estimation) et récap annuel de l'Étage 2 exportable en CSV.</li>
+                </ul>
             </div>
         </div>
 
@@ -2725,6 +2760,7 @@
         enable: enable, disable: disable, unlock: unlock, checkPass: checkPass, flush: flush, wipeAll: wipeAll, start: start, showLock: showLock, boot: boot,
         lockNow: function () { return flush().then(function () { location.reload(); }); },
         setAuto: function (bg, idle) { if (!meta) return; meta.bgMin = bg; meta.idleMin = idle; rawSet.call(ls, META_KEY, JSON.stringify(meta)); resetIdle(); },
+        getAuto: function () { return meta ? { bg: meta.bgMin || 5, idle: meta.idleMin || 10 } : null; },
         lastError: function () { return lastError; }, hasCrypto: hasCrypto
     };
 })();
@@ -3233,12 +3269,12 @@
 
     function exporterDonnees() {
         saveData(true);
-        const data = { moisData, appConfig, version: "v8.4.6", exportedAt: new Date().toISOString() };
+        const data = { moisData, appConfig, version: "v8.4.7", exportedAt: new Date().toISOString() };
         const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
-        a.download = `cap1252_v8_4_6_donnees_${todayLocalISO()}.json`;
+        a.download = `cap1252_v8_4_7_donnees_${todayLocalISO()}.json`;
         document.body.appendChild(a);
         a.click();
         try { localStorage.setItem('cap1252_lastExport', String(Date.now())); uiState.ordersSinceExport = 0; saveUi(); } catch (e) {}
@@ -3490,7 +3526,7 @@
         URL.revokeObjectURL(url);
     }
 
-    async function exporterChiffre() {
+    async function exporterChiffre(share) {
         if (!(window.crypto && crypto.subtle)) {
             alert("❌ Le chiffrement exige un contexte sécurisé (https:// ou fichier local).");
             return;
@@ -3499,8 +3535,15 @@
         const pass = await demanderMotDePasse("🔐 Sauvegarde chiffrée — choisis un mot de passe. Il n'est enregistré nulle part : en cas d'oubli, la sauvegarde est irrécupérable.", true);
         if (!pass) return;
         try {
-            const env = await chiffrerPayload({ moisData, appConfig, version: "v8.4.6", exportedAt: new Date().toISOString() }, pass);
-            _telechargerTexte(`cap1252_v8_4_6_chiffre_${todayLocalISO()}.json`, JSON.stringify(env));
+            const env = await chiffrerPayload({ moisData, appConfig, version: "v8.4.7", exportedAt: new Date().toISOString() }, pass);
+            if (share === true) {
+                const r = await partagerFichier(`cap1252_v8_4_7_chiffre_${todayLocalISO()}.json`, JSON.stringify(env), 'application/json');
+                if (r === 'cancel') return;
+                try { localStorage.setItem('cap1252_lastExport', String(Date.now())); uiState.ordersSinceExport = 0; saveUi(); } catch (e) {}
+                if (r === 'shared') { alert("✅ Sauvegarde chiffrée envoyée. Choisis « Enregistrer dans Fichiers » (iCloud Drive) pour la garder hors de l'appareil. Sans le mot de passe, son contenu est illisible."); return; }
+            } else {
+                _telechargerTexte(`cap1252_v8_4_7_chiffre_${todayLocalISO()}.json`, JSON.stringify(env));
+            }
             alert("✅ Sauvegarde chiffrée téléchargée. Sans le mot de passe, son contenu est illisible. Pour la lire sur ton téléphone : ouvre l'application puis « 📂 Importer ».");
         } catch (e) {
             alert("❌ Échec du chiffrement : " + (e && e.message ? e.message : e));
@@ -7451,7 +7494,7 @@
     // (couche d'affichage : aucun calcul du moteur n'est modifié)
     // =========================================================================
     var UI_KEY = 'cap1252_ui_v82';
-    var uiState = { view: 'accueil', discret: false, compact: false, ordersSinceExport: 0, collapsed: {}, zoneAck: null, whatIf: { m: 100, l: 0 }, stress: 0, toolsOpen: false };
+    var uiState = { view: 'accueil', discret: false, compact: false, ordersSinceExport: 0, collapsed: {}, zoneAck: null, whatIf: { m: 100, l: 0 }, stress: 0, toolsOpen: false, theme: 'dark', textScale: 100, contrast: false, bigTouch: false, privacyCover: true, glossaire: true, accueilHide: {}, accueilOrder: [], minimal: false, cessYear: 0 };
     var accueilTimer = null;
     var wiz = { step: 1, idx: -1, btc: '', asml: '', airl: '', lock: true };
 
@@ -7466,6 +7509,13 @@
                 if (o.whatIf && typeof o.whatIf === 'object') uiState.whatIf = { m: Number(o.whatIf.m) || 0, l: Number(o.whatIf.l) || 0 };
                 uiState.stress = parseInt(o.stress, 10) || 0;
                 uiState.toolsOpen = !!o.toolsOpen;
+                uiState.theme = ['dark', 'light', 'auto'].includes(o.theme) ? o.theme : 'dark';
+                uiState.textScale = [100, 115, 130].includes(Number(o.textScale)) ? Number(o.textScale) : 100;
+                uiState.contrast = !!o.contrast; uiState.bigTouch = !!o.bigTouch;
+                uiState.privacyCover = o.privacyCover !== false; uiState.glossaire = o.glossaire !== false;
+                uiState.accueilHide = (o.accueilHide && typeof o.accueilHide === 'object') ? o.accueilHide : {};
+                uiState.accueilOrder = Array.isArray(o.accueilOrder) ? o.accueilOrder.filter(x => typeof x === 'string') : [];
+                uiState.minimal = !!o.minimal; uiState.cessYear = parseInt(o.cessYear, 10) || 0;
                 uiState.ordersSinceExport = parseInt(o.ordersSinceExport, 10) || 0;
                 uiState.collapsed = (o.collapsed && typeof o.collapsed === 'object') ? o.collapsed : {};
             }
@@ -7481,12 +7531,22 @@
         document.body.classList.toggle('compact', !!uiState.compact);
         const b = document.getElementById('btnDiscret');
         if (b) b.textContent = uiState.discret ? '🙈 Discret : oui' : '👁️ Discret : non';
+        try { applyDisplayPrefs(); } catch (e) {}
     }
     function toggleDiscret() {
         uiState.discret = !uiState.discret; saveUi(); applyDiscret(); renderAccueil();
     }
 
-    function _afterAccueil() { try { whatIfCalc(); } catch (e) {} }
+    function setLockAuto(bg, idle) {
+        try {
+            const A = window.CapLock.getAuto(); if (!A) return;
+            const v = x => { x = Math.round(Number(String(x).replace(',', '.'))); return (isFinite(x) && x >= 1 && x <= 240) ? x : null; };
+            const nb = bg === null ? A.bg : (v(bg) || A.bg), ni = idle === null ? A.idle : (v(idle) || A.idle);
+            window.CapLock.setAuto(nb, ni); logAudit(`Verrouillage auto : absence ${nb} min, inactivité ${ni} min`, 0);
+        } catch (e) {}
+        renderReglages();
+    }
+    function _afterAccueil() { try { whatIfCalc(); } catch (e) {} try { applyAccueilLayout(); } catch (e) {} try { glossarize(document.getElementById('accueilRoot')); } catch (e) {} a11yPass(); }
     function scheduleAccueil() {
         if (accueilTimer) return;
         accueilTimer = setTimeout(() => { accueilTimer = null; try { renderAccueil(); } catch (e) { console.error('renderAccueil', e); } }, 60);
@@ -7694,7 +7754,7 @@
                 <div class="rg-hint">Quand elle est active, l'appli interroge Bitvavo et les sources de cours de bourse (tickers seulement, aucune donnée personnelle) tant qu'elle est ouverte. Les alertes de prix s'appuient sur ces cours.</div>
                 <div class="rg-row"><span>Cours jugés trop anciens après (jours)</span>${inp(getRg('staleDays', 4), "window.regSet('rg','staleDays',this.value)", 64)}</div>
                 <div class="ac-sub">Ordres saisis depuis le dernier export : <strong>${uiState.ordersSinceExport || 0}</strong> • dernier export : <strong>${escapeHtml(lastExpTxt)}</strong></div>
-                <div class="ac-actions"><button class="ac-btn" onclick="window.exporterChiffre()">🔐 Export chiffré</button><button class="ac-btn ac-sec" onclick="window.annulerDernierOrdre()">↩️ Annuler le dernier ordre</button><button class="ac-btn ac-sec" onclick="window.ouvrirRapport()">🖨️ Rapport imprimable</button></div>
+                <div class="ac-actions"><button class="ac-btn" onclick="window.exporterChiffre()">🔐 Export chiffré</button><button class="ac-btn" onclick="window.exporterChiffrePartage()">📤 Sauvegarde → Fichiers / iCloud</button><label class="ac-btn ac-sec" style="cursor:pointer;">🧪 Tester une sauvegarde<input type="file" accept=".json,application/json" hidden onchange="window.testerSauvegardeFichier(this)"></label><button class="ac-btn ac-sec" onclick="window.annulerDernierOrdre()">↩️ Annuler le dernier ordre</button><button class="ac-btn ac-sec" onclick="window.ouvrirRapport()">🖨️ Rapport imprimable</button></div>
             </div>
 
             <div class="ac-card">
@@ -7725,8 +7785,41 @@
                 <h3><span>🖥️ Affichage</span></h3>
                 <div class="rg-row"><span>Mode compact (cartes plus serrées, sections du cockpit repliables)</span><button class="ac-btn ac-sec" onclick="window.toggleCompact()">${uiState.compact ? '✅ Activé' : 'Désactivé'}</button></div>
                 <div class="rg-row"><span>Mode discret (masque les montants)</span><button class="ac-btn ac-sec" onclick="window.toggleDiscret(); window.renderReglages()">${uiState.discret ? '🙈 Activé' : 'Désactivé'}</button></div>
+                <div class="rg-row"><span>Thème</span><span class="rg-seg">${[['dark', '🌙 Sombre'], ['light', '☀️ Clair'], ['auto', '🔄 Auto']].map(x => `<button class="ac-btn ac-sec" aria-pressed="${(uiState.theme || 'dark') === x[0]}" onclick="window.setPref('theme','${x[0]}')">${x[1]}</button>`).join('')}</span></div>
+                <div class="rg-hint">Le thème sombre reste le thème par défaut. Le clair peut être plus lisible en plein soleil ; « Auto » suit le réglage de l'iPhone.</div>
+                <div class="rg-row"><span>Taille du texte</span><span class="rg-seg">${[100, 115, 130].map(x => `<button class="ac-btn ac-sec" aria-pressed="${uiState.textScale === x}" onclick="window.setPref('textScale',${x})">${x} %</button>`).join('')}</span></div>
+                <div class="rg-row"><span>Contraste renforcé</span><button class="ac-btn ac-sec" aria-pressed="${!!uiState.contrast}" onclick="window.setPref('contrast')">${uiState.contrast ? '✅ Activé' : 'Désactivé'}</button></div>
+                <div class="rg-row"><span>Grandes zones tactiles</span><button class="ac-btn ac-sec" aria-pressed="${!!uiState.bigTouch}" onclick="window.setPref('bigTouch')">${uiState.bigTouch ? '✅ Activé' : 'Désactivé'}</button></div>
+                <div class="rg-row"><span>Bulles d'explication ⓘ (PRU, PFU, Sas, Étage 2…)</span><button class="ac-btn ac-sec" aria-pressed="${uiState.glossaire !== false}" onclick="window.setPref('glossaire')">${uiState.glossaire !== false ? '✅ Activées' : 'Désactivées'}</button></div>
+            </div>
+
+            <div class="ac-card">
+                <h3><span>🧩 Accueil personnalisable</span></h3>
+                <div class="rg-row"><span>Mode minimal (jauge d'objectif + prochain geste seulement)</span><button class="ac-btn ac-sec" aria-pressed="${!!uiState.minimal}" onclick="window.setPref('minimal')">${uiState.minimal ? '✅ Activé' : 'Désactivé'}</button></div>
+                ${(() => { const order = (uiState.accueilOrder || []).filter(k => ACCUEIL_CARDS.some(c => c[0] === k)); ACCUEIL_CARDS.forEach(c => { if (!order.includes(c[0])) order.push(c[0]); });
+                    return order.map(k => { const c = ACCUEIL_CARDS.find(x => x[0] === k); const hid = !!(uiState.accueilHide || {})[k];
+                        return `<div class="card-order-row"><span class="nm" style="${hid ? 'opacity:.5;text-decoration:line-through;' : ''}">${escapeHtml(c[1])}</span><button class="ac-btn ac-sec" aria-label="Monter ${escapeHtml(c[1])}" onclick="window.cardMove('${k}',-1)">▲</button><button class="ac-btn ac-sec" aria-label="Descendre ${escapeHtml(c[1])}" onclick="window.cardMove('${k}',1)">▼</button><button class="ac-btn ac-sec" onclick="window.cardToggle('${k}')">${hid ? '👁️ Afficher' : '🙈 Masquer'}</button></div>`; }).join(''); })()}
+                <div class="ac-actions"><button class="ac-btn ac-sec" onclick="window.cardReset()">↺ Réinitialiser l'Accueil</button></div>
+            </div>
+
+            <div class="ac-card">
+                <h3><span>🔐 Confidentialité</span></h3>
+                <div class="rg-row"><span>Masquer l'écran quand tu quittes l'appli (aperçu du sélecteur d'apps)</span><button class="ac-btn ac-sec" aria-pressed="${uiState.privacyCover !== false}" onclick="window.setPref('privacyCover')">${uiState.privacyCover !== false ? '✅ Activé' : 'Désactivé'}</button></div>
+                ${(() => { const A = window.CapLock && window.CapLock.getAuto && window.CapLock.getAuto();
+                    return A ? `<div class="rg-row"><span>Verrouiller après une absence de (min)</span>${inp(A.bg, "window.setLockAuto(this.value,null)", 64)}</div><div class="rg-row"><span>Verrouiller après inactivité de (min)</span>${inp(A.idle, "window.setLockAuto(null,this.value)", 64)}</div>`
+                        : '<div class="rg-hint">Active le verrouillage par mot de passe (Accueil › Données &amp; sauvegarde) pour régler le délai de verrouillage automatique.</div>'; })()}
+                <div class="rg-hint">L'écran masqué est un confort de confidentialité au mieux : iOS décide du moment exact de l'aperçu.</div>
+            </div>
+
+            <div class="ac-card">
+                <h3><span>📅 Rappels calendrier</span></h3>
+                <div class="rg-row"><span>Jour du DCA (1 à 28)</span>${inp(getRg('icsDcaDay', 5), "window.regSet('rg','icsDcaDay',this.value)", 64)}</div>
+                <div class="rg-row"><span>Jour de validation du mois (1 à 28)</span>${inp(getRg('icsValDay', 28), "window.regSet('rg','icsValDay',this.value)", 64)}</div>
+                <div class="ac-actions"><button class="ac-btn" onclick="window.exporterRappels()">📅 Ajouter à mon calendrier</button></div>
+                <div class="rg-hint">Crée 4 rappels récurrents : DCA du mois, validation du mois, bilan du dimanche (10 h) et sauvegarde chiffrée tous les 3 mois. Le fichier ne contient aucun chiffre de ton tableau.</div>
             </div>
         </div>`;
+        try { glossarize(root); } catch (e) {} a11yPass();
     }
 
     // Contrôles de cohérence affichés dans « À surveiller »
@@ -8015,6 +8108,306 @@
         } finally { _silentRefresh = false; _arBusy = false; setTimeout(() => { try { scheduleAccueil(); } catch (e) {} }, 1500); }
     }
 
+
+    // =========================================================================
+    // V8.4.7 : AFFICHAGE, CONFIDENTIALITÉ, RAPPELS, SAUVEGARDE, GLOSSAIRE, ANALYSE FISCALE
+    // =========================================================================
+    function applyDisplayPrefs() {
+        const R = document.documentElement;
+        let th = uiState.theme || 'dark';
+        if (th === 'auto') { try { th = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (e) { th = 'dark'; } }
+        R.setAttribute('data-theme', th);
+        R.setAttribute('data-contrast', uiState.contrast ? 'high' : 'normal');
+        R.setAttribute('data-touch', uiState.bigTouch ? 'big' : 'normal');
+        if (document.body) document.body.style.zoom = (uiState.textScale && uiState.textScale !== 100) ? String(uiState.textScale / 100) : '';
+    }
+    function setPref(kind, val) {
+        if (kind === 'theme') uiState.theme = ['dark', 'light', 'auto'].includes(val) ? val : 'dark';
+        else if (kind === 'textScale') uiState.textScale = [100, 115, 130].includes(Number(val)) ? Number(val) : 100;
+        else if (kind === 'contrast') uiState.contrast = !uiState.contrast;
+        else if (kind === 'bigTouch') uiState.bigTouch = !uiState.bigTouch;
+        else if (kind === 'privacyCover') uiState.privacyCover = !uiState.privacyCover;
+        else if (kind === 'glossaire') uiState.glossaire = !uiState.glossaire;
+        else if (kind === 'minimal') uiState.minimal = !uiState.minimal;
+        saveUi(); applyDisplayPrefs(); renderReglages();
+    }
+
+    function setupPrivacyCover() {
+        let cov = document.getElementById('privacyCover');
+        if (!cov) {
+            cov = document.createElement('div'); cov.id = 'privacyCover'; cov.setAttribute('aria-hidden', 'true');
+            cov.innerHTML = '<div><strong>Cap 1252</strong><br><small>Touche pour afficher</small></div>';
+            document.body.appendChild(cov);
+            cov.addEventListener('pointerdown', () => { cov.style.display = 'none'; });
+        }
+        const show = () => { if (uiState.privacyCover !== false) cov.style.display = 'flex'; };
+        const hide = () => { cov.style.display = 'none'; };
+        document.addEventListener('visibilitychange', () => { document.hidden ? show() : hide(); });
+        window.addEventListener('pagehide', show);
+        window.addEventListener('pageshow', hide);
+        window.addEventListener('focus', hide);
+    }
+
+    async function partagerFichier(nom, texte, mime) {
+        try {
+            const file = new File([texte], nom, { type: mime });
+            if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: nom }); return 'shared'; }
+        } catch (e) { if (e && e.name === 'AbortError') return 'cancel'; }
+        const blob = new Blob([texte], { type: mime }), url = URL.createObjectURL(blob), a = document.createElement('a');
+        a.href = url; a.download = nom; document.body.appendChild(a); a.click(); document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 4000);
+        return 'downloaded';
+    }
+    function exporterChiffrePartage() { return exporterChiffre(true); }
+
+    function capInfoDialog(titre, html) {
+        return new Promise(resolve => {
+            const ov = document.getElementById('feeOverlay'), panel = document.getElementById('feePanel');
+            if (!ov || !panel) { alert(titre); resolve(); return; }
+            panel.innerHTML = `<h2 style="margin:0 0 8px 0;">${escapeHtml(titre)}</h2>${html}<div class="fee-foot"><button type="button" class="ac-btn" id="infoOk">OK</button></div>`;
+            const done = () => { ov.style.display = 'none'; panel.innerHTML = ''; resolve(); };
+            panel.querySelector('#infoOk').onclick = done; ov.onclick = e => { if (e.target === ov) done(); };
+            ov.style.display = 'flex';
+        });
+    }
+
+    async function testerSauvegardeFichier(inp) {
+        const file = inp.files && inp.files[0]; inp.value = '';
+        if (!file) return;
+        let txt = '';
+        try { txt = await file.text(); } catch (e) { await capInfoDialog('🧪 Test de la sauvegarde', '<div class="fee-err">❌ Impossible de lire ce fichier.</div>'); return; }
+        let obj;
+        try { obj = JSON.parse(txt); } catch (e) { await capInfoDialog('🧪 Test de la sauvegarde', '<div class="fee-err">❌ Ce fichier n\'est pas une sauvegarde Cap 1252 valide (JSON illisible).</div>'); return; }
+        let chiffre = false;
+        if (obj && obj.cap1252Encrypted) {
+            chiffre = true;
+            if (!(window.crypto && crypto.subtle)) { await capInfoDialog('🧪 Test de la sauvegarde', '<div class="fee-err">❌ Le déchiffrement exige un contexte sécurisé (https:// ou fichier local).</div>'); return; }
+            const pass = await demanderMotDePasse('🧪 Mot de passe de la sauvegarde à tester (rien ne sera importé)', false);
+            if (!pass) return;
+            try { obj = await dechiffrerPayload(obj, pass); }
+            catch (e) { await capInfoDialog('🧪 Test de la sauvegarde', '<div class="fee-err">❌ Mot de passe incorrect ou fichier corrompu : <strong>cette sauvegarde est inutilisable avec ce mot de passe.</strong></div>'); return; }
+        }
+        if (!obj || !Array.isArray(obj.moisData)) { await capInfoDialog('🧪 Test de la sauvegarde', '<div class="fee-err">❌ Structure inattendue : « moisData » absente.</div>'); return; }
+        const ic = obj.appConfig || {};
+        const sumM = arr => (arr || []).reduce((t, m) => t + (parseFloat(m && m.montantBtc) || 0) + (parseFloat(m && m.montantAsml) || 0) + (parseFloat(m && m.montantAirl) || 0), 0);
+        const lastOf = arr => { const l = (arr || []).filter(m => m && m.mois).slice(-1)[0]; return l ? l.mois : '—'; };
+        const cur = { mois: moisData.length, lock: moisData.filter(m => m.locked).length, logs: ((appConfig.tactique || {}).logs || []).length, tot: sumM(moisData), last: lastOf(moisData) };
+        const fic = { mois: obj.moisData.length, lock: obj.moisData.filter(m => m && m.locked).length, logs: (((ic.tactique || {}).logs) || []).length, tot: sumM(obj.moisData), last: lastOf(obj.moisData) };
+        const same = cur.mois === fic.mois && cur.lock === fic.lock && cur.logs === fic.logs && Math.abs(cur.tot - fic.tot) < 0.5 && cur.last === fic.last;
+        const behind = fic.mois < cur.mois || fic.lock < cur.lock || fic.logs < cur.logs || fic.tot < cur.tot - 0.5;
+        const exp = obj.exportedAt ? new Date(obj.exportedAt).toLocaleString('fr-FR') : 'date inconnue';
+        const row = (n, a, b) => `<tr><td>${escapeHtml(n)}</td><td style="text-align:right">${escapeHtml(String(a))}</td><td style="text-align:right;${a !== b ? 'color:#fcd34d;font-weight:700;' : ''}">${escapeHtml(String(b))}</td></tr>`;
+        const verdict = same ? '<div class="fee-help" style="color:#6ee7b7;">✅ La sauvegarde se lit correctement et correspond à tes données actuelles : elle est à jour.</div>'
+            : (behind ? '<div class="fee-err">⚠️ La sauvegarde se lit correctement mais elle est <strong>plus ancienne</strong> que tes données : refais un export.</div>'
+                : '<div class="fee-help" style="color:#fcd34d;">ℹ️ La sauvegarde se lit correctement ; elle diffère de tes données actuelles (plus récente ou autre appareil).</div>');
+        await capInfoDialog('🧪 Test de la sauvegarde', `<p class="wiz-lead">Fichier ${chiffre ? 'chiffré, déchiffré avec succès' : 'non chiffré'} • exporté le <strong>${escapeHtml(exp)}</strong>. Rien n'a été importé ni modifié.</p>
+            <div style="overflow-x:auto;border:1px solid var(--border-card);border-radius:8px;"><table class="compact-table"><thead><tr><th></th><th style="text-align:right">Actuel</th><th style="text-align:right">Fichier</th></tr></thead><tbody>
+            ${row('Mois dans le suivi', cur.mois, fic.mois)}${row('Mois verrouillés', cur.lock, fic.lock)}${row('Dernier mois', cur.last, fic.last)}${row("Ordres de l'Étage 2", cur.logs, fic.logs)}${row('Total saisi (€)', Math.round(cur.tot), Math.round(fic.tot))}
+            </tbody></table></div>${verdict}`);
+    }
+
+    // ---- Rappels calendrier (.ics)
+    function icsEsc(t) { return String(t).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\n/g, '\\n'); }
+    function icsBuild() {
+        const clampD = (v, d) => { v = Math.round(Number(v)); return (isFinite(v) && v >= 1 && v <= 28) ? v : d; };
+        const dDca = clampD(getRg('icsDcaDay', 5), 5), dVal = clampD(getRg('icsValDay', 28), 28);
+        const p2 = n => String(n).padStart(2, '0');
+        const fmt = d => `${d.getFullYear()}${p2(d.getMonth() + 1)}${p2(d.getDate())}T${p2(d.getHours())}${p2(d.getMinutes())}00`;
+        const nextDom = (day, h) => { const n = new Date(); let d = new Date(n.getFullYear(), n.getMonth(), day, h, 0, 0); if (d <= n) d = new Date(n.getFullYear(), n.getMonth() + 1, day, h, 0, 0); return d; };
+        const nextSun = h => { const n = new Date(); const d = new Date(n.getFullYear(), n.getMonth(), n.getDate() + ((7 - n.getDay()) % 7), h, 0, 0); if (d <= n) d.setDate(d.getDate() + 7); return d; };
+        const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+        const ev = [
+            ['dca', '💰 Cap 1252 : DCA du mois', nextDom(dDca, 9), 'FREQ=MONTHLY', "Ouvre Cap 1252 : actualise les cours, puis saisis l'achat du mois."],
+            ['val', '✅ Cap 1252 : valider le mois', nextDom(dVal, 18), 'FREQ=MONTHLY', 'Vérifie les montants du mois puis verrouille-le dans Cap 1252.'],
+            ['bilan', '🧭 Cap 1252 : bilan du dimanche', nextSun(10), 'FREQ=WEEKLY;BYDAY=SU', 'Bilan hebdomadaire : températures on-chain, zone, points de contrôle.'],
+            ['save', '💾 Cap 1252 : sauvegarde chiffrée', nextDom(1, 10), 'FREQ=MONTHLY;INTERVAL=3', 'Fais une sauvegarde chiffrée (Fichiers / iCloud) puis teste-la dans Réglages.']
+        ];
+        const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Cap 1252//Rappels//FR', 'CALSCALE:GREGORIAN'];
+        ev.forEach(e => {
+            L.push('BEGIN:VEVENT', `UID:cap1252-${e[0]}@rappels.local`, `DTSTAMP:${stamp}`, `DTSTART:${fmt(e[2])}`, `DTEND:${fmt(new Date(e[2].getTime() + 30 * 60000))}`,
+                `RRULE:${e[3]}`, `SUMMARY:${icsEsc(e[1])}`, `DESCRIPTION:${icsEsc(e[4])}`, 'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${icsEsc(e[1])}`, 'TRIGGER:PT0S', 'END:VALARM', 'END:VEVENT');
+        });
+        L.push('END:VCALENDAR');
+        return L.join('\r\n') + '\r\n';
+    }
+    async function exporterRappels() {
+        const r = await partagerFichier('Cap1252_rappels.ics', icsBuild(), 'text/calendar');
+        if (r === 'cancel') return;
+        alert(r === 'shared' ? "✅ Choisis « Calendrier » dans la feuille de partage pour ajouter les 4 rappels récurrents. Ils ne contiennent aucune donnée financière." : "✅ Fichier .ics téléchargé : ouvre-le pour l'ajouter à ton calendrier. Il ne contient aucune donnée financière.");
+    }
+
+    // ---- Glossaire ⓘ
+    const GLOSSAIRE = {
+        'PRU': "<b>PRU</b> : prix de revient unitaire, c'est ton prix moyen d'achat par titre (frais compris).",
+        'PFU': "<b>PFU</b> : prélèvement forfaitaire unique, l'impôt forfaitaire sur les plus-values (31,4 % par défaut, réglable dans l'appli).",
+        'DCA': "<b>DCA</b> : investir un montant fixe à intervalles réguliers, quel que soit le cours.",
+        'PEA': "<b>PEA</b> : plan d'épargne en actions, enveloppe fiscale pour acheter des actions européennes.",
+        'sats': "<b>sats</b> : satoshis. 1 BTC = 100 000 000 sats.",
+        'Sas UTXO': "<b>Sas UTXO (É1)</b> : réserve de bitcoins du coffre (Étage 1), qui reçoit une partie des achats DCA.",
+        'Sas': "<b>Sas (É1)</b> : réserve de bitcoins du coffre (Étage 1), qui reçoit une partie des achats DCA.",
+        'Étage 2': "<b>Étage 2 (É2)</b> : partie tactique, BTC et USDC sur Bitvavo, pour alléger et racheter.",
+        'Zone 1': "<b>Zone 1</b> : zone de capitulation (indicateurs on-chain très bas) : le DCA BTC est renforcé.",
+        'Kill-Switch': "<b>Kill-Switch</b> : garde-fou qui bloque ou demande confirmation avant un ordre jugé risqué.",
+        'USDC': "<b>USDC</b> : stablecoin indexé sur le dollar, utilisé pour garder une réserve d'achat."
+    };
+    function glossarize(root) {
+        if (!root || uiState.glossaire === false) return;
+        let re; try { re = new RegExp('(?<![\\p{L}\\p{N}])(Sas UTXO|Sas|Étage 2|Zone 1|Kill-Switch|USDC|PRU|PFU|DCA|PEA|sats)(?![\\p{L}\\p{N}])', 'u'); } catch (e) { return; }
+        const cards = root.querySelectorAll('.ac-card, .card, .panel');
+        const inner = [...cards].filter(c => !c.querySelector('.ac-card, .card, .panel'));
+        (inner.length ? inner : [root]).forEach(card => {
+            const seen = new Set();
+            const w = document.createTreeWalker(card, NodeFilter.SHOW_TEXT, { acceptNode: n => (n.parentElement && !n.parentElement.closest('button,input,select,textarea,script,style,a,summary,.gl,canvas,h2,h3,label,[contenteditable]') && re.test(n.nodeValue)) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT });
+            const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
+            nodes.slice(0, 40).forEach(n => {
+                const m = re.exec(n.nodeValue); if (!m || seen.has(m[1])) return;
+                seen.add(m[1]);
+                const span = document.createElement('span'); span.className = 'gl'; span.tabIndex = 0; span.setAttribute('role', 'button'); span.setAttribute('data-g', m[1]); span.setAttribute('aria-label', m[1] + ', définition');
+                span.innerHTML = escapeHtml(m[1]) + '<sup>ⓘ</sup>';
+                const after = n.splitText(m.index); after.nodeValue = after.nodeValue.slice(m[1].length);
+                n.parentNode.insertBefore(span, after);
+            });
+        });
+    }
+    function glPopShow(el) {
+        let pop = document.getElementById('glPop');
+        if (!pop) { pop = document.createElement('div'); pop.id = 'glPop'; pop.setAttribute('role', 'tooltip'); document.body.appendChild(pop); }
+        const txt = GLOSSAIRE[el.getAttribute('data-g')]; if (!txt) return;
+        pop.innerHTML = txt; pop.style.display = 'block';
+        const r = el.getBoundingClientRect(), z = parseFloat(document.body.style.zoom) || 1;
+        pop.style.left = (Math.max(8, Math.min(window.innerWidth - pop.offsetWidth * z - 8, r.left)) / z) + 'px';
+        const below = r.bottom + pop.offsetHeight * z + 12 < window.innerHeight;
+        pop.style.top = ((below ? r.bottom + 6 : Math.max(8, r.top - pop.offsetHeight * z - 6)) / z) + 'px';
+    }
+    function setupGlossaireEvents() {
+        document.addEventListener('click', e => {
+            const g = e.target.closest && e.target.closest('.gl');
+            if (g) { e.preventDefault(); e.stopPropagation(); glPopShow(g); return; }
+            const pop = document.getElementById('glPop'); if (pop) pop.style.display = 'none';
+        }, true);
+        document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('gl')) { e.preventDefault(); glPopShow(e.target); } else if (e.key === 'Escape') { const pop = document.getElementById('glPop'); if (pop) pop.style.display = 'none'; } });
+        window.addEventListener('scroll', () => { const pop = document.getElementById('glPop'); if (pop) pop.style.display = 'none'; }, { passive: true });
+    }
+
+    // ---- Accueil personnalisable
+    const ACCUEIL_CARDS = [
+        ['geste', 'Prochain geste', /^Prochain geste/i, true], ['patrimoine', 'Patrimoine valorisé', /^Patrimoine/i, true], ['jalons', 'Jalons & scénarios', /^Jalons/i],
+        ['repartition', 'Répartition réelle vs cible', /^Répartition/i], ['mois', 'Ce mois-ci', /^Ce mois/i], ['evolution', 'Évolution réelle', /^Évolution/i], ['e2vs', 'Étage 2 vs conserver', /^Étage 2 vs/i],
+        ['outils', "Outils d'analyse", /Outils d'analyse/i], ['cours', 'Cours', /^Cours/i], ['surveiller', 'À surveiller', /^À surveiller/i],
+        ['donnees', 'Données & sauvegarde', /^Données/i], ['expert', 'Aller plus loin', /^Aller plus loin/i]
+    ];
+    function cardKeyOf(el) { const h = el.querySelector('h3,summary'); const t = h ? h.textContent.trim() : ''; const c = ACCUEIL_CARDS.find(x => x[2].test(t)); return c ? c[0] : null; }
+    function applyAccueilLayout() {
+        const grid = document.querySelector('#accueilRoot > .ac-grid'); if (!grid) return;
+        const order = (uiState.accueilOrder || []).filter(k => ACCUEIL_CARDS.some(c => c[0] === k));
+        ACCUEIL_CARDS.forEach(c => { if (!order.includes(c[0])) order.push(c[0]); });
+        const minimalKeep = ['geste', 'patrimoine'];
+        let lastOrd = 0;
+        [...grid.children].forEach(el => {
+            const k = cardKeyOf(el); if (!k) { el.style.order = String(lastOrd + 1); return; }
+            el.setAttribute('data-cid', k);
+            lastOrd = order.indexOf(k) * 10;
+            el.style.order = String(lastOrd);
+            const hidden = uiState.minimal ? !minimalKeep.includes(k) : !!(uiState.accueilHide || {})[k];
+            el.style.display = hidden ? 'none' : '';
+        });
+    }
+    function cardMove(k, dir) {
+        const order = (uiState.accueilOrder || []).filter(x => ACCUEIL_CARDS.some(c => c[0] === x));
+        ACCUEIL_CARDS.forEach(c => { if (!order.includes(c[0])) order.push(c[0]); });
+        const i = order.indexOf(k), j = i + dir; if (i < 0 || j < 0 || j >= order.length) return;
+        [order[i], order[j]] = [order[j], order[i]]; uiState.accueilOrder = order; saveUi(); renderReglages();
+    }
+    function cardToggle(k) { uiState.accueilHide = uiState.accueilHide || {}; uiState.accueilHide[k] = !uiState.accueilHide[k]; saveUi(); renderReglages(); }
+    function cardReset() { uiState.accueilHide = {}; uiState.accueilOrder = []; uiState.minimal = false; saveUi(); renderReglages(); }
+
+    // ---- Accessibilité : étiquettes pour lecteur d'écran
+    function a11yPass() {
+        try {
+            document.querySelectorAll('button:not([aria-label])').forEach(b => { if (!b.textContent.trim() && b.title) b.setAttribute('aria-label', b.title); });
+            document.querySelectorAll('input:not([aria-label]),select:not([aria-label])').forEach(i => {
+                if (i.type === 'hidden' || i.type === 'file') return;
+                if (i.id && document.querySelector(`label[for="${i.id}"]`)) return;
+                if (i.closest('label')) return;
+                const row = i.closest('.rg-row'); const t = (row && row.querySelector('span') && row.querySelector('span').textContent.trim()) || i.placeholder || i.title || '';
+                if (t) i.setAttribute('aria-label', t.slice(0, 90));
+            });
+            document.querySelectorAll('.main-tab-btn').forEach(b => { b.setAttribute('role', 'tab'); b.setAttribute('aria-selected', b.classList.contains('active') ? 'true' : 'false'); });
+            const tabs = document.querySelector('.main-tab-btn'); if (tabs && tabs.parentElement) tabs.parentElement.setAttribute('role', 'tablist');
+            document.querySelectorAll('.ac-pill').forEach(x => { if (!x.hasAttribute('role')) x.setAttribute('role', 'text'); });
+        } catch (e) {}
+    }
+
+    // ---- Valeur nette après impôt
+    function netApresImpotHtml() {
+        try {
+            const r = computeRealPortfolioBreakdown(), tx = getTaxRates();
+            const rows = [];
+            const pvB = r.valBtc - r.costBtc;
+            if (r.valBtc > 0) rows.push(['₿ Bitcoin', r.valBtc, r.costBtc, r.costBtc > 0, tx.pfuF, `PFU ${_pf(tx.pfu)} %`]);
+            const valPea = (r.valAsml || 0) + (r.valAirl || 0);
+            if (valPea > 0) rows.push(['📈 PEA', valPea, r.costPeaTotal, r.costPeaTotal > 0, tx.psPeaF, `prélèvements sociaux ${_pf(tx.psPea)} % (PEA de plus de 5 ans)`]);
+            if (r.valAv > 0) rows.push(['🛡️ Assurance-vie', r.valAv, r.costAv, r.costAv > 0, tx.pfuF, `taux PFU appliqué aux gains, sans abattement`]);
+            if (!rows.length) return '';
+            let totBrut = 0, totNet = 0, ok = true;
+            const lines = rows.map(([n, val, cost, known, rate, note]) => {
+                const gain = Math.max(0, val - cost), impot = known ? gain * rate : 0;
+                if (!known) ok = false;
+                totBrut += val; totNet += val - impot;
+                return `<li><span class="ac-pill ${known ? 'ac-info' : 'ac-warn'}">${known ? '−' + money(impot) : 'coût ?'}</span><span><strong>${escapeHtml(n)}</strong> : ${money(val)} → <strong>${money(val - impot)}</strong> net <small style="color:var(--text-muted)">(${escapeHtml(note)})</small></span></li>`;
+            }).join('');
+            return `<div class="ac-card">
+                <h3><span>🧮 Valeur nette après impôt</span><span class="ac-pill ac-info">estimation</span></h3>
+                <ul class="ac-list">${lines}</ul>
+                <div class="ac-sub">Si tout était vendu aujourd'hui : <strong>${money(totBrut)}</strong> brut → <strong style="color:var(--success);">${money(totNet)}</strong> net (impôt estimé ${money(totBrut - totNet)}).</div>
+                <div class="rg-hint">Estimation simplifiée : une seule plus-value globale par enveloppe, taux de tes Réglages, sans abattement ni cas particulier. ${ok ? '' : 'Une ligne n\'a pas de coût saisi : son impôt n\'est pas compté. '}Ce n'est pas un conseil fiscal.</div>
+            </div>`;
+        } catch (e) { return ''; }
+    }
+
+    // ---- Récap annuel des ordres de l'Étage 2
+    function cessionsData(year) {
+        const logs = ((appConfig.tactique || {}).logs || []).filter(l => l && l.date && String(l.date).slice(0, 4) === String(year));
+        const rows = logs.map(l => {
+            const q = parseFloat(l.btcQty) || 0, px = parseFloat(l.prixEur) || 0, f = parseFloat(l.feePct);
+            const brut = q * px, frais = isFinite(f) ? brut * f / 100 : 0;
+            return { date: l.date, type: l.type, qty: q, px, brut, fee: isFinite(f) ? f : null, frais, usdc: parseFloat(l.usdcAmount) || 0, note: l.note || '' };
+        });
+        return rows;
+    }
+    const TYPE_LBL = { BTC_TO_USDC: 'Vente BTC → USDC', USDC_TO_BTC: 'Rachat USDC → BTC', DCA_RENFORT: 'Achat DCA renfort' };
+    function cessionsHtml() {
+        try {
+            const all = ((appConfig.tactique || {}).logs || []);
+            if (!all.length) return '';
+            const years = [...new Set(all.map(l => l && l.date ? parseInt(String(l.date).slice(0, 4), 10) : 0).filter(y => y > 2000))].sort((a, b) => b - a);
+            if (!years.length) return '';
+            const y = years.includes(uiState.cessYear) ? uiState.cessYear : years[0];
+            const rows = cessionsData(y).filter(r => TYPE_LBL[r.type]);
+            const ventes = rows.filter(r => r.type === 'BTC_TO_USDC'), achats = rows.filter(r => r.type !== 'BTC_TO_USDC');
+            const sum = (a, k) => a.reduce((t, r) => t + r[k], 0);
+            return `<div class="ac-card">
+                <h3><span>🧾 Récap annuel Étage 2</span><select class="rg-in" style="width:auto;" onchange="window.cessionsYear(this.value)" aria-label="Année">${years.map(a => `<option value="${a}" ${a === y ? 'selected' : ''}>${a}</option>`).join('')}</select></h3>
+                <ul class="ac-list">
+                    <li><span class="ac-pill ac-info">${ventes.length}</span><span>vente(s) BTC → USDC : <strong>${money(sum(ventes, 'brut'))}</strong> bruts • ${sum(ventes, 'qty').toFixed(6).replace('.', ',')} BTC • frais ${money(sum(ventes, 'frais'))}</span></li>
+                    <li><span class="ac-pill ac-info">${achats.length}</span><span>achat(s) / rachat(s) BTC : <strong>${money(sum(achats, 'brut'))}</strong> • frais ${money(sum(achats, 'frais'))}</span></li>
+                </ul>
+                <div class="ac-actions"><button class="ac-btn ac-sec" onclick="window.cessionsCsv()">⬇️ Exporter en CSV</button></div>
+                <div class="rg-hint">Document de suivi seulement : il ne calcule pas de plus-value. À ma connaissance, en France un échange BTC → USDC n'est pas imposé en lui-même ; c'est la conversion en euros qui l'est. À confirmer auprès de l'administration fiscale.</div>
+            </div>`;
+        } catch (e) { return ''; }
+    }
+    function cessionsYear(v) { uiState.cessYear = parseInt(v, 10) || 0; saveUi(); scheduleAccueil(); }
+    function cessionsCsv() {
+        const years = ((appConfig.tactique || {}).logs || []).map(l => parseInt(String(l && l.date || '').slice(0, 4), 10)).filter(y => y > 2000);
+        const y = uiState.cessYear || Math.max(...years, new Date().getFullYear());
+        const rows = cessionsData(y).filter(r => TYPE_LBL[r.type]);
+        const n = v => String(Math.round(v * 1e8) / 1e8).replace('.', ',');
+        const head = ['Date', 'Type', 'BTC', 'Prix EUR', 'Montant brut EUR', 'Frais %', 'Frais EUR', 'USDC'];
+        const csv = [head, ...rows.map(r => [r.date, TYPE_LBL[r.type], n(r.qty), n(r.px), n(r.brut), r.fee === null ? '' : n(r.fee), n(r.frais), n(r.usdc)])].map(a => a.map(c => `"${String(c).replace(/"/g, '""')}"`).join(';')).join('\r\n');
+        partagerFichier(`cap1252_etage2_${y}.csv`, '\ufeff' + csv, 'text/csv');
+    }
+
     function whatIfCalc() {
         const S = window._projScen; const out = document.getElementById('whatIfOut');
         if (!S || !out) return;
@@ -8112,8 +8505,8 @@
                 <div class="rg-hint">Répartition selon ta cible et rendements de tes curseurs (scénario central). Indicatif.</div>
             </div>` : '';
         return `<details class="ac-card ac-wide" ${uiState.toolsOpen ? 'open' : ''} ontoggle="uiState.toolsOpen=this.open;saveUi();" style="padding:10px 14px;">
-                <summary style="cursor:pointer; font-weight:800; font-size:14px;">🔬 Outils d'analyse <span style="font-weight:400;color:var(--text-muted);font-size:12px;">(et si…, test de résistance, seuils de rentabilité, prochain achat PEA)</span></summary>
-                <div class="ac-grid" style="margin-top:12px;">${whatIf}${stressHtml(B, cible)}${reperesRentabiliteHtml()}${prochainAchatPeaHtml()}</div>
+                <summary style="cursor:pointer; font-weight:800; font-size:14px;">🔬 Outils d'analyse <span style="font-weight:400;color:var(--text-muted);font-size:12px;">(et si…, résistance, rentabilité, achat PEA, net après impôt, récap Étage 2)</span></summary>
+                <div class="ac-grid" style="margin-top:12px;">${whatIf}${stressHtml(B, cible)}${reperesRentabiliteHtml()}${prochainAchatPeaHtml()}${netApresImpotHtml()}${cessionsHtml()}</div>
             </details>`;
     }
 
@@ -8276,6 +8669,7 @@
                 <div class="ac-sub" style="margin-top:0;">Tes chiffres ne sont pas dans le programme : ils sont dans la mémoire de ce navigateur${window.CapLock && window.CapLock.isActive() ? ' (chiffrée par ton mot de passe)' : ''} et dans ton fichier chiffré.</div>
                 <div class="ac-actions">
                     <button class="ac-btn" onclick="window.exporterChiffre()">🔐 Export chiffré</button>
+                    <button class="ac-btn" onclick="window.exporterChiffrePartage()">📤 Vers Fichiers / iCloud</button>
                     <button class="ac-btn ac-sec" onclick="document.getElementById('importFile').click()">📥 Importer un fichier</button>
                     <button class="ac-btn ac-sec" onclick="window.restaurerSnapshot()">↩️ Restaurer</button>
                     ${lockBtns()}
@@ -8450,7 +8844,7 @@
             : `<span style="color:var(--warning);">${e > 0 ? '+' : ''}${escapeHtml(formatEuro(e))} par rapport au DCA prévu (${escapeHtml(formatEuro(dca))})</span>`);
     }
 
-    Object.assign(window, { whatIfCalc, stressSet, autoRefreshCheck, restaurerSnapshotParTs, viderAudit, alertAdd, alertDel, alertToggle, ouvrirRapport, fermerRapport, renderRapportCorps, bilOpen, exporterChiffre, allerSectionCockpit, csvOnFile, csvClose, csvApply, regSet, renderReglages, toggleCompact, toggleSection, collapseAllSections, toggleDiscret, renderAccueil, actualiserTout, wizOpen, wizClose, wizGo, wizPreset, wizSyncCours, wizConfirm, wizTotal, switchMainTab, allerSectionCockpit });
+    Object.assign(window, { setPref, setLockAuto, exporterChiffrePartage, exporterRappels, testerSauvegardeFichier, cardMove, cardToggle, cardReset, cessionsYear, cessionsCsv, applyDisplayPrefs, whatIfCalc, stressSet, autoRefreshCheck, restaurerSnapshotParTs, viderAudit, alertAdd, alertDel, alertToggle, ouvrirRapport, fermerRapport, renderRapportCorps, bilOpen, exporterChiffre, allerSectionCockpit, csvOnFile, csvClose, csvApply, regSet, renderReglages, toggleCompact, toggleSection, collapseAllSections, toggleDiscret, renderAccueil, actualiserTout, wizOpen, wizClose, wizGo, wizPreset, wizSyncCours, wizConfirm, wizTotal, switchMainTab, allerSectionCockpit });
 
     (function initV82() {
         loadUi();
@@ -8465,6 +8859,7 @@
         ['rente_nette_val', 'renteHorizonYear'].forEach(id => { const e = document.getElementById(id); if (e) obs.observe(e, { childList: true, characterData: true, subtree: true }); });
         window.addEventListener('keydown', e => { if (e.key === 'Escape') wizClose(); });
         ['pointermove', 'pointerdown'].forEach(ev => document.addEventListener(ev, histoPointer, { passive: true }));
+        try { applyDisplayPrefs(); setupPrivacyCover(); setupGlossaireEvents(); } catch (e) { console.error(e); }
         setTimeout(autoRefreshCheck, 4000);
         setInterval(autoRefreshCheck, 60000);
         document.addEventListener('visibilitychange', () => { if (!document.hidden) setTimeout(autoRefreshCheck, 1500); });
