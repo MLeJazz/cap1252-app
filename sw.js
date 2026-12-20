@@ -1,7 +1,7 @@
 /* Cap 1252 — service worker : met en cache le PROGRAMME uniquement (page, icônes, Chart.js).
    Tes données restent dans le stockage du navigateur ; elles ne passent jamais par ce fichier.
    Les cours (Bitvavo, market_feed.json, etc.) ne sont jamais mis en cache. */
-const CACHE = 'cap1252-v8.4.5';
+const CACHE = 'cap1252-v8.4.6';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 const CHART = 'https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js';
 
