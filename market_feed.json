@@ -1,39 +1,39 @@
 {
   "schema_version": "astra_bridge_v1",
-  "generated_at": "2026-12-23T22:54:07.621416+01:00",
-  "generated_label": "23/12/2026 à 22:54",
+  "generated_at": "2026-12-24T22:57:12.366946+01:00",
+  "generated_label": "24/12/2026 à 22:57",
   "btc": {
-    "price_eur": 43926.0,
-    "price_usd": 46867.0,
-    "eur_usd_rate": 1.067,
+    "price_eur": 45343.0,
+    "price_usd": 48488.0,
+    "eur_usd_rate": 1.0694,
     "ath_usd": 109000.0,
-    "dist_ath_pct": -57.0,
-    "mm200w_usd": 68947.86,
-    "ema200_1d_usd": 68186.4,
+    "dist_ath_pct": -55.52,
+    "mm200w_usd": 68951.14,
+    "ema200_1d_usd": 67933.07,
     "macro_bullish_1d": false,
     "sentinel_4h": {
-      "donchian_high": 49500.0,
+      "donchian_high": 49863.0,
       "donchian_low": 44440.0,
-      "adx": 22.6,
+      "adx": 29.7,
       "adx_rising": true,
       "breakout": false,
-      "volume_ok": true,
+      "volume_ok": false,
       "wakeup_signal": false,
       "label": "🟠 Purge / Sous EMA200 1D (Zone DCA)"
     }
   },
   "metals": {
-    "silver_usd": 42.21,
-    "gold_usd": 3639.2,
-    "btc_silver_ratio": 1110.3,
+    "silver_usd": 42.75,
+    "gold_usd": 3646.7,
+    "btc_silver_ratio": 1134.1,
     "btc_silver_min_1y": 710.8,
     "btc_silver_max_1y": 1572.4,
-    "btc_silver_pct_1y": 46.4,
-    "btc_gold_ratio": 12.88,
-    "gold_silver_ratio": 86.22,
-    "corr_btc_silver_90d": 0.319,
-    "corr_btc_gold_90d": 0.289,
-    "corr_btc_soxx_90d": 0.37,
+    "btc_silver_pct_1y": 49.1,
+    "btc_gold_ratio": 13.3,
+    "gold_silver_ratio": 85.3,
+    "corr_btc_silver_90d": 0.34,
+    "corr_btc_gold_90d": 0.299,
+    "corr_btc_soxx_90d": 0.343,
     "silver_beats_gold_corr": true
   },
   "pea": {
@@ -41,9 +41,9 @@
       "ticker": "ASML.AS",
       "name": "ASML Holding",
       "role": "Cœur Offensif (Monopole EUV)",
-      "price": 1262.2,
-      "daily_pct": 0.65,
-      "rsi": 50.0,
+      "price": 1271.8,
+      "daily_pct": 0.76,
+      "rsi": 51.1,
       "rsi_oversold": 28.7,
       "sigma_pct": 3.3,
       "fibo_382": 1466.22,
@@ -57,11 +57,11 @@
       "ticker": "AI.PA",
       "name": "Air Liquide",
       "role": "Socle Défensif (Nominatif +10%)",
-      "price": 184.88,
-      "daily_pct": 0.45,
-      "rsi": 45.4,
+      "price": 186.0,
+      "daily_pct": 0.61,
+      "rsi": 49.1,
       "rsi_oversold": 35.0,
-      "sigma_pct": 1.0,
+      "sigma_pct": 0.93,
       "fibo_382": 184.32,
       "fibo_500": 180.65,
       "fibo_618": 176.98,
@@ -72,27 +72,27 @@
   },
   "mstr": {
     "ticker": "MSTR",
-    "price_usd": 61.41,
-    "chg_30d_pct": -21.1,
-    "chg_60d_pct": -60.0,
+    "price_usd": 65.9,
+    "chg_30d_pct": -15.0,
+    "chg_60d_pct": -54.9,
     "anti_fomo_triggered": false,
     "status": "🟢 Fenêtre saine (hors FOMO)"
   },
   "macro": {
     "VIX": {
       "label": "VIX (Stress Marché)",
-      "price": 15.68,
-      "daily_pct": -7.76
+      "price": 14.82,
+      "daily_pct": -5.48
     },
     "SOXX": {
       "label": "ETF Semi-Conducteurs US",
-      "price": 143.13,
-      "daily_pct": -2.98
+      "price": 141.76,
+      "daily_pct": -0.96
     },
     "TSM": {
       "label": "TSMC (Fondeur Taïwan)",
-      "price": 349.85,
-      "daily_pct": -2.29
+      "price": 348.11,
+      "daily_pct": -0.5
     }
   }
 }
